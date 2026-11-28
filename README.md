@@ -4,6 +4,12 @@ Le même site propose **deux cours** : anglais 🇬🇧 et français 🇫🇷. O
 « 🇬🇧 EN ⇄ 🇫🇷 » en haut de la page (ou dans *L'i3dadat*). Chaque langue a ses propres leçons, son test de
 niveau et **sa propre progression**. Lien direct vers le français : `…/nouha-english/?course=fr`.
 
+Deux personnes utilisent le site : **Nouha** et **Chourouk**. Au premier passage, l'écran d'accueil demande
+qui apprend, puis la langue. Chaque personne a sa propre progression dans chaque langue (4 progressions
+séparées). On change de personne en cliquant sur son nom en haut. Liens directs :
+`…/nouha-english/?p=chourouk&course=fr`, `?p=nouha&course=en`, etc. La progression publiée (`data/seed.js`)
+ne concerne que Nouha en anglais.
+
 **Site en ligne : https://yasbou2001-source.github.io/nouha-english/** (fonctionne sur n'importe quel PC avec Chrome ou Edge — à mettre en favori).
 Dépôt : https://github.com/yasbou2001-source/nouha-english
 

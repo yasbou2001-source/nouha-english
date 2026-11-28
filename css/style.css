@@ -391,3 +391,24 @@ body.welcome-mode .topbar,body.welcome-mode .bottom-nav{display:none}
   .stat b{font-size:1.3rem}
   .stat span{font-size:.8rem}
 }
+
+/* ---- who is learning (Nouha / Chourouk) ---- */
+.topbar .brand{display:none} /* the person chip and EN/FR switch say who and what */
+.who{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.2rem .65rem .2rem .2rem;font-weight:800;font-size:.85rem;color:var(--ink)}
+.who:hover{border-color:#cfc8bc}
+.who-avatar{width:28px;height:28px;border-radius:50%;background:var(--me,var(--teal));color:#fff;display:grid;place-items:center;font-size:.85rem}
+.who-caret{color:var(--muted);font-size:.8rem}
+.brand .logo{background:var(--me,var(--teal))}
+.who-card{border-color:var(--line)}
+.who-card:hover{border-color:var(--me)}
+.who-big{width:84px;height:84px;border-radius:50%;background:var(--me);color:#fff;display:grid;place-items:center;font-size:2.4rem;font-weight:800;margin-bottom:.3rem;box-shadow:0 10px 24px -12px var(--me)}
+.who-card .lc-go{background:var(--me)}
+.lang-card.last{border-color:var(--teal)}
+.lc-last{font-size:.75rem;font-weight:800;color:var(--teal-ink);background:var(--teal-soft);border-radius:999px;padding:.1rem .6rem}
+.welcome .btn-ghost{margin-top:.2rem}
+@media (max-width:720px){
+  .top-right{flex:1}
+  .who{margin-right:auto}
+  .who-caret{display:none}
+  .who-big{width:64px;height:64px;font-size:1.9rem}
+}

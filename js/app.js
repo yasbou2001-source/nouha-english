@@ -54,8 +54,12 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') Speech.stop(); });
 function setupCourse() {
-  document.title = COURSE.id === 'fr' ? 'Nouha Français — T3ellmi lfransawiya b darija' : 'Nouha English — T3ellmi lingliziya b darija';
-  $('#brand-logo').textContent = COURSE.logo; $('#brand-name').textContent = COURSE.brand;
+  document.title = `${PROFILE.name} — ${COURSE.id === 'fr' ? 'T3ellmi lfransawiya b darija' : 'T3ellmi lingliziya b darija'}`;
+  $('#brand-logo').textContent = PROFILE.name[0]; $('#brand-name').textContent = COURSE.brand;
+  const me = $('#who'); me.innerHTML = '';
+  me.append(el('span', { class: 'who-avatar' }, PROFILE.name[0]), el('span', { class: 'who-name' }, PROFILE.name), el('span', { class: 'who-caret' }, '⇄'));
+  me.title = 'Bdli chkoun kat3ellem (Nouha / Chourouk)';
+  me.addEventListener('click', () => { location.href = `${location.pathname}?who=1`; });
   const sw = $('#course-switch'); sw.innerHTML = '';
   Object.values(COURSES).forEach(c => sw.append(el('button', {
     type: 'button', class: c.id === COURSE.id ? 'on' : '', 'aria-pressed': c.id === COURSE.id ? 'true' : 'false',
@@ -63,26 +67,32 @@ function setupCourse() {
     onClick: () => { if (c.id !== COURSE.id) switchCourse(c.id); },
   }, flagIcon(c.id), el('span', {}, c.id.toUpperCase()))));
 }
-/* first visit on this PC: ask which language to learn */
-function viewWelcome() {
+/* start screen: who is learning, then which language */
+function viewWelcome(step, who) {
   document.body.classList.add('welcome-mode');
+  document.title = 'Nouha & Chourouk — T3ellmo lingliziya w lfransawiya b darija';
   const app = $('#app'); app.innerHTML = '';
-  const card = c => el('button', { class: 'lang-card', onClick: () => switchCourse(c.id) },
-    flagIcon(c.id),
-    el('div', { class: 'lc-name' }, c.id === 'en' ? 'Lingliziya' : 'Lfransawiya'),
-    el('div', { class: 'lc-sub' }, c.name),
-    el('div', { class: 'lc-go' }, 'Bdi →'));
-  app.append(el('div', { class: 'wrap welcome' },
-    el('div', { class: 'welcome-logo' }, 'N'),
-    el('h1', {}, 'Mer7ba bik! 👋'),
+  const wrap = el('div', { class: 'wrap welcome' }); app.append(wrap);
+  if (step !== 'lang') {
+    const card = p => el('button', { class: 'lang-card who-card', style: `--me:${p.color}`, onClick: () => viewWelcome('lang', p) },
+      el('div', { class: 'who-big' }, p.name[0]), el('div', { class: 'lc-name' }, p.name), el('div', { class: 'lc-go' }, 'Ana →'));
+    wrap.append(el('div', { class: 'welcome-logo' }, '👋'), el('h1', {}, 'Mer7ba bikom!'),
+      el('p', { class: 'da welcome-lead' }, 'Chkoun li ghadi tt3ellem daba?'),
+      el('div', { class: 'lang-cards' }, card(PROFILES.nouha), card(PROFILES.chourouk)),
+      el('p', { class: 'da small muted' }, 'Kol wa7da 3ndha ttaqaddom dyalha bou7dha, f lingliziya w f lfransawiya.'));
+    return;
+  }
+  const last = lsGet(courseKeyOf(who.id));
+  const card = c => el('button', { class: 'lang-card' + (c.id === last ? ' last' : ''), onClick: () => openApp(who.id, c.id) },
+    flagIcon(c.id), el('div', { class: 'lc-name' }, c.id === 'en' ? 'Lingliziya' : 'Lfransawiya'), el('div', { class: 'lc-sub' }, c.name),
+    c.id === last ? el('div', { class: 'lc-last' }, 'Akhir merra') : null, el('div', { class: 'lc-go' }, c.id === last ? 'Kemmli →' : 'Bdi →'));
+  wrap.append(el('div', { class: 'welcome-logo', style: `background:${who.color}` }, who.name[0]), el('h1', {}, `Mer7ba ${who.name}! 😊`),
     el('p', { class: 'da welcome-lead' }, 'Chno bghiti tt3ellmi? Kolchi mchrou7 b darija, b sot w b lmicro.'),
     el('div', { class: 'lang-cards' }, card(COURSES.en), card(COURSES.fr)),
-    el('p', { class: 'da small muted' }, 'T9edri tbeddli lougha f ay wa9t men lfo9. Kol lougha 3ndha ttaqaddom dyalha.')));
+    el('button', { class: 'btn btn-ghost', onClick: () => viewWelcome() }, '← Machi ana'));
 }
 function boot() {
-  let hasEnglish = false;
-  try { hasEnglish = !!localStorage.getItem(COURSES.en.key); } catch (e) { /* storage blocked */ }
-  if (!COURSE_CHOSEN && !hasEnglish) return viewWelcome();
+  if (!READY || PARAMS.get('who')) return viewWelcome();
   setupCourse();
   Store.load();
   document.documentElement.classList.toggle('big', !!Store.state.settings.bigText);

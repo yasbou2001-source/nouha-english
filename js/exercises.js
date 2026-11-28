@@ -2,7 +2,7 @@
 /* Nouha English — exercise runner + speaking widgets */
 const PRAISE = ['Mzyan bzzaf! 🎉', 'Excellent, {name}! 🌟', 'S7i7! 👏', 'Bravo! 💪', 'Wa3ra! 🔥', 'Top! Kemmli hakka ✨', 'Hadi hiya! 👌'];
 const OOPS = ['Machi mochkil, ha ljawab s7i7:', 'Chwiya ghalat. Ljawab s7i7 howa:', '3adi, kolna kanghelto. Ljawab:', 'Ljawab s7i7 kan:'];
-function praise() { return rand(PRAISE).replace('{name}', Store.state.name || 'Nouha'); }
+function praise() { return rand(PRAISE).replace('{name}', Store.state.name || PROFILE.name); }
 
 /* ---- speaking widget: pronounce a target sentence ---- */
 function speakPractice(target, opts = {}) {

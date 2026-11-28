@@ -3,7 +3,7 @@
 const Store = (() => {
   const KEY = COURSE.key;
   const defaults = () => ({
-    name: 'Nouha', level: 0, placementDone: false,
+    name: PROFILE ? PROFILE.name : 'Nouha', level: 0, placementDone: false,
     lessons: {}, history: [], vocab: {}, writing: [], speaking: { attempts: 0, sum: 0 },
     readingDone: {}, listeningDone: {},
     streak: { last: null, count: 0 }, days: {},
@@ -20,7 +20,7 @@ const Store = (() => {
       if (raw) state = hydrate(JSON.parse(raw));
     } catch (e) { console.warn('load failed', e); }
     // Published progress (data/seed.js): adopted automatically on a PC where nothing has been done yet.
-    const seed = COURSE.id === 'en' ? seedInfo() : null;
+    const seed = COURSE.id === 'en' && PROFILE && PROFILE.id === 'nouha' ? seedInfo() : null;
     if (seed && isUntouched(state) && state.seedApplied !== seed.published) { applySeed({ keepLocalVoice: true }); state.seedJustApplied = true; }
     return state;
   }
@@ -28,13 +28,13 @@ const Store = (() => {
     return !s.placementDone && (s.xp || 0) === 0 && !Object.keys(s.lessons || {}).length && !(s.history || []).length && !Object.keys(s.vocab || {}).length && !(s.writing || []).length && !((s.speaking || {}).attempts);
   }
   function seedInfo() {
-    const sd = COURSE.id === 'en' ? window.NOUHA_SEED : null;
+    const sd = COURSE.id === 'en' && PROFILE && PROFILE.id === 'nouha' ? window.NOUHA_SEED : null;
     if (!sd || !sd.state || typeof sd.state !== 'object' || !('lessons' in sd.state)) return null;
     const st = sd.state;
     return { published: sd.published || '', xp: st.xp || 0, level: st.level || 0, lessonsDone: Object.values(st.lessons || {}).filter(l => l && l.done).length, name: st.name || 'Nouha' };
   }
   function applySeed(o = {}) {
-    const sd = COURSE.id === 'en' ? window.NOUHA_SEED : null; if (!sd || !sd.state) return false;
+    const sd = COURSE.id === 'en' && PROFILE && PROFILE.id === 'nouha' ? window.NOUHA_SEED : null; if (!sd || !sd.state) return false;
     const voice = state.settings && state.settings.voice;
     state = hydrate(JSON.parse(JSON.stringify(sd.state)));
     if (o.keepLocalVoice) state.settings.voice = voice || state.settings.voice;

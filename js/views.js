@@ -545,7 +545,8 @@ function viewSettings(root) {
   const s = Store.state.settings;
   root.append(el('h1', {}, '⚙️ L\'i3dadat'));
   const card = el('div', { class: 'card' });
-  const name = el('input', { class: 'input', type: 'text', value: Store.state.name, onChange: e => { Store.state.name = e.target.value.trim() || 'Nouha'; Store.save(); updateTopbar(); } });
+  const name = el('input', { class: 'input', type: 'text', value: Store.state.name, onChange: e => { Store.state.name = e.target.value.trim() || PROFILE.name; Store.save(); updateTopbar(); } });
+  card.append(el('div', { class: 'setting' }, el('label', {}, 'Chkoun kat3ellem', el('div', { class: 'sub' }, 'Nouha w Chourouk, kol wa7da b ttaqaddom dyalha.')), el('div', { class: 'actions' }, Object.values(PROFILES).map(p => el('button', { class: 'btn' + (p.id === PROFILE.id ? ' btn-primary' : ''), onClick: () => { if (p.id !== PROFILE.id) location.href = `${location.pathname}?who=1`; } }, p.name)))));
   card.append(el('div', { class: 'setting' }, el('label', {}, 'Lougha li kat3ellmi', el('div', { class: 'sub' }, 'Kol lougha 3ndha ttaqaddom dyalha bou7dha.')), el('div', { class: 'actions' }, Object.values(COURSES).map(c => el('button', { class: 'btn' + (c.id === COURSE.id ? ' btn-primary' : ''), onClick: () => { if (c.id !== COURSE.id) switchCourse(c.id); } }, flagIcon(c.id), c.name)))));
   card.append(el('div', { class: 'setting' }, el('label', {}, 'Smiytek', el('div', { class: 'sub' }, 'Bach lmaw9i3 ysellem 3lik b smiytek')), name));
   const sel = el('select', { class: 'input', onChange: e => { s.voice = e.target.value || null; Store.save(); Speech.pickVoice(); Speech.speak(COURSE.id === 'fr' ? `Bonjour ${Store.state.name} ! C'est ma voix.` : `Hello ${Store.state.name}! This is my voice.`); } });
@@ -574,7 +575,7 @@ function viewHelp(root) {
     ['5. Lmostawa kaytbeddel bou7do', 'Lmaw9i3 kaytbe3 akhir 30 jawab dyalek. Ila kenti kat jawbi mzyan (85%+) lmostawa kaytla3, ila kan s3ib bzzaf (a9al men 45%) kaynzel chwiya bach trakkzi 3la l\'assassiyat.'],
     ['6. Lkelmat (tikrar mbe33ed)', 'Lkelmat li kat3rfihom kayrej3o lik men ba3d 1, 3, 7, 14 w 30 yom. Diri lkart kol nhar 5 d9ay9 — hadi a7sen tari9a bach lkelmat yb9aw f rassek.'],
     ['7. Ttaqaddom dyalek w PC akhor', 'Kolchi msejjel f had lpc (f lmota9affi7). Bach tkhedmi men PC akhor: 7elli nefs l\'adresse `https://yasbou2001-source.github.io/nouha-english/` w diri "Sawbi noskha" (export) f "Ttaqaddom" hna, w "Rje3i noskha" (import) f lpc l\'akhor — hakka ttaqaddom dyalek kaymchi m3ak.'],
-    ['8. Lingliziya wla lfransawiya', 'F lfo9 kaynin jouj boutonat (EN / FR) m3a ddrapo bach tbeddli bin lingliziya w lfransawiya. T9edri tbeddli 7ta f "L\'i3dadat". Kol lougha 3ndha drous, test dyal lmostawa w ttaqaddom dyalha bou7dha: ila bdelti, ma kaydi3 walou.'],
+    ['8. Nouha wla Chourouk, lingliziya wla lfransawiya', 'F lfo9, wrrki 3la smiytek bach tbeddli chkoun kat3ellem (Nouha / Chourouk). W b jouj boutonat (EN / FR) m3a ddrapo tbeddli bin lingliziya w lfransawiya. Kol wa7da 3ndha ttaqaddom dyalha f kol lougha. T9edri tbeddli 7ta f "L\'i3dadat". Kol lougha 3ndha drous, test dyal lmostawa w ttaqaddom dyalha bou7dha: ila bdelti, ma kaydi3 walou.'],
   ];
   H.forEach(([t, b]) => root.append(el('div', { class: 'card explain' }, el('h3', {}, t), el('div', { html: renderDa(b) }))));
 }
