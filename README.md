@@ -22,7 +22,7 @@ de chaque PC ; pour la transférer d'un PC à l'autre : page *Ttaqaddom* → « 
 
 - Depuis ce dossier : modifier → `python tools/build.py all` (anglais + français) → `git add -A && git commit -m "..." && git push`.
   GitHub Pages republie en 1 à 2 minutes.
-  Si on modifie  ou , changer aussi le numéro  dans  (sinon les navigateurs
+  Si on modifie `js/` ou `css/`, changer aussi le numéro `?v=…` dans `index.html` (sinon les navigateurs
   peuvent mélanger ancienne et nouvelle version pendant ~10 minutes).
 - Ou directement sur GitHub (éditer un `content/lessons_XX.json` dans le navigateur) : l'action
   `.github/workflows/build-content.yml` valide le contenu et régénère `data/content.js` toute seule.
