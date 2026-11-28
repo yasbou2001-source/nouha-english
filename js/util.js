@@ -108,6 +108,8 @@ const HOMOPHONES_FR = [['nouha', 'noha', 'nuha'], ['et', 'est', 'ai', 'es'], ['c
 const HOMO_MAP = {}; (COURSE.id === 'fr' ? HOMOPHONES_FR : HOMOPHONES).forEach((g, i) => g.forEach(w => { HOMO_MAP[w] = i; }));
 function wordsAlike(x, y) {
   if (x === y) return true;
+  // Speech recognition rarely spells first names right: accept any word where the learner's name goes.
+  if (typeof PROFILE !== 'undefined' && PROFILE && x === normalizeEn(PROFILE.name)) return true;
   if (HOMO_MAP[x] != null && HOMO_MAP[x] === HOMO_MAP[y]) return true;
   if (x.length > 3 && y.length > 3) return (1 - levenshtein(x, y) / Math.max(x.length, y.length)) >= 0.7;
   return false;

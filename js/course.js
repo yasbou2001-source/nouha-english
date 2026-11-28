@@ -12,7 +12,7 @@ const COURSES = {
 // Nouha keeps the storage keys she has used from the start, so her progress is untouched.
 const PROFILES = {
   nouha: { id: 'nouha', name: 'Nouha', color: '#0e7c7b', keys: { en: 'nouha-english-v1', fr: 'nouha-french-v1' } },
-  chourouk: { id: 'chourouk', name: 'Chourouk', color: '#b5527a', keys: { en: 'chourouk-english-v1', fr: 'chourouk-french-v1' } },
+  chourouk: { id: 'chourouk', name: 'Chourouk', color: '#b5527a', pron: 'chou-rouk', spellPron: 'si-éytch-o-you-ar-o-you-kéy', keys: { en: 'chourouk-english-v1', fr: 'chourouk-french-v1' } },
 };
 function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
 function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } }
@@ -29,6 +29,19 @@ if (READY) {
   document.documentElement.lang = COURSE.id;
   document.documentElement.style.setProperty('--me', PROFILE.color);
   document.write(`<script src="${COURSE.content}?v=${document.currentScript.src.split('v=')[1] || ''}"><\/script>`);
+}
+// The lessons are written with Nouha as the learner: for another person, put her own name in them.
+function personalizeContent() {
+  const c = window.NOUHA_CONTENT;
+  if (!READY || !c || PROFILE.id === 'nouha') return;
+  const spelled = PROFILE.name.toUpperCase().split('').join('-');
+  const fix = s => s.replace(/N-O-U-H-A/g, spelled).replace(/én-o-you-éytch-éy/g, PROFILE.spellPron).replace(/nou-ha/g, PROFILE.pron).replace(/\bNouha\b/g, PROFILE.name);
+  const walk = o => {
+    if (Array.isArray(o)) o.forEach((v, i) => { o[i] = typeof v === 'string' ? fix(v) : walk(v); });
+    else if (o && typeof o === 'object') for (const k of Object.keys(o)) o[k] = typeof o[k] === 'string' ? fix(o[k]) : walk(o[k]);
+    return o;
+  };
+  walk(c);
 }
 function flagIcon(id) { const s = document.createElement('span'); s.className = 'flag'; s.innerHTML = FLAGS[id]; return s; }
 function openApp(profile, course) {

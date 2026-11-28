@@ -93,6 +93,7 @@ function viewWelcome(step, who) {
 }
 function boot() {
   if (!READY || PARAMS.get('who')) return viewWelcome();
+  personalizeContent();
   setupCourse();
   Store.load();
   document.documentElement.classList.toggle('big', !!Store.state.settings.bigText);
