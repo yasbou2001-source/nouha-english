@@ -33,6 +33,14 @@ function levelFilter(current, onChange) {
 function nearLevels(lv) { const i = levelIdx(lv), c = Store.state.level; return Math.abs(i - c) <= 1; }
 function emptyMsg(txt) { return el('div', { class: 'card' }, el('p', { class: 'da' }, txt)); }
 
+const DAILY_GOAL = 20;
+function dailyGoal() {
+  const xp = Store.state.days[todayKey()] || 0; const done = xp >= DAILY_GOAL;
+  return el('div', { class: 'goal', title: 'Lhadaf dyal lyouma' },
+    el('div', { class: 'goal-label' }, done ? '🎯 Lhadaf dyal lyouma salit!' : `🎯 Lyouma: ${xp} / ${DAILY_GOAL} XP`),
+    el('div', { class: 'progress' }, el('div', { class: 'bar' + (done ? ' done' : ''), style: `width:${Math.min(100, Math.round(100 * xp / DAILY_GOAL))}%` })));
+}
+
 /* ---------------- HOME ---------------- */
 function viewHome(root) {
   const s = Store.state; const h = new Date().getHours();
@@ -45,7 +53,8 @@ function viewHome(root) {
       el('h1', { class: 'greet' }, el('span', { class: 'en tap', 'data-say': `${greet}, ${s.name}!` }, `${greet}, ${s.name}!`)),
       el('p', { class: 'da' }, `${greetDa}, ${s.name}! Wach wajda nt3ellmo chwiya dyal ${COURSE.da} lyouma?`)),
     el('div', { class: 'level-card' }, el('div', { class: 'lv-code' }, LEVELS[s.level]), el('div', { class: 'lv-name' }, LEVEL_NAMES[LEVELS[s.level]]),
-      acc ? el('div', { class: 'lv-acc da' }, `Dde99a: ${Math.round(acc.acc * 100)}% (akhir ${acc.n} jawab)`) : el('div', { class: 'lv-acc da' }, 'Mazal ma bditi ttamarin'),
+      acc && acc.n >= 5 ? el('div', { class: 'lv-acc da' }, `Dde99a: ${Math.round(acc.acc * 100)}% (akhir ${acc.n} jawab)`) : el('div', { class: 'lv-acc da' }, 'Bdi ttamarin bach nchoufo lmostawa'),
+      dailyGoal(),
       el('div', { class: 'streak' }, `🔥 ${s.streak.count} ${s.streak.count === 1 ? 'nhar' : 'iyam'} mtab3in`))));
   if (!s.placementDone) {
     root.append(el('div', { class: 'card notice' }, el('h3', {}, 'Test dyal lmostawa (5 d9ay9)'),
@@ -56,7 +65,7 @@ function viewHome(root) {
     const st = s.lessons[nl.id]; const started = st && Object.keys(st.steps).length;
     root.append(el('a', { class: 'card continue', href: `#/lesson/${nl.id}` }, el('div', { class: 'big-emoji' }, nl.emoji),
       el('div', {}, el('div', { class: 'eyebrow' }, started ? 'Kemmli fin w9efti' : 'Dars li moraha'), el('h2', {}, `${nl.order}. ${nl.title_en}`), el('div', { class: 'da' }, nl.title_da), el('div', { class: 'meta' }, el('span', { class: 'pill' }, nl.level), stepsProgress(nl))),
-      el('div', { class: 'arrow' }, '→')));
+      el('span', { class: 'btn btn-primary btn-lg continue-btn' }, started ? 'Kemmli →' : 'Bdi →')));
   }
   root.append(el('h3', { class: 'section-title' }, 'Tamrin sri3 dyal lyouma'));
   root.append(el('div', { class: 'grid4' },
@@ -99,6 +108,7 @@ function viewLesson(root, id, stepKey) {
   const stepper = el('nav', { class: 'stepper' });
   STEPS.forEach((s, i) => stepper.append(el('a', { class: 'step' + (i === stepIdx ? ' active' : '') + (st.steps[s.k] ? ' done' : ''), href: `#/lesson/${id}/${s.k}` }, el('span', {}, st.steps[s.k] && i !== stepIdx ? '✓' : s.icon), s.label)));
   root.append(stepper);
+  setTimeout(() => { const a = $('.step.active', stepper); if (a) stepper.scrollLeft = a.offsetLeft - stepper.clientWidth / 2 + a.clientWidth / 2; }, 0);
   const body = el('div', { class: 'lesson-body' }); root.append(body);
   const nav = el('div', { class: 'lesson-nav' });
   nav.append(stepIdx > 0 ? el('a', { class: 'btn btn-ghost', href: `#/lesson/${id}/${STEPS[stepIdx - 1].k}` }, `← ${STEPS[stepIdx - 1].label}`) : el('span'));
@@ -190,11 +200,11 @@ function renderTamarin(body, L) {
 function readingBlock(R, L, opts = {}) {
   const card = el('div', { class: 'card' }, el('h3', {}, `${R.emoji || '📖'} ${R.title_en}`, ' ', el('span', { class: 'muted' }, R.title_da)));
   card.append(el('p', { class: 'da small' }, 'Wrrki 3la ay kelma bach tsem3iha. Lkelmat li t7thom no9at (…) kaynin f l9amous ta7t.'));
-  const gl = {}; (R.glossary || []).forEach(g => g.en.toLowerCase().split(/\s+/).forEach(w => { const k = w.replace(/[^a-z']/g, ''); if (k && !gl[k]) gl[k] = g; }));
+  const gl = {}; (R.glossary || []).forEach(g => g.en.toLowerCase().split(/\s+/).forEach(w => { const k = w.replace(/[^\p{L}']/gu, ''); if (k && !gl[k]) gl[k] = g; }));
   const txt = el('div', { class: 'reading-text' });
   R.text_en.split(/(\s+)/).forEach(tok => {
     if (!tok) return; if (/^\s+$/.test(tok)) { txt.append(' '); return; }
-    const core = tok.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g, ''); const g = gl[core.toLowerCase()];
+    const core = tok.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, ''); const g = gl[core.toLowerCase()];
     const span = el('span', { class: 'w' + (g ? ' gloss' : ''), 'data-say': core }, tok);
     if (g) span.addEventListener('click', e => showTooltip(e.currentTarget, `${g.en} = ${g.da}`));
     txt.append(span);
@@ -333,12 +343,14 @@ function hubList(root, kind) {
   root.append(bar, listEl); draw();
 }
 function viewListening(root, id) {
+  skillRow(root, 'listen');
   if (!id) return hubList(root, 'listen');
   const L = lessonById(id); if (!L) return root.append(emptyMsg('Ma l9itch had l7iwar.'));
   root.append(el('a', { href: '#/listen', class: 'back' }, '← Sma3'), el('h1', {}, L.listening.title_da), el('p', { class: 'da small' }, `Dars ${L.order}: ${L.title_en} · `, el('span', { class: 'pill' }, L.level)));
   renderListening(root, L, { lessonId: id, onFinish: () => { location.hash = '#/listen'; }, finishLabel: 'Rje3i l Sma3 →' });
 }
 function viewReading(root, id) {
+  skillRow(root, 'read');
   if (!id) return hubList(root, 'read');
   const L = lessonById(id); if (!L) return root.append(emptyMsg('Ma l9itch had nnass.'));
   root.append(el('a', { href: '#/read', class: 'back' }, '← 9raya'), el('h1', {}, L.reading.title_en), el('p', { class: 'da small' }, `Dars ${L.order}: ${L.title_en} · `, el('span', { class: 'pill' }, L.level)));
@@ -348,6 +360,7 @@ function tabs(root, current, items, base) {
   const t = el('div', { class: 'tabs' }); items.forEach(([k, lab]) => t.append(el('a', { class: 'tab' + (k === current ? ' active' : ''), href: `${base}/${k}` }, lab))); root.append(t);
 }
 function viewSpeaking(root, tab = 'pron', id) {
+  skillRow(root, 'speak');
   root.append(el('h1', {}, '🎤 Tkellmi'), el('p', { class: 'da' }, 'Hna kattmerrni 3la nnot9 w 3la l7iwar b lmicro. Khassek Google Chrome wla Microsoft Edge w l\'internet.'));
   tabs(root, tab, [['pron', '🗣 Nnot9'], ['role', '🎭 7iwarat'], ['words', '🃏 Kelmat']], '#/speak');
   if (!Speech.recSupported) root.append(el('div', { class: 'card notice' }, el('p', { class: 'da' }, Speech.micError('unsupported'))));
@@ -370,6 +383,7 @@ function viewSpeaking(root, tab = 'pron', id) {
 }
 function viewSpeakingReload() { const h = location.hash; location.hash = '#/_'; setTimeout(() => location.hash = h, 0); }
 function viewWriting(root, tab = 'dict', id) {
+  skillRow(root, 'write');
   root.append(el('h1', {}, '✍️ Ktaba'), el('p', { class: 'da' }, 'Dictée (sem3i w ktbi), tarjama, w ktaba 7orra m3a tas7i7 awtomatiki.'));
   tabs(root, tab, [['dict', '🎧 Dictée'], ['trans', '🔁 Tarjama'], ['free', '📝 Ktaba 7orra'], ['journal', '📓 Ljournal dyali']], '#/write');
   if (tab === 'dict' || tab === 'trans') {
@@ -460,9 +474,15 @@ function typeSession(area, items) {
 }
 
 /* ---------------- PRACTICE / PLACEMENT ---------------- */
+/* quick switch between the practice areas (the phone menu groups them under "Tamarin") */
+function skillRow(root, active) {
+  const items = [['practice', 'bolt', 'Tamrin sri3'], ['listen', 'headphones', 'Sma3'], ['read', 'read', '9raya'], ['speak', 'mic', 'Klam'], ['write', 'pen', 'Ktaba']];
+  root.append(el('nav', { class: 'skill-row' }, items.map(([r, ic, label]) => el('a', { class: 'skill-chip' + (r === active ? ' active' : ''), href: `#/${r}` }, icon(ic), label))));
+}
 function viewPractice(root) {
   const cur = Store.state.level; const pool = [];
   for (const L of lessons()) { const d = Math.abs(levelIdx(L.level) - cur); if (d > 1) continue; const w = d === 0 ? 3 : 1; for (const ex of L.exercises) { if (ex.type === 'speak' && !Speech.recSupported) continue; pool.push({ ex: Object.assign({ level: L.level }, ex), w }); } }
+  skillRow(root, 'practice');
   root.append(el('h1', {}, '⚡ Tamrin sri3'), el('p', { class: 'da' }, `10 tamarin mkhelltin men lmostawa dyalek (${LEVELS[cur]}). Lmaw9i3 kaytbe3 nnata2ij dyalek: ila kenti kat jawbi mzyan, lmostawa kaytla3 bou7do.`));
   if (!pool.length) return root.append(emptyMsg('Ma kaynin tamarin.'));
   const picked = pool.map(p => ({ p, key: Math.pow(Math.random(), 1 / p.w) })).sort((a, b) => b.key - a.key).slice(0, 10).map(x => x.p.ex);
@@ -471,11 +491,11 @@ function viewPractice(root) {
 }
 function viewPlacement(root) {
   const qs = C().placement || [];
-  root.append(el('h1', {}, '📝 Test dyal lmostawa'), el('p', { class: 'da' }, `${qs.length} so2al, men ssahel l ss3ib. Ila ma3reftich ljawab, khtari ay wa7ed — had test ghir bach n3erfo mnin nbdaw. Nnatija ma kattsejjelch f ttamarin dyalek.`));
+  root.append(el('h1', {}, '📝 Test dyal lmostawa'), el('p', { class: 'da' }, `${qs.length} so2al, men ssahel l ss3ib. Ila ma3reftich ljawab, wrrki 3la "Ma3reftch" — had test ghir bach n3erfo mnin nbdaw. Nnatija ma kattsejjelch f ttamarin dyalek.`));
   if (!qs.length) return root.append(emptyMsg('Test ma kaynch.'));
   const area = el('div'); root.append(area);
   Exercises.run(area, qs, {
-    record: false, resultMessage: '',
+    record: false, resultMessage: '', dontKnow: true,
     onScore: r => {
       const by = {}; r.results.forEach(x => { const lv = x.ex.level; by[lv] = by[lv] || { ok: 0, n: 0 }; by[lv].n++; if (x.ok) by[lv].ok++; });
       let lvl = 0; for (let i = 0; i < LEVELS.length; i++) { const b = by[LEVELS[i]]; if (b && b.ok >= Math.ceil(b.n * 0.75)) lvl = Math.min(LEVELS.length - 1, i + 1); else break; }
@@ -526,7 +546,7 @@ function viewSettings(root) {
   root.append(el('h1', {}, '⚙️ L\'i3dadat'));
   const card = el('div', { class: 'card' });
   const name = el('input', { class: 'input', type: 'text', value: Store.state.name, onChange: e => { Store.state.name = e.target.value.trim() || 'Nouha'; Store.save(); updateTopbar(); } });
-  card.append(el('div', { class: 'setting' }, el('label', {}, 'Lougha li kat3ellmi', el('div', { class: 'sub' }, 'Kol lougha 3ndha ttaqaddom dyalha bou7dha.')), el('div', { class: 'actions' }, Object.values(COURSES).map(c => el('button', { class: 'btn' + (c.id === COURSE.id ? ' btn-primary' : ''), onClick: () => { if (c.id !== COURSE.id) switchCourse(c.id); } }, `${c.flag} ${c.name}`)))));
+  card.append(el('div', { class: 'setting' }, el('label', {}, 'Lougha li kat3ellmi', el('div', { class: 'sub' }, 'Kol lougha 3ndha ttaqaddom dyalha bou7dha.')), el('div', { class: 'actions' }, Object.values(COURSES).map(c => el('button', { class: 'btn' + (c.id === COURSE.id ? ' btn-primary' : ''), onClick: () => { if (c.id !== COURSE.id) switchCourse(c.id); } }, flagIcon(c.id), c.name)))));
   card.append(el('div', { class: 'setting' }, el('label', {}, 'Smiytek', el('div', { class: 'sub' }, 'Bach lmaw9i3 ysellem 3lik b smiytek')), name));
   const sel = el('select', { class: 'input', onChange: e => { s.voice = e.target.value || null; Store.save(); Speech.pickVoice(); Speech.speak(COURSE.id === 'fr' ? `Bonjour ${Store.state.name} ! C'est ma voix.` : `Hello ${Store.state.name}! This is my voice.`); } });
   const fill = () => { sel.innerHTML = ''; sel.append(el('option', { value: '' }, 'Awtomatiki (a7sen sot kayn)')); Speech.voices.forEach(v => sel.append(el('option', { value: v.name, selected: s.voice === v.name }, `${v.name} (${v.lang})`))); };
@@ -554,7 +574,7 @@ function viewHelp(root) {
     ['5. Lmostawa kaytbeddel bou7do', 'Lmaw9i3 kaytbe3 akhir 30 jawab dyalek. Ila kenti kat jawbi mzyan (85%+) lmostawa kaytla3, ila kan s3ib bzzaf (a9al men 45%) kaynzel chwiya bach trakkzi 3la l\'assassiyat.'],
     ['6. Lkelmat (tikrar mbe33ed)', 'Lkelmat li kat3rfihom kayrej3o lik men ba3d 1, 3, 7, 14 w 30 yom. Diri lkart kol nhar 5 d9ay9 — hadi a7sen tari9a bach lkelmat yb9aw f rassek.'],
     ['7. Ttaqaddom dyalek w PC akhor', 'Kolchi msejjel f had lpc (f lmota9affi7). Bach tkhedmi men PC akhor: 7elli nefs l\'adresse `https://yasbou2001-source.github.io/nouha-english/` w diri "Sawbi noskha" (export) f "Ttaqaddom" hna, w "Rje3i noskha" (import) f lpc l\'akhor — hakka ttaqaddom dyalek kaymchi m3ak.'],
-    ['8. Lingliziya wla lfransawiya', 'F lfo9 kayn wa7ed lbouton (🇬🇧 EN ⇄ 🇫🇷) bach tbeddli bin lingliziya w lfransawiya. T9edri tbeddli 7ta f "L\'i3dadat". Kol lougha 3ndha drous, test dyal lmostawa w ttaqaddom dyalha bou7dha: ila bdelti, ma kaydi3 walou.'],
+    ['8. Lingliziya wla lfransawiya', 'F lfo9 kaynin jouj boutonat (EN / FR) m3a ddrapo bach tbeddli bin lingliziya w lfransawiya. T9edri tbeddli 7ta f "L\'i3dadat". Kol lougha 3ndha drous, test dyal lmostawa w ttaqaddom dyalha bou7dha: ila bdelti, ma kaydi3 walou.'],
   ];
   H.forEach(([t, b]) => root.append(el('div', { class: 'card explain' }, el('h3', {}, t), el('div', { html: renderDa(b) }))));
 }

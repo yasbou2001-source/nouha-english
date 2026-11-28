@@ -155,7 +155,7 @@ function wordSpans(text, cls = 'w') {
   text.split(/(\s+)/).forEach(tok => {
     if (!tok) return;
     if (/^\s+$/.test(tok)) { frag.append(' '); return; }
-    const core = tok.replace(/^[^A-Za-z0-9']+|[^A-Za-z0-9']+$/g, '');
+    const core = tok.replace(/^[^\p{L}\p{N}']+|[^\p{L}\p{N}']+$/gu, '');
     if (!core) { frag.append(tok); return; }
     frag.append(el('span', { class: cls, 'data-say': core }, tok));
   });

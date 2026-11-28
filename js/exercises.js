@@ -79,13 +79,15 @@ function mcqOptions(card, ex, api, afterCheck) {
     b.addEventListener('click', () => { sel = i; $$('.option', list).forEach(x => x.classList.remove('selected')); b.classList.add('selected'); check.disabled = false; if (!looksDarija(String(o)) && /[a-z]/i.test(String(o))) Speech.speak(String(o)); });
     list.append(b);
   });
-  check.addEventListener('click', () => {
+  const answer = () => {
     const ok = sel === ex.answer;
     $$('.option', list).forEach(x => { const i = +x.dataset.i; x.disabled = true; if (i === ex.answer) x.classList.add('correct'); else if (i === sel) x.classList.add('wrong'); });
     check.disabled = true;
     api.done(ok, Object.assign({ correctText: String(ex.options[ex.answer]) }, afterCheck ? afterCheck() : {}));
-  });
-  card.append(list, el('div', { class: 'actions' }, check));
+  };
+  check.addEventListener('click', answer);
+  const unsure = api.dontKnow ? el('button', { class: 'btn btn-ghost check', onClick: () => { sel = null; answer(); } }, '🤷‍♀️ Ma3reftch') : null;
+  card.append(list, el('div', { class: 'actions' }, check, unsure));
 }
 RENDER.mcq = (card, ex, api) => {
   if (ex.question_en) card.append(enLine(ex.question_en, { big: true }));
@@ -150,7 +152,7 @@ RENDER.order = (card, ex, api) => {
 };
 RENDER.translate = (card, ex, api) => {
   card.append(el('p', { class: 'da q' }, `Terjmi had ljomla l ${COURSE.da}:`), el('div', { class: 'da-big' }, ex.da));
-  const ta = el('textarea', { class: 'input', rows: 2, placeholder: 'Ktbi b lingliziya hna…', spellcheck: 'false' });
+  const ta = el('textarea', { class: 'input', rows: 2, placeholder: `Ktbi b ${COURSE.da} hna…`, spellcheck: 'false' });
   const check = el('button', { class: 'btn btn-primary btn-lg check', disabled: true }, 'Se77i ✓');
   const hintWrap = el('div');
   if (ex.hint_en) hintWrap.append(el('button', { class: 'btn btn-ghost btn-sm', onClick: () => { hintWrap.innerHTML = ''; hintWrap.append(el('div', { class: 'hint' }, '💡 ' + ex.hint_en)); } }, '💡 3tini hint'));
@@ -223,6 +225,7 @@ const Exercises = {
       const card = el('div', { class: 'card ex-card' });
       container.append(head, card);
       const api = {
+        dontKnow: !!opts.dontKnow,
         done(ok, extra = {}) {
           results.push({ ex, ok });
           if (opts.record !== false && ex.type !== 'speak') Store.recordAnswer(ok, lv, opts.lessonId, ex.type);
@@ -242,7 +245,9 @@ const Exercises = {
       if (ex.explain_da) fb.append(el('div', { class: 'da explain', html: renderDa(ex.explain_da) }));
       const next = el('button', { class: 'btn btn-primary btn-lg', onClick: () => { idx++; render(); } }, idx + 1 < items.length ? 'Lli moraha →' : 'Chofi nnatija →');
       fb.append(el('div', { class: 'fb-actions' }, next));
-      card.append(fb); next.focus({ preventScroll: true }); fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      $$('.check', card).forEach(b => (b.closest('.actions') || b).classList.add('hidden'));
+      card.append(fb); next.focus({ preventScroll: true });
+      setTimeout(() => fb.scrollIntoView({ behavior: 'smooth', block: 'center' }), 30);
     }
     function finish() {
       const graded = results.filter(r => r.ok !== null); const total = graded.length; const score = graded.filter(r => r.ok).length; const p = pct(score, total);
