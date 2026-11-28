@@ -1,0 +1,1361 @@
+[
+ {
+  "id": "l01",
+  "order": 1,
+  "level": "A1.1",
+  "emoji": "👋",
+  "title_en": "Bonjour ! Saluer et se présenter",
+  "title_da": "Salam! Tte7iyat w tta3arof",
+  "goals_da": [
+   "Ghadi t9edri tsellmi 3la nnas f ay wa9t",
+   "Ghadi t9edri t9oli smiytek w tsewwli 3la smiyt chi wa7ed",
+   "Ghadi tfer9i bin `tu` w `vous`",
+   "Ghadi t9edri tchekri w tsellmi melli tmchi"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "Kifach nsellmo",
+    "body_da": "Mzyan, Nouha! Lfransawiya kayna bzzaf f darija: `merci`, `ça va`, `bonjour`... ya3ni nti deja kat3rfi chi kelmat!\n\nF ay wa9t f nhar kan9oulo `Bonjour`. F l3chiya w f lil kan9oulo `Bonsoir`. M3a s7abatek w l3a2ila t9edri t9oli `Salut` (machi m3a l'oustad wla f lidara).\n\n- `Bonjour` = Salam / Sbah lkhir (f nhar kamel)\n- `Bonsoir` = Msa lkhir (f l3chiya)\n- `Salut` = Ahlan (m3a s7ab)\n- `Au revoir` = Bslama\n- `Bonne nuit` = Layla sa3ida (ghir melli ghadi tn3si)\n- `À bientôt` = Nchoufouk 9rib",
+    "examples": [
+     {
+      "en": "Bonjour, madame !",
+      "da": "Salam a lalla!",
+      "pron": "bon-jour, ma-dam"
+     },
+     {
+      "en": "Salut, Sarah !",
+      "da": "Ahlan, Sarah!",
+      "pron": "sa-lu, sa-ra"
+     },
+     {
+      "en": "Bonsoir, monsieur.",
+      "da": "Msa lkhir a sidi.",
+      "pron": "bon-swar, me-syeu"
+     },
+     {
+      "en": "Au revoir ! À bientôt.",
+      "da": "Bslama! Nchoufouk 9rib.",
+      "pron": "o re-vwar! a byan-to"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Smiytek: Je m'appelle…",
+    "body_da": "Bach t9oli smiytek, 9oli `Je m'appelle Nouha.` (smiyti Nouha). T9edri t9oli 7ta `Je suis Nouha.` (ana Nouha).\n\nBach tsewwli chi wa7ed 3la smiyto:\n- m3a s7ab: `Tu t'appelles comment ?`\n- b l7tiram (m3a nnas li makat3erfihomch): `Vous vous appelez comment ?`\n\nMelli kat3erfi chi wa7ed jdid, 9oli `Enchantée !` (metcherfa). Nti mra, donc kanktbou `enchantée` b `e` zayda. Rajel kay9oul `enchanté`.",
+    "examples": [
+     {
+      "en": "Je m'appelle Nouha.",
+      "da": "Smiyti Nouha.",
+      "pron": "je ma-pèl nou-a"
+     },
+     {
+      "en": "Tu t'appelles comment ?",
+      "da": "Chno smiytek?",
+      "pron": "tu ta-pèl ko-man"
+     },
+     {
+      "en": "Vous vous appelez comment ?",
+      "da": "Chno smiytek? (b l7tiram)",
+      "pron": "vou vou za-p-lé ko-man"
+     },
+     {
+      "en": "Enchantée !",
+      "da": "Metcherfa!",
+      "pron": "an-chan-té"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Tu wla vous?",
+    "body_da": "F lfransawiya kaynin jouj tor9an bach tkellmi m3a chi wa7ed:\n\n- `tu` = nti / nta, m3a s7ab, l3a2ila, d drari sghar.\n- `vous` = nti / nta b l7tiram (bhal \"a sidi\", \"a lalla\"), m3a l'oustad, ttbib, f lidara, f lbanka. `vous` kat3ni 7ta \"ntouma\".\n\n**Ila ma3reftich achmen wa7da, sta3mli `vous`** — dima mzyana.\n\n- `Ça va ?` = Labas? (m3a s7ab)\n- `Comment allez-vous ?` = Kidayra? / Kidayr? (b l7tiram)\n- `Ça va bien, merci.` = Labas, l7amdoulillah.",
+    "examples": [
+     {
+      "en": "Salut ! Ça va ?",
+      "da": "Ahlan! Labas?",
+      "pron": "sa-lu! sa va"
+     },
+     {
+      "en": "Ça va bien, merci. Et toi ?",
+      "da": "Labas, choukran. W nti?",
+      "pron": "sa va byan, mèr-si. é twa"
+     },
+     {
+      "en": "Bonjour, comment allez-vous ?",
+      "da": "Salam, kidayr? (b l7tiram)",
+      "pron": "bon-jour, ko-man ta-lé vou"
+     },
+     {
+      "en": "Très bien, merci. Et vous ?",
+      "da": "Mzyan bzzaf, choukran. W nta?",
+      "pron": "trè byan, mèr-si. é vou"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "bonjour",
+      "da": "salam / sbah lkhir",
+      "emoji": "👋",
+      "pron": "bon-jour",
+      "example_en": "Bonjour, Omar !",
+      "example_da": "Salam, Omar!"
+     },
+     {
+      "en": "bonsoir",
+      "da": "msa lkhir",
+      "emoji": "🌆",
+      "pron": "bon-swar",
+      "example_en": "Bonsoir, madame.",
+      "example_da": "Msa lkhir a lalla."
+     },
+     {
+      "en": "salut",
+      "da": "ahlan (m3a s7ab)",
+      "emoji": "🙋‍♀️",
+      "pron": "sa-lu",
+      "example_en": "Salut, Leïla !",
+      "example_da": "Ahlan, Leila!"
+     },
+     {
+      "en": "au revoir",
+      "da": "bslama",
+      "emoji": "🚶‍♀️",
+      "pron": "o re-vwar",
+      "example_en": "Au revoir, monsieur.",
+      "example_da": "Bslama a sidi."
+     },
+     {
+      "en": "merci",
+      "da": "choukran",
+      "emoji": "🙏",
+      "pron": "mèr-si",
+      "example_en": "Merci beaucoup !",
+      "example_da": "Choukran bzzaf!"
+     },
+     {
+      "en": "s'il vous plaît",
+      "da": "3afak (b l7tiram)",
+      "emoji": "🤲",
+      "pron": "sil vou plè",
+      "example_en": "Un café, s'il vous plaît.",
+      "example_da": "Wa7ed lka7wa, 3afak."
+     },
+     {
+      "en": "pardon",
+      "da": "sme7li",
+      "emoji": "😅",
+      "pron": "par-don",
+      "example_en": "Pardon, madame.",
+      "example_da": "Sme7li a lalla."
+     },
+     {
+      "en": "oui",
+      "da": "iyeh / wah",
+      "emoji": "✅",
+      "pron": "wi",
+      "example_en": "Oui, ça va.",
+      "example_da": "Iyeh, labas."
+     },
+     {
+      "en": "non",
+      "da": "la",
+      "emoji": "❌",
+      "pron": "non",
+      "example_en": "Non, merci.",
+      "example_da": "La, choukran."
+     },
+     {
+      "en": "madame",
+      "da": "lalla / madame",
+      "emoji": "👩",
+      "pron": "ma-dam",
+      "example_en": "Bonjour, madame.",
+      "example_da": "Salam a lalla."
+     },
+     {
+      "en": "monsieur",
+      "da": "sidi / msyou",
+      "emoji": "👨",
+      "pron": "me-syeu",
+      "example_en": "Merci, monsieur.",
+      "example_da": "Choukran a sidi."
+     },
+     {
+      "en": "enchantée",
+      "da": "metcherfa",
+      "emoji": "🤝",
+      "pron": "an-chan-té",
+      "example_en": "Je m'appelle Nouha. Enchantée !",
+      "example_da": "Smiyti Nouha. Metcherfa!"
+     },
+     {
+      "en": "bien",
+      "da": "mzyan",
+      "emoji": "👍",
+      "pron": "byan",
+      "example_en": "Ça va bien.",
+      "example_da": "Labas, mzyan."
+     },
+     {
+      "en": "à bientôt",
+      "da": "nchoufouk 9rib",
+      "emoji": "👋",
+      "pron": "a byan-to",
+      "example_en": "Au revoir ! À bientôt !",
+      "example_da": "Bslama! Nchoufouk 9rib!"
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "Nouha f l'école dyal lfransawiya",
+    "context_da": "Nouha wsslat l awwal 9ism dyal lfransawiya. Katlo9a l'oustada dyalha, Madame Dubois.",
+    "lines": [
+     {
+      "speaker": "Madame Dubois",
+      "en": "Bonjour ! Vous vous appelez comment ?",
+      "da": "Salam! Chno smiytek?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Bonjour, madame. Je m'appelle Nouha.",
+      "da": "Salam a lalla. Smiyti Nouha."
+     },
+     {
+      "speaker": "Madame Dubois",
+      "en": "Enchantée, Nouha. Moi, je suis Madame Dubois.",
+      "da": "Metcherfa, Nouha. Ana Madame Dubois."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Enchantée, madame.",
+      "da": "Metcherfa a lalla."
+     },
+     {
+      "speaker": "Madame Dubois",
+      "en": "Comment allez-vous ?",
+      "da": "Kidayra?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Très bien, merci. Et vous ?",
+      "da": "Mzyan bzzaf, choukran. W nti?"
+     },
+     {
+      "speaker": "Madame Dubois",
+      "en": "Ça va bien, merci. Bienvenue !",
+      "da": "Labas, choukran. Mer7ba bik!"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Merci beaucoup !",
+      "da": "Choukran bzzaf!"
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a: lkelmat li ma kaytsem3och",
+    "body_da": "F lfransawiya bzzaf dyal l7orouf f lekher dyal lkelma ma kaytnet9och! `Salut` kat9ra \"sa-lu\" (`t` ma kat9rach). `Bonsoir`, `merci`, `oui`... sem3i dima l'audio 🔊.\n\nW kayn `on` / `an` / `in`: had sswaret kaykhrjo men nif (bhal melli 3ndek rwa). `Bonjour` = \"bon-jour\" b `on` men nif. Ma tkhafich, b ttamrin ghadi tsahal 3lik!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "Achmen kelma kat9ouli f l3chiya melli katwsli l chi blassa?",
+    "options": [
+     "Bonsoir",
+     "Bonne nuit",
+     "Merci",
+     "Pardon"
+    ],
+    "answer": 0,
+    "explain_da": "`Bonsoir` = msa lkhir. `Bonne nuit` ghir melli ghadi tn3si."
+   },
+   {
+    "type": "mcq",
+    "question_da": "Bghiti tsewwli ttbib 3la smiyto. Achmen so2al mzyan?",
+    "options": [
+     "Vous vous appelez comment ?",
+     "Tu t'appelles comment ?",
+     "Salut, ça va ?",
+     "Au revoir !"
+    ],
+    "answer": 0,
+    "explain_da": "M3a ttbib kansta3mlo `vous` (b l7tiram)."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Bonjour, je m'appelle Nouha.",
+    "question_da": "Sem3i: chno 9alet?",
+    "options": [
+     "Salam, smiyti Nouha.",
+     "Bslama, Nouha.",
+     "Choukran, Nouha.",
+     "Msa lkhir, Nouha."
+    ],
+    "answer": 0,
+    "explain_da": "`Bonjour` = salam, `je m'appelle` = smiyti."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Merci beaucoup, madame.",
+    "question_da": "Sem3i w khtari lma3na.",
+    "options": [
+     "Choukran bzzaf a lalla.",
+     "Sme7li a lalla.",
+     "Salam a lalla.",
+     "Bslama a lalla."
+    ],
+    "answer": 0,
+    "explain_da": "`Merci beaucoup` = choukran bzzaf."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli lkelma m3a lma3na dyalha",
+    "pairs": [
+     {
+      "en": "bonjour",
+      "da": "salam",
+      "emoji": "👋"
+     },
+     {
+      "en": "merci",
+      "da": "choukran",
+      "emoji": "🙏"
+     },
+     {
+      "en": "au revoir",
+      "da": "bslama",
+      "emoji": "🚶‍♀️"
+     },
+     {
+      "en": "pardon",
+      "da": "sme7li",
+      "emoji": "😅"
+     },
+     {
+      "en": "oui",
+      "da": "iyeh",
+      "emoji": "✅"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Je ___ Nouha.",
+    "options": [
+     "m'appelle",
+     "t'appelles",
+     "appelez"
+    ],
+    "answer": "m'appelle",
+    "hint_da": "Smiyti…",
+    "explain_da": "`Je m'appelle` = smiyti."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Ça va ___, merci.",
+    "options": [
+     "bien",
+     "bonjour",
+     "salut"
+    ],
+    "answer": "bien",
+    "hint_da": "Labas, mzyan…",
+    "explain_da": "`Ça va bien` = labas, mzyan."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "On dit « salut » au professeur.",
+    "statement_da": "`Salut` mzyana m3a l'oustad w f lidara.",
+    "answer": false,
+    "explain_da": "La! `Salut` ghir m3a s7ab w l3a2ila. M3a l'oustad 9oli `Bonjour`."
+   },
+   {
+    "type": "order",
+    "words": [
+     "m'appelle",
+     "Je",
+     "Nouha."
+    ],
+    "answer": "Je m'appelle Nouha.",
+    "da": "Smiyti Nouha."
+   },
+   {
+    "type": "order",
+    "words": [
+     "merci.",
+     "bien,",
+     "Très"
+    ],
+    "answer": "Très bien, merci.",
+    "da": "Mzyan bzzaf, choukran."
+   },
+   {
+    "type": "translate",
+    "da": "Choukran bzzaf!",
+    "answers": [
+     "Merci beaucoup !",
+     "Merci beaucoup"
+    ],
+    "hint_en": "Merci …",
+    "explain_da": "`beaucoup` = bzzaf."
+   },
+   {
+    "type": "translate",
+    "da": "Bslama, nchoufouk 9rib!",
+    "answers": [
+     "Au revoir, à bientôt !",
+     "Au revoir ! À bientôt !",
+     "Au revoir, a bientot"
+    ],
+    "hint_en": "Au … , à …",
+    "explain_da": "`Au revoir` = bslama, `à bientôt` = nchoufouk 9rib."
+   },
+   {
+    "type": "dictation",
+    "say_en": "Bonsoir, madame.",
+    "da": "Msa lkhir a lalla.",
+    "explain_da": "`Bonsoir` b `s` w `oir` f lekher."
+   },
+   {
+    "type": "speak",
+    "target_en": "Bonjour, je m'appelle Nouha. Enchantée !",
+    "da": "Salam, smiyti Nouha. Metcherfa!",
+    "pron": "bon-jour, je ma-pèl nou-a. an-chan-té"
+   }
+  ],
+  "reading": {
+   "title_en": "Bonjour, je suis Nouha !",
+   "title_da": "Salam, ana Nouha!",
+   "emoji": "📖",
+   "text_en": "Bonjour ! Je m'appelle Nouha. Je suis marocaine. J'apprends le français. Aujourd'hui, c'est mon premier cours. Ma professeure s'appelle Madame Dubois. Elle est très gentille. Elle dit : « Bonjour, comment allez-vous ? » Je réponds : « Très bien, merci. » Dans la classe, il y a aussi Omar et Sarah. Omar dit : « Salut, Nouha ! Ça va ? » Après le cours, je dis : « Au revoir, madame. À bientôt ! »",
+   "text_da": "Salam! Smiyti Nouha. Ana mghribiya. Kant3ellem lfransawiya. Lyouma awwal dars dyali. L'oustada dyali smiytha Madame Dubois. Hiya drifa bzzaf. Kat9oul: \"Salam, kidayra?\" Kanjaweb: \"Mzyan bzzaf, choukran.\" F l9ism kaynin 7ta Omar w Sarah. Omar kay9oul: \"Ahlan Nouha! Labas?\" Men ba3d dars, kan9oul: \"Bslama a lalla. Nchoufouk 9rib!\"",
+   "glossary": [
+    {
+     "en": "marocaine",
+     "da": "mghribiya"
+    },
+    {
+     "en": "j'apprends",
+     "da": "kant3ellem"
+    },
+    {
+     "en": "aujourd'hui",
+     "da": "lyouma"
+    },
+    {
+     "en": "premier cours",
+     "da": "awwal dars"
+    },
+    {
+     "en": "gentille",
+     "da": "drifa / zwina m3a nnas"
+    },
+    {
+     "en": "elle dit",
+     "da": "kat9oul"
+    },
+    {
+     "en": "je réponds",
+     "da": "kanjaweb"
+    },
+    {
+     "en": "après",
+     "da": "men ba3d"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Chno smiyt l'oustada?",
+     "options": [
+      "Madame Dubois",
+      "Sarah",
+      "Nouha",
+      "Madame Omar"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Nouha est marocaine.",
+     "statement_da": "Nouha mghribiya.",
+     "answer": true
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "C'est le dernier cours de Nouha.",
+     "statement_da": "Hada akhir dars dyal Nouha.",
+     "answer": false,
+     "explain_da": "La, `premier cours` = awwal dars."
+    },
+    {
+     "type": "mcq",
+     "question_da": "Chno 9alet Nouha men ba3d dars?",
+     "options": [
+      "Au revoir, madame. À bientôt !",
+      "Bonjour, madame.",
+      "Enchantée !",
+      "Salut, Omar !"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "Jouj jiran kaytla9aw",
+   "emoji": "🎧",
+   "pre_da": "Sem3i Nouha w jaretha jdida Claire. Rakkzi: chno smiyt jaret, w wach labas 3liha?",
+   "lines": [
+    {
+     "speaker": "Claire",
+     "en": "Bonjour ! Je suis votre nouvelle voisine.",
+     "da": "Salam! Ana jaretek ljdida."
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Bonjour ! Vous vous appelez comment ?",
+     "da": "Salam! Chno smiytek?"
+    },
+    {
+     "speaker": "Claire",
+     "en": "Je m'appelle Claire. Et vous ?",
+     "da": "Smiyti Claire. W nti?"
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Moi, c'est Nouha. Enchantée !",
+     "da": "Ana Nouha. Metcherfa!"
+    },
+    {
+     "speaker": "Claire",
+     "en": "Enchantée ! Comment allez-vous ?",
+     "da": "Metcherfa! Kidayra?"
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Très bien, merci. Bonne journée !",
+     "da": "Mzyan bzzaf, choukran. Nhar mabrouk!"
+    },
+    {
+     "speaker": "Claire",
+     "en": "Merci, à bientôt !",
+     "da": "Choukran, nchoufouk 9rib!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Chno smiyt jaret ljdida?",
+     "options": [
+      "Claire",
+      "Sarah",
+      "Nouha",
+      "Madame Dubois"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Nouha va très bien.",
+     "statement_da": "Nouha labas 3liha bzzaf.",
+     "answer": true
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "Bonne journée !",
+     "question_da": "Sem3i: chno kat3ni?",
+     "options": [
+      "Nhar mabrouk!",
+      "Layla sa3ida!",
+      "Mer7ba!",
+      "Sme7li!"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Elles se disent « tu ».",
+     "statement_da": "Kayt9oulo `tu` binathom.",
+     "answer": false,
+     "explain_da": "La, kaysta3mlo `vous` 7it ma kayt3erfouch mzyan."
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "Bonjour !",
+     "da": "Salam!",
+     "pron": "bon-jour"
+    },
+    {
+     "target_en": "Je m'appelle Nouha.",
+     "da": "Smiyti Nouha.",
+     "pron": "je ma-pèl nou-a"
+    },
+    {
+     "target_en": "Enchantée !",
+     "da": "Metcherfa!",
+     "pron": "an-chan-té"
+    },
+    {
+     "target_en": "Très bien, merci.",
+     "da": "Mzyan bzzaf, choukran.",
+     "pron": "trè byan, mèr-si"
+    },
+    {
+     "target_en": "Au revoir, à bientôt !",
+     "da": "Bslama, nchoufouk 9rib!",
+     "pron": "o re-vwar, a byan-to"
+    }
+   ],
+   "roleplay": {
+    "title_da": "Tta3arof m3a chi wa7ed jdid",
+    "context_da": "Nti f l'école dyal lfransawiya. Chi wa7ed jdid kaysellem 3lik. Jawbi b sotek.",
+    "turns": [
+     {
+      "bot_en": "Bonjour !",
+      "bot_da": "Salam!",
+      "expect_keywords": [
+       "bonjour",
+       "salut",
+       "bonsoir"
+      ],
+      "sample_en": "Bonjour !"
+     },
+     {
+      "bot_en": "Vous vous appelez comment ?",
+      "bot_da": "Chno smiytek?",
+      "expect_keywords": [
+       "je m'appelle",
+       "m'appelle",
+       "je suis",
+       "nouha"
+      ],
+      "sample_en": "Je m'appelle Nouha."
+     },
+     {
+      "bot_en": "Enchanté ! Comment allez-vous ?",
+      "bot_da": "Metcherf! Kidayra?",
+      "expect_keywords": [
+       "bien",
+       "ça va",
+       "merci"
+      ],
+      "sample_en": "Très bien, merci. Et vous ?"
+     },
+     {
+      "bot_en": "Très bien, merci. Au revoir !",
+      "bot_da": "Mzyan, choukran. Bslama!",
+      "expect_keywords": [
+       "au revoir",
+       "à bientôt",
+       "bonne journée",
+       "salut"
+      ],
+      "sample_en": "Au revoir, à bientôt !"
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "Tta3arof dyalek",
+   "prompt_da": "Ktbi 3-4 jomal: sellmi, 9oli smiytek, 9oli kifach nti, w sellmi melli tmchi.",
+   "helper_en": [
+    "Bonjour !",
+    "Je m'appelle …",
+    "Je suis …",
+    "Ça va bien, merci.",
+    "Au revoir !"
+   ],
+   "min_words": 12,
+   "keywords": [
+    "bonjour",
+    "appelle",
+    "merci"
+   ],
+   "model_en": "Bonjour ! Je m'appelle Nouha. Je suis marocaine. Ça va très bien, merci. Au revoir et à bientôt !"
+  }
+ },
+ {
+  "id": "l02",
+  "order": 2,
+  "level": "A1.1",
+  "emoji": "🔤",
+  "title_en": "L'alphabet, épeler et les nombres 0–20",
+  "title_da": "L7orouf, ttehjiya w l'ar9am 0–20",
+  "goals_da": [
+   "Ghadi t3erfi l7orouf b lfransawiya",
+   "Ghadi t9edri tehjji smiytek",
+   "Ghadi t3erfi l'ar9am men 0 l 20",
+   "Ghadi t9edri t9oli \"ma fhemtch\" w \"3awed 3afak\""
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "L7orouf (l'alphabet)",
+    "body_da": "L7orouf f lfransawiya homa nefs l7orouf dyal lingliziya, walakin kayt9raw b tari9a khra. Chi 7orouf s3ibin chwiya:\n\n- `E` = \"e\" (bhal \"ə\" sghira)\n- `I` = \"i\"\n- `U` = \"u\" (dirri fommek bhal \"ou\" w 9oli \"i\")\n- `G` = \"jé\" w `J` = \"ji\"\n- `H` = \"ach\", `R` = \"èr\", `W` = \"double vé\", `Y` = \"i grec\"\n\nBach tsewwli kifach katktb chi kelma: `Ça s'écrit comment ?` (kifach katktb?). Bach tjawbi: `N-O-U-H-A.`",
+    "examples": [
+     {
+      "en": "Ça s'écrit comment ?",
+      "da": "Kifach katktb?",
+      "pron": "sa sé-kri ko-man"
+     },
+     {
+      "en": "N-O-U-H-A.",
+      "da": "N-O-U-H-A.",
+      "pron": "èn, o, u, ach, a"
+     },
+     {
+      "en": "Vous pouvez épeler, s'il vous plaît ?",
+      "da": "T9der tehjji, 3afak?",
+      "pron": "vou pou-vé é-p-lé, sil vou plè"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "L'ar9am 0–20",
+    "body_da": "Had l'ar9am mohimmin bzzaf (ttilifoun, taman, l3mer).\n\n- 0 `zéro`, 1 `un`, 2 `deux`, 3 `trois`, 4 `quatre`, 5 `cinq`\n- 6 `six`, 7 `sept`, 8 `huit`, 9 `neuf`, 10 `dix`\n- 11 `onze`, 12 `douze`, 13 `treize`, 14 `quatorze`, 15 `quinze`, 16 `seize`\n- 17 `dix-sept`, 18 `dix-huit`, 19 `dix-neuf`, 20 `vingt`\n\nChofi: men 17 l 19 kanzido 10 + ra9m: `dix-sept` = 10 + 7. Sahla, bhal 7sab!",
+    "examples": [
+     {
+      "en": "J'ai deux sœurs.",
+      "da": "3ndi jouj khwatat.",
+      "pron": "jé deu seur"
+     },
+     {
+      "en": "Dix-sept.",
+      "da": "Sba3tach (17).",
+      "pron": "di-sèt"
+     },
+     {
+      "en": "Le numéro douze.",
+      "da": "Nemra tna3ch.",
+      "pron": "le nu-mé-ro douz"
+     },
+     {
+      "en": "Vingt dirhams.",
+      "da": "3echrin derham.",
+      "pron": "van dir-am"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Jomal mohimmin f l9ism",
+    "body_da": "Had ljomal ghadi t3awnek bzzaf melli ma katfhemich:\n\n- `Je ne comprends pas.` = Ma fhemtch.\n- `Vous pouvez répéter, s'il vous plaît ?` = T9der t3awed, 3afak?\n- `Plus lentement, s'il vous plaît.` = Bchwiya, 3afak.\n- `Qu'est-ce que ça veut dire ?` = Chno kat3ni?\n- `Comment on dit « choukran » en français ?` = Kifach kan9oulo \"choukran\" b lfransawiya?",
+    "examples": [
+     {
+      "en": "Je ne comprends pas.",
+      "da": "Ma fhemtch.",
+      "pron": "je ne kom-pran pa"
+     },
+     {
+      "en": "Vous pouvez répéter, s'il vous plaît ?",
+      "da": "T9der t3awed, 3afak?",
+      "pron": "vou pou-vé ré-pé-té, sil vou plè"
+     },
+     {
+      "en": "Qu'est-ce que ça veut dire ?",
+      "da": "Chno kat3ni?",
+      "pron": "kès-ke sa veu dir"
+     },
+     {
+      "en": "Plus lentement, s'il vous plaît.",
+      "da": "Bchwiya, 3afak.",
+      "pron": "plu lan-te-man, sil vou plè"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "zéro",
+      "da": "zero / sifr",
+      "emoji": "0️⃣",
+      "pron": "zé-ro",
+      "example_en": "Zéro, six, douze.",
+      "example_da": "Zero, setta, tna3ch."
+     },
+     {
+      "en": "un",
+      "da": "wa7ed",
+      "emoji": "1️⃣",
+      "pron": "an",
+      "example_en": "Un café, s'il vous plaît.",
+      "example_da": "Wa7ed lka7wa, 3afak."
+     },
+     {
+      "en": "deux",
+      "da": "jouj",
+      "emoji": "2️⃣",
+      "pron": "deu",
+      "example_en": "Deux thés, s'il vous plaît.",
+      "example_da": "Jouj atay, 3afak."
+     },
+     {
+      "en": "trois",
+      "da": "tlata",
+      "emoji": "3️⃣",
+      "pron": "trwa",
+      "example_en": "J'ai trois enfants.",
+      "example_da": "3ndi tlata dlwlad."
+     },
+     {
+      "en": "cinq",
+      "da": "khamsa",
+      "emoji": "5️⃣",
+      "pron": "sank",
+      "example_en": "Cinq dirhams.",
+      "example_da": "Khamsa derham."
+     },
+     {
+      "en": "dix",
+      "da": "3echra",
+      "emoji": "🔟",
+      "pron": "dis",
+      "example_en": "Dix minutes.",
+      "example_da": "3echr d9aye9."
+     },
+     {
+      "en": "douze",
+      "da": "tna3ch",
+      "emoji": "🕛",
+      "pron": "douz",
+      "example_en": "Il a douze ans.",
+      "example_da": "3ndo tna3ch l3am."
+     },
+     {
+      "en": "quinze",
+      "da": "khmasta3ch",
+      "emoji": "🔢",
+      "pron": "kanz",
+      "example_en": "Quinze euros.",
+      "example_da": "Khmasta3ch euro."
+     },
+     {
+      "en": "vingt",
+      "da": "3echrin",
+      "emoji": "🔢",
+      "pron": "van",
+      "example_en": "Vingt personnes.",
+      "example_da": "3echrin wa7ed."
+     },
+     {
+      "en": "la lettre",
+      "da": "l7erf",
+      "emoji": "🔤",
+      "pron": "la lètr",
+      "example_en": "La lettre A.",
+      "example_da": "L7erf A."
+     },
+     {
+      "en": "le numéro",
+      "da": "nnemra / ra9m",
+      "emoji": "#️⃣",
+      "pron": "le nu-mé-ro",
+      "example_en": "Le numéro de téléphone.",
+      "example_da": "Nnemra dyal ttilifoun."
+     },
+     {
+      "en": "comprendre",
+      "da": "fhem",
+      "emoji": "💡",
+      "pron": "kom-prandr",
+      "example_en": "Je ne comprends pas.",
+      "example_da": "Ma fhemtch."
+     },
+     {
+      "en": "répéter",
+      "da": "3awed",
+      "emoji": "🔁",
+      "pron": "ré-pé-té",
+      "example_en": "Répétez, s'il vous plaît.",
+      "example_da": "3awed, 3afak."
+     },
+     {
+      "en": "lentement",
+      "da": "bchwiya",
+      "emoji": "🐢",
+      "pron": "lan-te-man",
+      "example_en": "Parlez lentement, s'il vous plaît.",
+      "example_da": "Tkellem bchwiya, 3afak."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "F lbiro dyal l'inscription",
+    "context_da": "Nouha katsejjel f l'école dyal lfransawiya. L'employé kayktb smiytha w nnemra dyalha.",
+    "lines": [
+     {
+      "speaker": "L'employé",
+      "en": "Bonjour, madame. Votre nom, s'il vous plaît ?",
+      "da": "Salam a lalla. Smiytek, 3afak?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Je m'appelle Nouha Alaoui.",
+      "da": "Smiyti Nouha Alaoui."
+     },
+     {
+      "speaker": "L'employé",
+      "en": "Pardon ? Ça s'écrit comment ?",
+      "da": "Sme7li? Kifach katktb?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "A-L-A-O-U-I.",
+      "da": "A-L-A-O-U-I."
+     },
+     {
+      "speaker": "L'employé",
+      "en": "Merci. Vous êtes dans la classe numéro quatorze.",
+      "da": "Choukran. Nti f l9ism nemra rba3tach."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Je ne comprends pas. Vous pouvez répéter, s'il vous plaît ?",
+      "da": "Ma fhemtch. T9der t3awed, 3afak?"
+     },
+     {
+      "speaker": "L'employé",
+      "en": "Classe quatorze. Un, quatre.",
+      "da": "L9ism rba3tach. Wa7ed, rb3a."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Ah, d'accord. Merci beaucoup !",
+      "da": "Ah, wakha. Choukran bzzaf!"
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "Ma t7chemich t9oli `Je ne comprends pas` wla `Plus lentement, s'il vous plaît`. Les Français kayfhmo w kay3awnou. Hadi machi 3iba, hadi hiya tari9a bach tt3ellmi!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "Ch7al howa `douze`?",
+    "options": [
+     "12",
+     "2",
+     "20",
+     "16"
+    ],
+    "answer": 0,
+    "explain_da": "`douze` = 12, `deux` = 2, `vingt` = 20, `seize` = 16."
+   },
+   {
+    "type": "mcq",
+    "question_da": "Ma fhemtich l'oustada. Chno t9ouli?",
+    "options": [
+     "Je ne comprends pas.",
+     "Je m'appelle Nouha.",
+     "Au revoir.",
+     "Enchantée."
+    ],
+    "answer": 0,
+    "explain_da": "`Je ne comprends pas` = ma fhemtch."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Quinze.",
+    "question_da": "Sem3i: achmen ra9m?",
+    "options": [
+     "15",
+     "5",
+     "14",
+     "50"
+    ],
+    "answer": 0,
+    "explain_da": "`quinze` = 15."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Vous pouvez répéter, s'il vous plaît ?",
+    "question_da": "Sem3i: chno bgha?",
+    "options": [
+     "Bgha y3awed lih.",
+     "Bgha ymchi.",
+     "Bgha ychri.",
+     "Bgha ysellem."
+    ],
+    "answer": 0,
+    "explain_da": "`répéter` = 3awed."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli ra9m m3a lkelma dyalo",
+    "pairs": [
+     {
+      "en": "trois",
+      "da": "3"
+     },
+     {
+      "en": "sept",
+      "da": "7"
+     },
+     {
+      "en": "onze",
+      "da": "11"
+     },
+     {
+      "en": "seize",
+      "da": "16"
+     },
+     {
+      "en": "vingt",
+      "da": "20"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Ça s'écrit ___ ?",
+    "options": [
+     "comment",
+     "merci",
+     "bonjour"
+    ],
+    "answer": "comment",
+    "hint_da": "Kifach…?",
+    "explain_da": "`comment` = kifach."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Dix + huit = ___.",
+    "answers": [
+     "dix-huit",
+     "dix huit",
+     "18"
+    ],
+    "hint_da": "10 + 8",
+    "explain_da": "10 + 8 = `dix-huit` (18)."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "« Seize » c'est 6.",
+    "statement_da": "`seize` = 6.",
+    "answer": false,
+    "explain_da": "La, `seize` = 16. `six` = 6."
+   },
+   {
+    "type": "order",
+    "words": [
+     "comprends",
+     "ne",
+     "Je",
+     "pas."
+    ],
+    "answer": "Je ne comprends pas.",
+    "da": "Ma fhemtch."
+   },
+   {
+    "type": "order",
+    "words": [
+     "s'il",
+     "plaît.",
+     "lentement,",
+     "Plus",
+     "vous"
+    ],
+    "answer": "Plus lentement, s'il vous plaît.",
+    "da": "Bchwiya, 3afak."
+   },
+   {
+    "type": "translate",
+    "da": "Ma fhemtch.",
+    "answers": [
+     "Je ne comprends pas.",
+     "Je comprends pas."
+    ],
+    "hint_en": "Je ne … pas.",
+    "explain_da": "Nnafy f lfransawiya: `ne` 9bel lfi3l w `pas` men ba3d."
+   },
+   {
+    "type": "translate",
+    "da": "Kifach katktb?",
+    "answers": [
+     "Ça s'écrit comment ?",
+     "Comment ça s'écrit ?",
+     "Comment ça s'écrit"
+    ],
+    "hint_en": "Ça s'écrit …",
+    "explain_da": "`s'écrire` = tktb."
+   },
+   {
+    "type": "dictation",
+    "say_en": "Douze, quinze, vingt.",
+    "da": "Tna3ch, khmasta3ch, 3echrin.",
+    "explain_da": "`vingt` katktb b `gt` walakin kat9ra \"van\"."
+   },
+   {
+    "type": "speak",
+    "target_en": "Vous pouvez répéter, s'il vous plaît ?",
+    "da": "T9der t3awed, 3afak?",
+    "pron": "vou pou-vé ré-pé-té, sil vou plè"
+   }
+  ],
+  "reading": {
+   "title_en": "Le numéro de Nouha",
+   "title_da": "Nnemra dyal Nouha",
+   "emoji": "📖",
+   "text_en": "Nouha est à l'école de français. Dans sa classe, il y a seize étudiants. La professeure dit : « Ouvrez le livre à la page onze. » Nouha ne comprend pas. Elle dit : « Pardon, vous pouvez répéter, s'il vous plaît ? » La professeure répète : « Page onze. Un, un. » Après, Nouha donne son numéro de téléphone à Sarah : zéro six, douze, quinze, dix-huit, vingt. Sarah dit : « Merci, Nouha ! »",
+   "text_da": "Nouha f l'école dyal lfransawiya. F l9ism dyalha kaynin settach talib. L'oustada kat9oul: \"7elo lktab f ssaf7a 7dach.\" Nouha ma fhmatch. Kat9oul: \"Sme7li, t9edri t3awdi, 3afak?\" L'oustada kat3awed: \"Ssaf7a 7dach. Wa7ed, wa7ed.\" Men ba3d, Nouha kat3ti nnemra dyalha l Sarah: zero setta, tna3ch, khmasta3ch, tmenta3ch, 3echrin. Sarah kat9oul: \"Choukran, Nouha!\"",
+   "glossary": [
+    {
+     "en": "l'école",
+     "da": "lmedrasa"
+    },
+    {
+     "en": "étudiants",
+     "da": "tolaba"
+    },
+    {
+     "en": "ouvrez",
+     "da": "7elo"
+    },
+    {
+     "en": "le livre",
+     "da": "lktab"
+    },
+    {
+     "en": "la page",
+     "da": "ssaf7a"
+    },
+    {
+     "en": "elle donne",
+     "da": "kat3ti"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Ch7al men talib f l9ism?",
+     "options": [
+      "16",
+      "6",
+      "11",
+      "20"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mcq",
+     "question_da": "F achmen saf7a khass y7elo lktab?",
+     "options": [
+      "11",
+      "1",
+      "12",
+      "15"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Nouha comprend tout de suite.",
+     "statement_da": "Nouha fhmat dghya.",
+     "answer": false,
+     "explain_da": "La, tlbat men l'oustada t3awed."
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Nouha donne son numéro à Sarah.",
+     "statement_da": "Nouha 3tat nnemra dyalha l Sarah.",
+     "answer": true
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "Nnemra dyal ttilifoun",
+   "emoji": "🎧",
+   "pre_da": "Sem3i Omar w Nouha. Omar kaytleb nnemra dyalha. Rakkzi 3la l'ar9am.",
+   "lines": [
+    {
+     "speaker": "Omar",
+     "en": "Nouha, c'est quoi ton numéro de téléphone ?",
+     "da": "Nouha, chno hiya nnemra dyalek?"
+    },
+    {
+     "speaker": "Nouha",
+     "en": "C'est le zéro six, dix-neuf, quatorze, deux, cinq.",
+     "da": "Hiya zero setta, tsa3tach, rba3tach, jouj, khamsa."
+    },
+    {
+     "speaker": "Omar",
+     "en": "Pardon ? Plus lentement, s'il te plaît.",
+     "da": "Sme7li? Bchwiya, 3afak."
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Zéro six… dix-neuf… quatorze… deux… cinq.",
+     "da": "Zero setta… tsa3tach… rba3tach… jouj… khamsa."
+    },
+    {
+     "speaker": "Omar",
+     "en": "Merci ! Et ton nom de famille, ça s'écrit comment ?",
+     "da": "Choukran! W ssmiya lla9ab dyalek, kifach katktb?"
+    },
+    {
+     "speaker": "Nouha",
+     "en": "A-L-A-O-U-I.",
+     "da": "A-L-A-O-U-I."
+    },
+    {
+     "speaker": "Omar",
+     "en": "Parfait, merci !",
+     "da": "Mzyan, choukran!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "truefalse",
+     "statement_en": "Omar demande le numéro de Nouha.",
+     "statement_da": "Omar tleb nnemra dyal Nouha.",
+     "answer": true
+    },
+    {
+     "type": "mcq",
+     "question_da": "Chno ra9m men ba3d `zéro six`?",
+     "options": [
+      "19",
+      "9",
+      "17",
+      "16"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "Plus lentement, s'il te plaît.",
+     "question_da": "Sem3i: chno bgha Omar?",
+     "options": [
+      "Bchwiya 3afak.",
+      "3awed b sot 3ali.",
+      "Ktbha liya.",
+      "Bslama."
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mcq",
+     "question_da": "Kifach katktb lla9ab dyal Nouha?",
+     "options": [
+      "ALAOUI",
+      "ALAWI",
+      "ALLAOUI",
+      "ALOUI"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "Un, deux, trois, quatre, cinq.",
+     "da": "Wa7ed, jouj, tlata, rb3a, khamsa.",
+     "pron": "an, deu, trwa, katr, sank"
+    },
+    {
+     "target_en": "Six, sept, huit, neuf, dix.",
+     "da": "Setta, sb3a, tmenya, ts3ud, 3echra.",
+     "pron": "sis, sèt, uit, neuf, dis"
+    },
+    {
+     "target_en": "Je ne comprends pas.",
+     "da": "Ma fhemtch.",
+     "pron": "je ne kom-pran pa"
+    },
+    {
+     "target_en": "Vous pouvez répéter, s'il vous plaît ?",
+     "da": "T9der t3awed, 3afak?",
+     "pron": "vou pou-vé ré-pé-té, sil vou plè"
+    },
+    {
+     "target_en": "Ça s'écrit comment ?",
+     "da": "Kifach katktb?",
+     "pron": "sa sé-kri ko-man"
+    }
+   ],
+   "roleplay": {
+    "title_da": "F l'inscription",
+    "context_da": "Nti katsejjli f chi l'école. L'employé kaysewlek. Jawbi b sotek.",
+    "turns": [
+     {
+      "bot_en": "Bonjour ! Votre nom, s'il vous plaît ?",
+      "bot_da": "Salam! Smiytek, 3afak?",
+      "expect_keywords": [
+       "je m'appelle",
+       "je suis",
+       "nouha",
+       "m'appelle"
+      ],
+      "sample_en": "Je m'appelle Nouha."
+     },
+     {
+      "bot_en": "Ça s'écrit comment ?",
+      "bot_da": "Kifach katktb?",
+      "expect_keywords": [
+       "nouha"
+      ],
+      "sample_en": "N-O-U-H-A."
+     },
+     {
+      "bot_en": "Vous êtes dans la classe dix-sept.",
+      "bot_da": "Nti f l9ism 17.",
+      "expect_keywords": [
+       "répéter",
+       "comprends pas",
+       "pardon",
+       "lentement",
+       "merci"
+      ],
+      "sample_en": "Pardon, vous pouvez répéter, s'il vous plaît ?"
+     },
+     {
+      "bot_en": "Classe dix-sept. Au revoir !",
+      "bot_da": "L9ism 17. Bslama!",
+      "expect_keywords": [
+       "merci",
+       "au revoir",
+       "à bientôt"
+      ],
+      "sample_en": "Merci beaucoup. Au revoir !"
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "L'ar9am dyalek",
+   "prompt_da": "Ktbi smiytek b l7orouf, w ktbi 3 ar9am mohimmin lik b lfransawiya (mital: ch7al men khou 3ndek, nnemra dyal ddar...).",
+   "helper_en": [
+    "Je m'appelle …",
+    "Ça s'écrit …",
+    "J'ai … frères.",
+    "Le numéro …"
+   ],
+   "min_words": 12,
+   "keywords": [
+    "appelle",
+    "écrit"
+   ],
+   "model_en": "Je m'appelle Nouha. Ça s'écrit N-O-U-H-A. J'ai deux frères et trois sœurs. Ma maison, c'est le numéro dix-huit."
+  }
+ }
+]

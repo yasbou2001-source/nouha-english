@@ -1,0 +1,196 @@
+[
+{
+ "id": "l21", "order": 21, "level": "A2.2", "emoji": "💼",
+ "title_en": "Le travail",
+ "title_da": "Lkhedma",
+ "goals_da": ["Ghadi t3erfi smiyat lkhdayem (rajel w mra)", "Ghadi t7ki 3la lkhedma dyalek: chno katdiri, fin, ch7al men sa3a", "Ghadi twjjdi rassek l entretien d'embauche b lfransawiya"],
+ "sections": [
+  {"type": "explain", "title_da": "Lkhdayem: rajel w mra", "body_da": "F lfransawiya bzzaf d lkhdayem katbeddel m3a mra:\n\n- `-eur` → `-euse`: `vendeur` → `vendeuse`, `coiffeur` → `coiffeuse`\n- `-ier` → `-ière`: `infirmier` → `infirmière`, `cuisinier` → `cuisinière`\n- `-ien` → `-ienne`: `informaticien` → `informaticienne`, `pharmacien` → `pharmacienne`\n- `-teur` → `-trice`: `directeur` → `directrice`, `acteur` → `actrice`\n- chi wa7din ma katbeddelch: `médecin`, `secrétaire`, `comptable`, `professeur(e)`\n\nMohimm: m3a lkhedma ma kan9oulouch `un` / `une`: `Je suis infirmière.` (machi \"je suis une infirmière\").", "examples": [{"en": "Je suis secrétaire.", "da": "Ana katiba / sekritira.", "pron": "je swi se-kré-tèr"}, {"en": "Ma sœur est infirmière.", "da": "Khti fermliya.", "pron": "ma seur è tan-fir-myèr"}, {"en": "Il est informaticien.", "da": "Howa mohandis f l'informatique.", "pron": "il è tan-for-ma-ti-syan"}, {"en": "Elle est directrice d'une école.", "da": "Hiya modira dyal medrasa.", "pron": "èl è di-rèk-tris dun né-kol"}]},
+  {"type": "explain", "title_da": "T7ki 3la lkhedma dyalek", "body_da": "- `Qu'est-ce que vous faites dans la vie ?` / `Quel est votre métier ?` = Chno katkhdmi?\n- `Je travaille dans une banque / dans un hôpital / dans un bureau.`\n- `Je travaille chez Renault.` (m3a smiyt charika → `chez`)\n- `Je travaille à mi-temps / à temps plein.` = Ness lwa9t / lwa9t kamel.\n- `Je cherche du travail.` = Kan9elleb 3la khedma.\n\nW bach t9oli chno khassek tdiri: `Je dois…`, `Il faut…`, `J'ai besoin de…` (kht7taj).", "examples": [{"en": "Je travaille dans un bureau depuis cinq ans.", "da": "Kankhdem f biro hadi khams snin.", "pron": "je tra-vay dan zan bu-ro de-pwi san kan"}, {"en": "Il travaille chez Royal Air Maroc.", "da": "Kaykhdem f Royal Air Maroc.", "pron": "il tra-vay ché rwa-yal èr ma-rok"}, {"en": "Je travaille à mi-temps.", "da": "Kankhdem ness lwa9t.", "pron": "je tra-vay a mi-tan"}, {"en": "Je cherche du travail.", "da": "Kan9elleb 3la khedma.", "pron": "je chèrch du tra-vay"}]},
+  {"type": "explain", "title_da": "L'entretien d'embauche", "body_da": "F l'entretien, ghadi ysewlouk had l2as2ila:\n\n- `Présentez-vous.` = 9eddmi rassek.\n- `Quelle est votre expérience ?` = Chno lkhibra dyalek?\n- `Pourquoi voulez-vous ce poste ?` = 3lach bghiti had lmansib?\n- `Quelles sont vos qualités ?` = Chno lmazaya dyalek?\n- `Vous parlez quelles langues ?`\n\nJawbi b jomal sahla: `J'ai travaillé trois ans comme…`, `Je suis sérieuse et organisée.`, `Je parle arabe, français et un peu anglais.`", "examples": [{"en": "Présentez-vous, s'il vous plaît.", "da": "9eddmi rassek, 3afak.", "pron": "pré-zan-té vou, sil vou plè"}, {"en": "J'ai travaillé trois ans comme vendeuse.", "da": "Khdemt tlata d snin biya3a.", "pron": "jé tra-va-yé trwa zan kom van-deuz"}, {"en": "Je suis sérieuse et organisée.", "da": "Ana jeddiya w mnadma.", "pron": "je swi sé-ryeuz é or-ga-ni-zé"}, {"en": "Je veux apprendre et progresser.", "da": "Bghit nt3ellem w ntwer.", "pron": "je veu a-prandr é pro-grè-sé"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "le travail", "da": "lkhedma", "emoji": "💼", "pron": "le tra-vay", "example_en": "J'aime mon travail.", "example_da": "Kanbghi lkhedma dyali."},
+   {"en": "le métier", "da": "l7erfa / lmihna", "emoji": "🧰", "pron": "le mé-tyé", "example_en": "C'est un beau métier.", "example_da": "Hadi mihna zwina."},
+   {"en": "l'entreprise", "da": "ccharika", "emoji": "🏢", "pron": "lan-tre-priz", "example_en": "Une grande entreprise.", "example_da": "Charika kbira."},
+   {"en": "le bureau", "da": "lbiro", "emoji": "🖥️", "pron": "le bu-ro", "example_en": "Je suis au bureau.", "example_da": "Ana f lbiro."},
+   {"en": "le salaire", "da": "lkhlass / ssalir", "emoji": "💰", "pron": "le sa-lèr", "example_en": "Le salaire est bon.", "example_da": "Lkhlass mzyan."},
+   {"en": "le collègue", "da": "ssa7eb f lkhedma", "emoji": "👥", "pron": "le ko-lèg", "example_en": "Mes collègues sont sympas.", "example_da": "Ss7abi f lkhedma drafa."},
+   {"en": "le directeur / la directrice", "da": "lmodir / lmodira", "emoji": "👩‍💼", "pron": "le di-rèk-teur / la di-rèk-tris", "example_en": "La directrice est en réunion.", "example_da": "Lmodira f lijtima3."},
+   {"en": "un / une secrétaire", "da": "katib(a) / sekritir", "emoji": "📋", "pron": "se-kré-tèr", "example_en": "Je suis secrétaire.", "example_da": "Ana sekritira."},
+   {"en": "un / une comptable", "da": "mo7aseb(a)", "emoji": "🧮", "pron": "kon-tabl", "example_en": "Mon frère est comptable.", "example_da": "Khouya mo7aseb."},
+   {"en": "un coiffeur / une coiffeuse", "da": "7ella9 / 7ella9a (koiffeuse)", "emoji": "💇‍♀️", "pron": "kwa-feur / kwa-feuz", "example_en": "Ma tante est coiffeuse.", "example_da": "Khalti koiffeuse."},
+   {"en": "le CV", "da": "ssira ddatiya (CV)", "emoji": "📄", "pron": "le sé-vé", "example_en": "J'envoie mon CV.", "example_da": "Kansifet CV dyali."},
+   {"en": "l'expérience", "da": "lkhibra", "emoji": "📈", "pron": "lèk-spé-ryans", "example_en": "J'ai deux ans d'expérience.", "example_da": "3ndi 3amayn d lkhibra."},
+   {"en": "une réunion", "da": "lijtima3", "emoji": "🗣️", "pron": "un ré-u-nyon", "example_en": "La réunion commence à dix heures.", "example_da": "Lijtima3 kaybda f l3achra."},
+   {"en": "sérieuse", "da": "jeddiya", "emoji": "🎯", "pron": "sé-ryeuz", "example_en": "Elle est sérieuse.", "example_da": "Hiya jeddiya."},
+   {"en": "organisée", "da": "mnadma", "emoji": "🗂️", "pron": "or-ga-ni-zé", "example_en": "Je suis très organisée.", "example_da": "Ana mnadma bzzaf."},
+   {"en": "avoir besoin de", "da": "7taj", "emoji": "🙏", "pron": "a-vwar be-zwan de", "example_en": "J'ai besoin d'aide.", "example_da": "Kan7taj lmosa3ada."}
+  ]},
+  {"type": "dialogue", "title_da": "Entretien d'embauche", "context_da": "Nouha f entretien f wa7d charika fransawiya f Kaza. Kat9elleb 3la mansib dyal assistante.", "lines": [
+   {"speaker": "La directrice", "en": "Bonjour, madame Alaoui. Asseyez-vous. Présentez-vous, s'il vous plaît.", "da": "Salam a madame Alaoui. Gelsi. 9eddmi rassek, 3afak."},
+   {"speaker": "Nouha", "en": "Bonjour. Je m'appelle Nouha Alaoui, j'ai trente ans et j'habite à Casablanca.", "da": "Salam. Smiyti Nouha Alaoui, 3ndi tlatin 3am w saakna f Kaza."},
+   {"speaker": "La directrice", "en": "Quelle est votre expérience ?", "da": "Chno lkhibra dyalek?"},
+   {"speaker": "Nouha", "en": "J'ai travaillé cinq ans comme secrétaire dans une banque.", "da": "Khdemt khams snin sekritira f banka."},
+   {"speaker": "La directrice", "en": "Pourquoi voulez-vous ce poste ?", "da": "3lach bghiti had lmansib?"},
+   {"speaker": "Nouha", "en": "Parce que j'aime le contact avec les clients et je veux progresser.", "da": "7it kanbghi nt3amel m3a lkliyan w bghit ntwer."},
+   {"speaker": "La directrice", "en": "Vous parlez quelles langues ?", "da": "Achmen lughat kathdri?"},
+   {"speaker": "Nouha", "en": "Je parle arabe, français et un peu anglais. J'apprends tous les jours.", "da": "Kanhder l3arbiya, lfransawiya w chwiya d lingliziya. Kant3ellem kol nhar."},
+   {"speaker": "La directrice", "en": "Très bien. Nous vous appellerons la semaine prochaine.", "da": "Mzyan bzzaf. Ghadi nttaslo bik ssimana jaya."}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "F l'entretien: sellmi b `Bonjour, madame / monsieur`, sta3mli `vous` dima, w jawbi b jomal 9sira w wad7in. Ila ma fhemtich so2al, 9oli: `Pardon, vous pouvez répéter la question ?` — hadi machi 3iba, hadi drafa w ti9a f nnefs!"}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "Mra li katkhdem f sbitar (fermliya):", "options": ["une infirmière", "un infirmier", "une infirmier", "une infirmièr"], "answer": 0, "explain_da": "`-ier` → `-ière` m3a mra."},
+  {"type": "mcq", "question_da": "Achmen jomla s7i7a?", "options": ["Je suis secrétaire.", "Je suis une secrétaire.", "Je secrétaire.", "J'ai secrétaire."], "answer": 0, "explain_da": "M3a lkhedma bla `un` / `une`."},
+  {"type": "listen_mcq", "say_en": "Je travaille à mi-temps.", "question_da": "Sem3i: kifach katkhdem?", "options": ["Ness lwa9t", "Lwa9t kamel", "F lil", "Ma katkhdemch"], "answer": 0, "explain_da": "`à mi-temps` = ness lwa9t."},
+  {"type": "listen_mcq", "say_en": "Pourquoi voulez-vous ce poste ?", "question_da": "Sem3i: chno so2al?", "options": ["3lach bghiti had lmansib?", "Chno smiytek?", "Fin saakna?", "Ch7al lkhlass?"], "answer": 0, "explain_da": "`pourquoi` = 3lach."},
+  {"type": "match", "instruction_da": "Wessli rajel m3a mra", "pairs": [{"en": "vendeur", "da": "vendeuse"}, {"en": "infirmier", "da": "infirmière"}, {"en": "directeur", "da": "directrice"}, {"en": "pharmacien", "da": "pharmacienne"}, {"en": "coiffeur", "da": "coiffeuse"}]},
+  {"type": "fill", "sentence_en": "Il travaille ___ Renault.", "options": ["chez", "dans", "à"], "answer": "chez", "hint_da": "M3a smiyt charika…", "explain_da": "M3a smiyt charika → `chez`."},
+  {"type": "fill", "sentence_en": "J'ai ___ de ton aide.", "options": ["besoin", "envie de", "faim"], "answer": "besoin", "hint_da": "Kan7taj…", "explain_da": "`avoir besoin de` = 7taj."},
+  {"type": "truefalse", "statement_en": "« Médecin » ne change pas pour une femme.", "statement_da": "`médecin` ma katbeddelch m3a mra.", "answer": true, "explain_da": "Iyeh: `elle est médecin`."},
+  {"type": "order", "words": ["dans", "Je", "banque.", "travaille", "une"], "answer": "Je travaille dans une banque.", "da": "Kankhdem f banka."},
+  {"type": "order", "words": ["organisée.", "suis", "sérieuse", "Je", "et"], "answer": "Je suis sérieuse et organisée.", "da": "Ana jeddiya w mnadma."},
+  {"type": "translate", "da": "Kan9elleb 3la khedma.", "answers": ["Je cherche du travail.", "Je cherche un travail.", "Je cherche un emploi."], "hint_en": "Je cherche …", "explain_da": "`chercher` = 9elleb 3la."},
+  {"type": "translate", "da": "Khdemt tlata d snin biya3a.", "answers": ["J'ai travaillé trois ans comme vendeuse.", "J'ai été vendeuse pendant trois ans."], "hint_en": "J'ai travaillé trois ans comme …", "explain_da": "`comme` = b sfa / bhal."},
+  {"type": "dictation", "say_en": "La réunion commence à neuf heures.", "da": "Lijtima3 kaybda f ttes3ud.", "explain_da": "`réunion` b `é`."},
+  {"type": "speak", "target_en": "Je m'appelle Nouha. J'ai cinq ans d'expérience comme secrétaire.", "da": "Smiyti Nouha. 3ndi khams snin d lkhibra ka sekritira.", "pron": "je ma-pèl nou-a. jé san kan dèk-spé-ryans kom se-kré-tèr"}
+ ],
+ "reading": {"title_en": "Une annonce d'emploi", "title_da": "I3lan dyal lkhedma", "emoji": "📖",
+  "text_en": "Entreprise française à Casablanca recherche une assistante commerciale. Missions : répondre au téléphone, écrire des e-mails aux clients, organiser les réunions et préparer les documents. Profil : vous avez au moins deux ans d'expérience. Vous parlez arabe et français ; l'anglais est un plus. Vous êtes sérieuse, organisée et souriante. Nous offrons : un contrat à temps plein, un bon salaire et une formation. Horaires : du lundi au vendredi, de 9 h à 17 h. Envoyez votre CV avant le 30 novembre.",
+  "text_da": "Charika fransawiya f Kaza kat9elleb 3la mosa3ida tijariya. Lmahamm: tjawbi f ttilifoun, tktbi emails l lkliyan, tnddmi lijtima3at w twejjdi lwatha2i9. Lbrofil: 3ndek 3la l'a9al 3amayn d lkhibra. Kathdri l3arbiya w lfransawiya; lingliziya 7aja zayda mzyana. Nti jeddiya, mnadma w dima mbtasma. Kan3tiw: contrat lwa9t kamel, khlass mzyan w ttakwin. Lwa9t: men letnin l jjem3a, men 9 l 17. Sifti CV dyalek 9bel 30 nouanbir.",
+  "glossary": [{"en": "recherche", "da": "kat9elleb 3la"}, {"en": "missions", "da": "lmahamm"}, {"en": "répondre", "da": "jaweb"}, {"en": "au moins", "da": "3la l'a9al"}, {"en": "un plus", "da": "7aja zayda mzyana"}, {"en": "souriante", "da": "mbtasma"}, {"en": "une formation", "da": "takwin"}, {"en": "horaires", "da": "lwa9t dyal lkhedma"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Ch7al d lkhibra khass 3la l'a9al?", "options": ["3amayn", "3am", "Khams snin", "Walou"], "answer": 0},
+   {"type": "truefalse", "statement_en": "L'anglais est obligatoire.", "statement_da": "Lingliziya daroriya.", "answer": false, "explain_da": "La, `un plus` = 7aja zayda mzyana, machi daroriya."},
+   {"type": "mcq", "question_da": "Fo9ach katsali lkhedma?", "options": ["17:00", "9:00", "12:00", "18:00"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Le contrat est à temps plein.", "statement_da": "Contrat lwa9t kamel.", "answer": true}
+  ]},
+ "listening": {"title_da": "Nhar lewwel f lkhedma", "emoji": "🎧", "pre_da": "Nouha f nhar lewwel f lkhedma jdida. Ssa7btha f lkhedma Sophie katwerriha kolchi.", "lines": [
+   {"speaker": "Sophie", "en": "Bienvenue, Nouha ! Voici ton bureau.", "da": "Mer7ba Nouha! Ha howa lbiro dyalek."},
+   {"speaker": "Nouha", "en": "Merci ! Il est grand. Je commence à quelle heure le matin ?", "da": "Choukran! Kbir. Fo9ach kanbda f sbah?"},
+   {"speaker": "Sophie", "en": "À neuf heures. La pause déjeuner est à une heure.", "da": "F ttes3ud. Lpause dyal lghda f lwe7da."},
+   {"speaker": "Nouha", "en": "Et qui est le directeur ?", "da": "W chkoun howa lmodir?"},
+   {"speaker": "Sophie", "en": "C'est monsieur Martin. Il est gentil, mais très exigeant.", "da": "Howa monsieur Martin. Drif, walakin kaytleb bzzaf."},
+   {"speaker": "Nouha", "en": "D'accord. J'ai besoin d'un ordinateur ?", "da": "Wakha. Kan7taj pc?"},
+   {"speaker": "Sophie", "en": "Oui, l'informaticien va l'installer cet après-midi.", "da": "Iyeh, lmohandis d l'informatique ghadi yrakkbou had l3chiya."}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "Fo9ach katbda lkhedma?", "options": ["9:00", "8:00", "10:00", "13:00"], "answer": 0},
+   {"type": "listen_mcq", "say_en": "La pause déjeuner est à une heure.", "question_da": "Sem3i: fo9ach lghda?", "options": ["F lwe7da", "F tnach", "F jouj", "F ttes3ud"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Le directeur s'appelle monsieur Martin.", "statement_da": "Lmodir smiyto Martin.", "answer": true},
+   {"type": "truefalse", "statement_en": "Nouha a déjà son ordinateur.", "statement_da": "Nouha deja 3ndha pc.", "answer": false, "explain_da": "La, ghadi yrakkbouh had l3chiya."}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "Je travaille dans un bureau.", "da": "Kankhdem f biro.", "pron": "je tra-vay dan zan bu-ro"},
+   {"target_en": "J'ai trois ans d'expérience.", "da": "3ndi tlata d snin d lkhibra.", "pron": "jé trwa zan dèk-spé-ryans"},
+   {"target_en": "Je suis sérieuse et organisée.", "da": "Ana jeddiya w mnadma.", "pron": "je swi sé-ryeuz é or-ga-ni-zé"},
+   {"target_en": "Je parle arabe et français.", "da": "Kanhder l3arbiya w lfransawiya.", "pron": "je parl a-rab é fran-sè"},
+   {"target_en": "Pourquoi voulez-vous ce poste ?", "da": "3lach bghiti had lmansib?", "pron": "pour-kwa vou-lé vou se post"}
+  ],
+  "roleplay": {"title_da": "Entretien d'embauche", "context_da": "Nti f entretien d'embauche. Jawbi 3la l2as2ila dyal lmodira.", "turns": [
+   {"bot_en": "Bonjour. Présentez-vous, s'il vous plaît.", "bot_da": "Salam. 9eddmi rassek, 3afak.", "expect_keywords": ["je m'appelle", "j'ai", "ans", "j'habite"], "sample_en": "Bonjour. Je m'appelle Nouha, j'ai trente ans et j'habite à Casablanca."},
+   {"bot_en": "Quelle est votre expérience ?", "bot_da": "Chno lkhibra dyalek?", "expect_keywords": ["j'ai travaillé", "ans", "expérience", "comme"], "sample_en": "J'ai travaillé cinq ans comme secrétaire."},
+   {"bot_en": "Quelles sont vos qualités ?", "bot_da": "Chno lmazaya dyalek?", "expect_keywords": ["je suis", "sérieuse", "organisée", "souriante", "patiente"], "sample_en": "Je suis sérieuse, organisée et patiente."},
+   {"bot_en": "Vous parlez quelles langues ?", "bot_da": "Achmen lughat kathdri?", "expect_keywords": ["je parle", "arabe", "français", "anglais"], "sample_en": "Je parle arabe, français et un peu anglais."}
+  ]}
+ },
+ "writing": {"title_da": "9eddmi rassek l lkhedma", "prompt_da": "Ktbi paragraphe 9sir bach t9eddmi rassek l chi khedma: smiytek, lkhibra, lmazaya, llughat, w 3lach bghiti lkhedma.", "helper_en": ["Je m'appelle …", "J'ai … ans d'expérience comme …", "Je suis …", "Je parle …", "Je veux ce poste parce que …"], "min_words": 40, "keywords": ["expérience", "je suis", "je parle"], "model_en": "Je m'appelle Nouha Alaoui. J'ai trente ans et j'habite à Casablanca. J'ai cinq ans d'expérience comme secrétaire dans une banque. Je suis sérieuse, organisée et souriante. Je parle arabe, français et un peu anglais. Je veux ce poste parce que j'aime le contact avec les clients et je veux progresser."}
+},
+{
+ "id": "l22", "order": 22, "level": "A2.2", "emoji": "✈️",
+ "title_en": "Le voyage : l'aéroport et l'hôtel",
+ "title_da": "Ssafar: lmatar w lotil",
+ "goals_da": ["Ghadi t9edri t7jzi lotil b ttilifoun", "Ghadi tfhmi w thdri f lmatar", "Ghadi t9edri tchki b mochkil b l7tiram: `la clim ne marche pas`"],
+ "sections": [
+  {"type": "explain", "title_da": "F l'aéroport", "body_da": "- `Votre passeport, s'il vous plaît.` = Lpaspor dyalek, 3afak.\n- `Vous avez des bagages ?` = 3ndek lbagaj?\n- `Côté fenêtre ou côté couloir ?` = 7da ccherjem wla 7da lmamar?\n- `L'embarquement est à quelle heure ?` = Fo9ach ttal3a l ttiyara?\n- `Porte numéro 12.` = Lbab nemra 12.\n- `Le vol est en retard.` = Rri7la m3ettla.\n\nKelmat: `le billet` (lbiyye), `la carte d'embarquement`, `la valise` (lbalisa), `le vol` (rri7la).", "examples": [{"en": "Voici mon passeport et mon billet.", "da": "Ha lpaspor w lbiyye dyali.", "pron": "vwa-si mon pas-por é mon bi-yè"}, {"en": "Je voudrais une place côté fenêtre.", "da": "Bghit blassa 7da ccherjem.", "pron": "je vou-drè un plas ko-té fe-nètr"}, {"en": "L'embarquement est à quelle heure ?", "da": "Fo9ach ttal3a l ttiyara?", "pron": "lan-bar-ke-man è ta kèl eur"}, {"en": "Le vol pour Paris est en retard.", "da": "Rri7la l Paris m3ettla.", "pron": "le vol pour pa-ri è tan re-tar"}]},
+  {"type": "explain", "title_da": "T7jzi f lotil", "body_da": "- `Je voudrais réserver une chambre, s'il vous plaît.` = Bghit n7jez bit, 3afak.\n- `Pour combien de nuits ?` = Ch7al men lila?\n- `Pour deux personnes / pour une personne.`\n- `Une chambre double / simple.` = Bit l jouj / l wa7ed.\n- `Le petit-déjeuner est compris ?` = Lftour dakhel f taman?\n- `C'est combien la nuit ?` = Ch7al l lila?\n\nF lwsoul: `J'ai une réservation au nom d'Alaoui.` = 3ndi 7ajz b smiyt Alaoui.", "examples": [{"en": "Je voudrais réserver une chambre double.", "da": "Bghit n7jez bit l jouj.", "pron": "je vou-drè ré-zèr-vé un chanbr doubl"}, {"en": "Pour trois nuits, du 5 au 8 juillet.", "da": "Tlata d lyali, men 5 l 8 youlyouz.", "pron": "pour trwa nwi, du sank o uit jwi-yè"}, {"en": "Le petit-déjeuner est compris ?", "da": "Lftour dakhel?", "pron": "le pe-ti dé-jeu-né è kon-pri"}, {"en": "J'ai une réservation au nom d'Alaoui.", "da": "3ndi 7ajz b smiyt Alaoui.", "pron": "jé un ré-zèr-va-syon o non da-la-wi"}]},
+  {"type": "explain", "title_da": "Mochkil f lotil", "body_da": "Bach tchki b l7tiram, bdi b `Excusez-moi` w sta3mli `ne… pas`:\n\n- `La climatisation ne marche pas.` = Lclim ma khddamach.\n- `Il n'y a pas de serviettes.` = Makaynch lfouta.\n- `La chambre est sale.` = Lbit mwessekh.\n- `Il y a trop de bruit.` = Kayn ssda3 bzzaf.\n- `Le wifi ne fonctionne pas.`\n\nW tlbi: `Vous pourriez changer de chambre ?` / `Vous pourriez envoyer quelqu'un ?` (t9der tsifet chi wa7ed?).", "examples": [{"en": "Excusez-moi, la clim ne marche pas.", "da": "Sme7li, lclim ma khddamach.", "pron": "èk-sku-zé mwa, la klim ne march pa"}, {"en": "Il n'y a pas de serviettes dans la salle de bains.", "da": "Makaynch lfouta f l7mmam.", "pron": "il nya pa de sèr-vyèt dan la sal de ban"}, {"en": "Vous pourriez changer ma chambre ?", "da": "T9der tbeddel liya lbit?", "pron": "vou pou-ryé chan-jé ma chanbr"}, {"en": "Il y a trop de bruit.", "da": "Kayn ssda3 bzzaf.", "pron": "il ya tro de brwi"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "l'aéroport", "da": "lmatar", "emoji": "🛫", "pron": "la-é-ro-por", "example_en": "Je vais à l'aéroport.", "example_da": "Ghadi l lmatar."},
+   {"en": "l'avion", "da": "ttiyara", "emoji": "✈️", "pron": "la-vyon", "example_en": "L'avion part à midi.", "example_da": "Ttiyara katkhrej f tnach."},
+   {"en": "le vol", "da": "rri7la (dyal ttiyara)", "emoji": "🛩️", "pron": "le vol", "example_en": "Le vol dure trois heures.", "example_da": "Rri7la katdoum tlata d swaye3."},
+   {"en": "le passeport", "da": "lpaspor", "emoji": "🛂", "pron": "le pas-por", "example_en": "N'oublie pas ton passeport !", "example_da": "Ma tensaych lpaspor dyalek!"},
+   {"en": "le billet", "da": "lbiyye / ttaskira", "emoji": "🎫", "pron": "le bi-yè", "example_en": "J'ai acheté mon billet.", "example_da": "Chrit lbiyye dyali."},
+   {"en": "la valise", "da": "lbalisa", "emoji": "🧳", "pron": "la va-liz", "example_en": "Ma valise est lourde.", "example_da": "Lbalisa dyali t9ila."},
+   {"en": "en retard", "da": "m3ettel", "emoji": "⏰", "pron": "an re-tar", "example_en": "Le train est en retard.", "example_da": "Ttran m3ettel."},
+   {"en": "l'hôtel", "da": "lotil", "emoji": "🏨", "pron": "lo-tèl", "example_en": "Un hôtel près de la plage.", "example_da": "Lotil 9rib men lb7er."},
+   {"en": "réserver", "da": "7jez", "emoji": "📞", "pron": "ré-zèr-vé", "example_en": "J'ai réservé une chambre.", "example_da": "7jezt bit."},
+   {"en": "une nuit", "da": "lila", "emoji": "🌙", "pron": "un nwi", "example_en": "C'est cinq cents dirhams la nuit.", "example_da": "Khams miya derham l lila."},
+   {"en": "la clé", "da": "ssarout", "emoji": "🗝️", "pron": "la klé", "example_en": "Voici la clé de votre chambre.", "example_da": "Ha ssarout dyal lbit dyalek."},
+   {"en": "la serviette", "da": "lfouta", "emoji": "🧺", "pron": "la sèr-vyèt", "example_en": "Il n'y a pas de serviette.", "example_da": "Makaynch lfouta."},
+   {"en": "la climatisation", "da": "lclim", "emoji": "❄️", "pron": "la kli-ma-ti-za-syon", "example_en": "La climatisation est en panne.", "example_da": "Lclim khasra."},
+   {"en": "marcher (fonctionner)", "da": "khdem (l'ala)", "emoji": "⚙️", "pron": "mar-ché", "example_en": "La télé ne marche pas.", "example_da": "Ttilfaza ma khddamach."},
+   {"en": "la réception", "da": "l'accueil / rrisibcion", "emoji": "🛎️", "pron": "la ré-sèp-syon", "example_en": "Appelez la réception.", "example_da": "Ttasel b l'accueil."},
+   {"en": "compris", "da": "dakhel (f taman)", "emoji": "✅", "pron": "kon-pri", "example_en": "Le petit-déjeuner est compris.", "example_da": "Lftour dakhel."}
+  ]},
+  {"type": "dialogue", "title_da": "F lotil f Paris", "context_da": "Nouha wslat l Paris. Kat dkhol l lotil.", "lines": [
+   {"speaker": "Le réceptionniste", "en": "Bonsoir, madame. Bienvenue à l'hôtel Lumière.", "da": "Msa lkhir a lalla. Mer7ba bik f lotil Lumière."},
+   {"speaker": "Nouha", "en": "Bonsoir. J'ai une réservation au nom d'Alaoui.", "da": "Msa lkhir. 3ndi 7ajz b smiyt Alaoui."},
+   {"speaker": "Le réceptionniste", "en": "Oui, une chambre simple pour quatre nuits. Votre passeport, s'il vous plaît.", "da": "Iyeh, bit l wa7ed l rb3 lyali. Lpaspor dyalek, 3afak."},
+   {"speaker": "Nouha", "en": "Voilà. Le petit-déjeuner est compris ?", "da": "Tfeddel. Lftour dakhel?"},
+   {"speaker": "Le réceptionniste", "en": "Oui, il est servi de sept heures à dix heures.", "da": "Iyeh, kayt9eddem men ssab3a l l3achra."},
+   {"speaker": "Nouha", "en": "Parfait. Et il y a le wifi dans la chambre ?", "da": "Mzyan. W kayn lwifi f lbit?"},
+   {"speaker": "Le réceptionniste", "en": "Oui, voici le code. Votre chambre est la 215, au deuxième étage.", "da": "Iyeh, ha lcode. Lbit dyalek 215, f tta9 ttani."},
+   {"speaker": "Nouha", "en": "Merci beaucoup. Bonne soirée !", "da": "Choukran bzzaf. Layla sa3ida!"}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "F ssafar, `Je voudrais…` w `Vous pourriez…` homa ss7ab dyalek! Ktbi f ttilifoun dyalek 5 jomal mohimmin 9bel ma tsafri. W dima khlli lpaspor w l7ajz (réservation) f wa7d blassa sahla."}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "\"Bghit n7jez bit\" b lfransawiya?", "options": ["Je voudrais réserver une chambre.", "Je veux une chambre réserver.", "J'ai réservé chambre.", "Je réserve à chambre."], "answer": 0, "explain_da": "`je voudrais` + `réserver`."},
+  {"type": "mcq", "question_da": "Lclim ma khddamach. Kifach t9ouli?", "options": ["La climatisation ne marche pas.", "La climatisation ne pas marche.", "La climatisation est marche.", "Pas de marche climatisation."], "answer": 0, "explain_da": "`ne marche pas` = ma khddamach."},
+  {"type": "listen_mcq", "say_en": "L'embarquement est à quatorze heures, porte douze.", "question_da": "Sem3i: achmen bab?", "options": ["12", "14", "2", "20"], "answer": 0, "explain_da": "`porte douze` = lbab 12."},
+  {"type": "listen_mcq", "say_en": "Le vol est en retard d'une heure.", "question_da": "Sem3i: chno w9e3?", "options": ["Rri7la m3ettla sa3a", "Rri7la tlghat", "Rri7la wslat bekri", "Lbalisa dé3at"], "answer": 0, "explain_da": "`en retard` = m3ettel."},
+  {"type": "match", "instruction_da": "Wessli lkelma m3a lma3na", "pairs": [{"en": "la valise", "da": "lbalisa", "emoji": "🧳"}, {"en": "le billet", "da": "lbiyye", "emoji": "🎫"}, {"en": "le passeport", "da": "lpaspor", "emoji": "🛂"}, {"en": "l'avion", "da": "ttiyara", "emoji": "✈️"}, {"en": "une nuit", "da": "lila", "emoji": "🌙"}]},
+  {"type": "fill", "sentence_en": "C'est combien ___ nuit ?", "options": ["la", "par la", "une"], "answer": "la", "hint_da": "Ch7al l lila…", "explain_da": "`C'est combien la nuit ?`"},
+  {"type": "fill", "sentence_en": "J'ai une réservation au ___ d'Alaoui.", "options": ["nom", "numéro", "prénom de"], "answer": "nom", "hint_da": "B smiyt…", "explain_da": "`au nom de` = b smiyt."},
+  {"type": "truefalse", "statement_en": "« Le petit-déjeuner est compris » veut dire qu'on ne paie pas en plus.", "statement_da": "`compris` = dakhel f taman, ma katkhellsich zyada.", "answer": true},
+  {"type": "order", "words": ["changer", "pourriez", "Vous", "chambre", "de", "?"], "answer": "Vous pourriez changer de chambre ?", "da": "T9der tbeddel lbit?"},
+  {"type": "order", "words": ["place", "Je", "une", "voudrais", "fenêtre.", "côté"], "answer": "Je voudrais une place côté fenêtre.", "da": "Bghit blassa 7da ccherjem."},
+  {"type": "translate", "da": "Makaynch lfouta.", "answers": ["Il n'y a pas de serviettes.", "Il n'y a pas de serviette."], "hint_en": "Il n'y a pas de …", "explain_da": "`il n'y a pas de` + smiya."},
+  {"type": "translate", "da": "Lftour dakhel?", "answers": ["Le petit-déjeuner est compris ?", "Est-ce que le petit-déjeuner est compris ?"], "hint_en": "Le petit-déjeuner est …", "explain_da": "`compris` = dakhel f taman."},
+  {"type": "dictation", "say_en": "Voici mon passeport et mon billet.", "da": "Ha lpaspor w lbiyye dyali.", "explain_da": "`billet`: `t` ma kaytsem3ch."},
+  {"type": "speak", "target_en": "Bonjour, je voudrais réserver une chambre pour deux nuits.", "da": "Salam, bghit n7jez bit l jouj lyali.", "pron": "bon-jour, je vou-drè ré-zèr-vé un chanbr pour deu nwi"}
+ ],
+ "reading": {"title_en": "Un e-mail à l'hôtel", "title_da": "Email l lotil", "emoji": "📖",
+  "text_en": "Madame, Monsieur, je voudrais réserver une chambre double dans votre hôtel pour trois nuits, du 12 au 15 juillet. Nous sommes deux adultes. Je voudrais une chambre calme, avec vue sur la mer si possible. Pourriez-vous me dire le prix par nuit ? Est-ce que le petit-déjeuner est compris ? Nous arriverons à l'aéroport d'Agadir vers vingt heures. Est-ce que l'hôtel propose un service de navette ? Je vous remercie par avance. Cordialement, Nouha Alaoui.",
+  "text_da": "Madame, Monsieur, bghit n7jez bit l jouj f lotil dyalkom l tlata d lyali, men 12 l 15 youlyouz. 7na jouj kbar. Bghit bit hadi, kaychouf 3la lb7er ila mumkin. T9edrou t9oulou liya taman l lila? Wach lftour dakhel? Ghadi nwslo l lmatar dyal Agadir ta9riban f tmenya d l3chiya. Wach lotil 3ndo navette (tomobil katjib nnas)? Choukran men daba. M3a ta7iyati, Nouha Alaoui.",
+  "glossary": [{"en": "une chambre double", "da": "bit l jouj"}, {"en": "avec vue sur la mer", "da": "kaychouf 3la lb7er"}, {"en": "si possible", "da": "ila mumkin"}, {"en": "vers vingt heures", "da": "ta9riban f 20:00"}, {"en": "une navette", "da": "navette (tomobil dyal lotil)"}, {"en": "je vous remercie par avance", "da": "choukran men daba"}, {"en": "cordialement", "da": "m3a ta7iyati"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Ch7al men lila?", "options": ["3", "2", "4", "15"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Nouha voyage seule.", "statement_da": "Nouha msafra bou7dha.", "answer": false, "explain_da": "La, `deux adultes` = jouj."},
+   {"type": "mcq", "question_da": "Fin ghadi ywslo?", "options": ["Lmatar dyal Agadir", "Lgar dyal Agadir", "Lmatar dyal Paris", "Kaza"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Nouha demande s'il y a une navette.", "statement_da": "Nouha katsewwel 3la navette.", "answer": true}
+  ]},
+ "listening": {"title_da": "Mochkil f lbit", "emoji": "🎧", "pre_da": "Omar kayttasel b l'accueil dyal lotil. Sem3i chno lmochkil.", "lines": [
+   {"speaker": "La réceptionniste", "en": "Réception, bonsoir.", "da": "L'accueil, msa lkhir."},
+   {"speaker": "Omar", "en": "Bonsoir. Je suis dans la chambre 304. La climatisation ne marche pas.", "da": "Msa lkhir. Ana f lbit 304. Lclim ma khddamach."},
+   {"speaker": "La réceptionniste", "en": "Je suis désolée, monsieur. J'envoie un technicien tout de suite.", "da": "Sme7li a sidi. Ghadi nsifet technicien daba."},
+   {"speaker": "Omar", "en": "Merci. Et il n'y a pas de serviettes dans la salle de bains.", "da": "Choukran. W makaynch lfouta f l7mmam."},
+   {"speaker": "La réceptionniste", "en": "Pas de problème, on vous apporte des serviettes.", "da": "Machi mochkil, ghadi njibou lik lfouta."},
+   {"speaker": "Omar", "en": "Parfait, merci beaucoup.", "da": "Mzyan, choukran bzzaf."}
+  ],
+  "questions": [
+   {"type": "listen_mcq", "say_en": "Je suis dans la chambre 304.", "question_da": "Sem3i: achmen bit?", "options": ["304", "314", "203", "340"], "answer": 0},
+   {"type": "mcq", "question_da": "Chno ma khddamch?", "options": ["Lclim", "Ttilfaza", "Lwifi", "Ddow"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Il manque des serviettes.", "statement_da": "Lfouta na9sa.", "answer": true},
+   {"type": "truefalse", "statement_en": "La réceptionniste refuse d'aider.", "statement_da": "Rrisibcioniste ma bghatch t3awen.", "answer": false, "explain_da": "La, ghadi tsifet technicien w lfouta."}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "Je voudrais réserver une chambre.", "da": "Bghit n7jez bit.", "pron": "je vou-drè ré-zèr-vé un chanbr"},
+   {"target_en": "Voici mon passeport.", "da": "Ha lpaspor dyali.", "pron": "vwa-si mon pas-por"},
+   {"target_en": "Le petit-déjeuner est compris ?", "da": "Lftour dakhel?", "pron": "le pe-ti dé-jeu-né è kon-pri"},
+   {"target_en": "La climatisation ne marche pas.", "da": "Lclim ma khddamach.", "pron": "la kli-ma-ti-za-syon ne march pa"},
+   {"target_en": "Le vol est en retard.", "da": "Rri7la m3ettla.", "pron": "le vol è tan re-tar"}
+  ],
+  "roleplay": {"title_da": "T7jzi f lotil", "context_da": "Nti kattasli b lotil bach t7jzi. Jawbi 3la l'accueil.", "turns": [
+   {"bot_en": "Hôtel Atlas, bonjour. Je peux vous aider ?", "bot_da": "Lotil Atlas, salam. N9der n3awnek?", "expect_keywords": ["je voudrais", "réserver", "chambre"], "sample_en": "Bonjour, je voudrais réserver une chambre."},
+   {"bot_en": "Pour combien de nuits ?", "bot_da": "Ch7al men lila?", "expect_keywords": ["nuits", "nuit", "deux", "trois", "pour"], "sample_en": "Pour trois nuits, s'il vous plaît."},
+   {"bot_en": "Pour combien de personnes ?", "bot_da": "Ch7al men wa7ed?", "expect_keywords": ["personnes", "personne", "deux", "une", "pour"], "sample_en": "Pour deux personnes."},
+   {"bot_en": "Très bien. C'est six cents dirhams la nuit.", "bot_da": "Mzyan. Setta d miya derham l lila.", "expect_keywords": ["compris", "petit-déjeuner", "d'accord", "merci", "parfait"], "sample_en": "D'accord. Le petit-déjeuner est compris ?"}
+  ]}
+ },
+ "writing": {"title_da": "Email bach t7jzi", "prompt_da": "Ktbi email l lotil: bghiti bit, ch7al men lila, ch7al men wa7ed, w sewwli 3la taman w lftour.", "helper_en": ["Madame, Monsieur,", "Je voudrais réserver …", "pour … nuits, du … au …", "Est-ce que le petit-déjeuner est compris ?", "Cordialement,"], "min_words": 40, "keywords": ["réserver", "nuits", "chambre"], "model_en": "Madame, Monsieur, je voudrais réserver une chambre double pour deux nuits, du 3 au 5 août. Nous sommes deux personnes. Je voudrais une chambre calme. Pourriez-vous me dire le prix par nuit ? Est-ce que le petit-déjeuner est compris ? Merci beaucoup. Cordialement, Nouha Alaoui."}
+}
+]

@@ -47,7 +47,16 @@ document.addEventListener('click', e => {
   Speech.speak(t.dataset.say, t.dataset.slow ? { rate: 0.62 } : {});
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') Speech.stop(); });
+function setupCourse() {
+  document.title = COURSE.id === 'fr' ? 'Nouha Français — T3ellmi lfransawiya b darija' : 'Nouha English — T3ellmi lingliziya b darija';
+  $('#brand-logo').textContent = COURSE.logo; $('#brand-name').textContent = COURSE.brand;
+  const other = COURSE.id === 'fr' ? COURSES.en : COURSES.fr;
+  const b = $('#course-switch'); b.textContent = `${COURSE.flag} ${COURSE.id.toUpperCase()} ⇄ ${other.flag}`;
+  b.title = `Bdli l ${other.da} (${other.name})`;
+  b.addEventListener('click', () => switchCourse(other.id));
+}
 function boot() {
+  setupCourse();
   Store.load();
   document.documentElement.classList.toggle('big', !!Store.state.settings.bigText);
   Speech.init();

@@ -1,0 +1,194 @@
+[
+{
+ "id": "l23", "order": 23, "level": "A2.2", "emoji": "📱",
+ "title_en": "Le téléphone, les messages et les e-mails",
+ "title_da": "Ttilifoun, lmessajat w l'emails",
+ "goals_da": ["Ghadi t9edri ttasli b ttilifoun b l7tiram", "Ghadi tfhmi w tkhelli messaj (répondeur)", "Ghadi tktbi email rasmi sghir"],
+ "sections": [
+  {"type": "explain", "title_da": "B ttilifoun", "body_da": "- `Allô ?` = Allo? (f lbdya)\n- `Bonjour, c'est Nouha Alaoui.` = Salam, m3ak Nouha Alaoui.\n- `Je pourrais parler à madame Dubois, s'il vous plaît ?` = N9der nhder m3a madame Dubois, 3afak?\n- `C'est de la part de qui ?` = Chkoun m3aya? / Men 3nd mn?\n- `Ne quittez pas.` = Bla ma t9te3. (tsenna)\n- `Elle n'est pas là.` = Ma kaynach.\n- `Vous voulez laisser un message ?` = Bghiti tkhelli messaj?\n- `Je rappellerai plus tard.` = Ghadi n3awed nttasel men ba3d.", "examples": [{"en": "Allô, bonjour. C'est Nouha Alaoui.", "da": "Allo, salam. M3ak Nouha Alaoui.", "pron": "a-lo, bon-jour. sè nou-a a-la-wi"}, {"en": "Je pourrais parler à monsieur Martin ?", "da": "N9der nhder m3a monsieur Martin?", "pron": "je pou-rè par-lé a me-syeu mar-tan"}, {"en": "Ne quittez pas, s'il vous plaît.", "da": "Tsenna, 3afak (bla ma t9te3).", "pron": "ne ki-té pa, sil vou plè"}, {"en": "Il n'est pas là. Vous voulez laisser un message ?", "da": "Ma kaynch. Bghiti tkhelli messaj?", "pron": "il nè pa la. vou vou-lé lè-sé an mè-saj"}]},
+  {"type": "explain", "title_da": "Tkhelli messaj", "body_da": "Ila ma jawbekch chi wa7ed, ghadi tsem3i: `Vous êtes bien sur la messagerie de… Laissez un message après le bip.`\n\nMessaj mzyan fih:\n1. Ssalam w smiytek: `Bonjour, c'est Nouha Alaoui.`\n2. 3lach kattasli: `J'appelle pour le rendez-vous de jeudi.`\n3. Nnemra: `Mon numéro est le 06 12 34 56 78.`\n4. Lkhatima: `Merci, bonne journée.`\n\n`J'appelle pour…` = Kanttasel 3la 9bel / bach…", "examples": [{"en": "J'appelle pour mon rendez-vous.", "da": "Kanttasel 3la 9bel rendez-vous dyali.", "pron": "ja-pèl pour mon ran-dé-vou"}, {"en": "Vous pouvez me rappeler ?", "da": "T9der t3awed tttasel biya?", "pron": "vou pou-vé me ra-p-lé"}, {"en": "Mon numéro est le 06 12 34 56 78.", "da": "Nnemra dyali 06 12 34 56 78.", "pron": "mon nu-mé-ro è le zé-ro si, douz, trant-katr, san-kant-si, swa-sant-dis-uit"}, {"en": "Merci, bonne journée.", "da": "Choukran, nhar mabrouk.", "pron": "mèr-si, bon jour-né"}]},
+  {"type": "explain", "title_da": "L'email rasmi", "body_da": "Email rasmi (l lidara, l lkhedma, l lmedrasa):\n\n- Lbdya: `Madame, Monsieur,` (ila ma kat3refich chkoun) wla `Bonjour Madame Dubois,`\n- Lmawdou3: `Je vous écris pour…` = Kanktb lik bach…\n- Ttalab: `Pourriez-vous… ?` / `Je voudrais savoir si…` (bghit n3ref wach…)\n- Lkhatima: `Je vous remercie.` + `Cordialement,` + smiytek.\n\nM3a s7ab: `Salut !` … `Bisous` / `À bientôt`.", "examples": [{"en": "Je vous écris pour demander une information.", "da": "Kanktb lik bach nsewwel 3la wa7d lma3louma.", "pron": "je vou zé-kri pour de-man-dé un nan-for-ma-syon"}, {"en": "Je voudrais savoir si le cours commence lundi.", "da": "Bghit n3ref wach dars kaybda nhar letnin.", "pron": "je vou-drè sa-vwar si le kour ko-mans lan-di"}, {"en": "Je vous remercie par avance.", "da": "Choukran men daba.", "pron": "je vou re-mèr-si par a-vans"}, {"en": "Cordialement, Nouha Alaoui.", "da": "M3a ta7iyati, Nouha Alaoui.", "pron": "kor-dyal-man, nou-a a-la-wi"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "appeler", "da": "ttasel / 3iyyet", "emoji": "📞", "pron": "a-p-lé", "example_en": "Je t'appelle ce soir.", "example_da": "Ghadi nttasel bik had l3chiya."},
+   {"en": "rappeler", "da": "3awed ttasel", "emoji": "🔁", "pron": "ra-p-lé", "example_en": "Je rappellerai demain.", "example_da": "Ghadi n3awed nttasel ghedda."},
+   {"en": "un message", "da": "messaj", "emoji": "💬", "pron": "an mè-saj", "example_en": "J'ai laissé un message.", "example_da": "Khellit messaj."},
+   {"en": "laisser", "da": "khella", "emoji": "📝", "pron": "lè-sé", "example_en": "Laissez un message après le bip.", "example_da": "Khelli messaj men ba3d lbip."},
+   {"en": "le portable", "da": "lportable", "emoji": "📱", "pron": "le por-tabl", "example_en": "Mon portable n'a plus de batterie.", "example_da": "Lportable dyali tfa."},
+   {"en": "un e-mail", "da": "email", "emoji": "📧", "pron": "an ni-mèl", "example_en": "J'envoie un e-mail.", "example_da": "Kansifet email."},
+   {"en": "envoyer", "da": "sifet", "emoji": "📤", "pron": "an-vwa-yé", "example_en": "Envoyez-moi le document.", "example_da": "Siftli lwatha2i9a."},
+   {"en": "recevoir", "da": "twessel b / stalem", "emoji": "📥", "pron": "re-se-vwar", "example_en": "J'ai reçu votre e-mail.", "example_da": "Twesselt b l'email dyalek."},
+   {"en": "répondre", "da": "jaweb", "emoji": "↩️", "pron": "ré-pondr", "example_en": "Elle ne répond pas.", "example_da": "Ma katjawebch."},
+   {"en": "ne quittez pas", "da": "tsenna (bla ma t9te3)", "emoji": "⏸️", "pron": "ne ki-té pa", "example_en": "Ne quittez pas, je vous la passe.", "example_da": "Tsenna, ghadi n3tiha lik."},
+   {"en": "occupé", "da": "mchghoul", "emoji": "⛔", "pron": "o-ku-pé", "example_en": "La ligne est occupée.", "example_da": "Lkhett mchghoul."},
+   {"en": "de la part de", "da": "men 3nd", "emoji": "🙋", "pron": "de la par de", "example_en": "C'est de la part de qui ?", "example_da": "Men 3nd mn?"},
+   {"en": "la pièce jointe", "da": "lmorfa9 (f l'email)", "emoji": "📎", "pron": "la pyès jwant", "example_en": "Mon CV est en pièce jointe.", "example_da": "CV dyali f lmorfa9."},
+   {"en": "cordialement", "da": "m3a ta7iyati", "emoji": "🤝", "pron": "kor-dyal-man", "example_en": "Cordialement, Nouha.", "example_da": "M3a ta7iyati, Nouha."},
+   {"en": "plus tard", "da": "men ba3d", "emoji": "⏭️", "pron": "plu tar", "example_en": "Je rappelle plus tard.", "example_da": "Ghadi n3awed nttasel men ba3d."}
+  ]},
+  {"type": "dialogue", "title_da": "Ttilifoun l lcharika", "context_da": "Nouha kattasel b charika bach tsewwel 3la entretien dyalha.", "lines": [
+   {"speaker": "La secrétaire", "en": "Société Medtech, bonjour.", "da": "Charikat Medtech, salam."},
+   {"speaker": "Nouha", "en": "Bonjour, madame. Je pourrais parler à madame Benali, s'il vous plaît ?", "da": "Salam a lalla. N9der nhder m3a madame Benali, 3afak?"},
+   {"speaker": "La secrétaire", "en": "C'est de la part de qui ?", "da": "Men 3nd mn?"},
+   {"speaker": "Nouha", "en": "De Nouha Alaoui. J'appelle pour mon entretien.", "da": "Men 3nd Nouha Alaoui. Kanttasel 3la 9bel entretien dyali."},
+   {"speaker": "La secrétaire", "en": "Ne quittez pas… Désolée, elle est en réunion.", "da": "Tsennay… Sme7li, hiya f lijtima3."},
+   {"speaker": "Nouha", "en": "Je peux laisser un message ?", "da": "N9der nkhelli messaj?"},
+   {"speaker": "La secrétaire", "en": "Bien sûr. Je vous écoute.", "da": "Akid. Kansme3 lik."},
+   {"speaker": "Nouha", "en": "Pouvez-vous lui demander de me rappeler ? Mon numéro est le 06 61 22 45 80.", "da": "T9edri t9ouli liha t3awed tttasel biya? Nnemra dyali 06 61 22 45 80."},
+   {"speaker": "La secrétaire", "en": "C'est noté. Elle vous rappellera cet après-midi.", "da": "Ktebtha. Ghadi tttasel bik had l3chiya."}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "B ttilifoun, nnas kayhdro dghya. Ma tkhafich t9ouli: `Pardon, vous pouvez parler plus lentement ?` wla `Vous pouvez épeler ?` (bach tktbi smiya). W ktbi dima l'ar9am melli tsem3ihom!"}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "\"Tsenna, bla ma t9te3\" b ttilifoun:", "options": ["Ne quittez pas.", "Au revoir.", "Allô ?", "Rappelez-moi."], "answer": 0, "explain_da": "`Ne quittez pas` = tsenna."},
+  {"type": "mcq", "question_da": "Kifach katsali email rasmi?", "options": ["Cordialement,", "Bisous,", "Salut,", "Ciao,"], "answer": 0, "explain_da": "`Cordialement` = rasmi. `Bisous` ghir m3a s7ab."},
+  {"type": "listen_mcq", "say_en": "Elle est en réunion. Vous voulez laisser un message ?", "question_da": "Sem3i: fin hiya?", "options": ["F lijtima3", "F ddar", "F l3otla", "Mrida"], "answer": 0, "explain_da": "`en réunion` = f lijtima3."},
+  {"type": "listen_mcq", "say_en": "Mon numéro est le zéro six, vingt-deux, quarante, quinze, quatre-vingt-dix.", "question_da": "Sem3i: chno nnemra?", "options": ["06 22 40 15 90", "06 22 14 50 90", "06 12 40 15 80", "06 22 40 50 19"], "answer": 0, "explain_da": "`quatre-vingt-dix` = 90."},
+  {"type": "match", "instruction_da": "Wessli lfi3l m3a lma3na", "pairs": [{"en": "appeler", "da": "ttasel"}, {"en": "envoyer", "da": "sifet"}, {"en": "répondre", "da": "jaweb"}, {"en": "laisser", "da": "khella"}, {"en": "recevoir", "da": "twessel b"}]},
+  {"type": "fill", "sentence_en": "C'est de la ___ de qui ?", "options": ["part", "porte", "parle"], "answer": "part", "hint_da": "Men 3nd mn?", "explain_da": "`de la part de` = men 3nd."},
+  {"type": "fill", "sentence_en": "Je vous ___ pour demander une information.", "options": ["écris", "écrit", "écrire"], "answer": "écris", "hint_da": "Ana kanktb…", "explain_da": "`je vous écris`."},
+  {"type": "truefalse", "statement_en": "« Allô » se dit au début d'un appel.", "statement_da": "`Allô` kat9al f lbdya dyal lmokalama.", "answer": true},
+  {"type": "order", "words": ["parler", "Je", "à", "pourrais", "Omar", "?"], "answer": "Je pourrais parler à Omar ?", "da": "N9der nhder m3a Omar?"},
+  {"type": "order", "words": ["plus", "rappellerai", "Je", "tard."], "answer": "Je rappellerai plus tard.", "da": "Ghadi n3awed nttasel men ba3d."},
+  {"type": "translate", "da": "Bghiti tkhelli messaj?", "answers": ["Vous voulez laisser un message ?", "Tu veux laisser un message ?", "Voulez-vous laisser un message ?"], "hint_en": "Vous voulez laisser …", "explain_da": "`laisser un message`."},
+  {"type": "translate", "da": "Lkhett mchghoul.", "answers": ["La ligne est occupée.", "C'est occupé."], "hint_en": "La ligne est …", "explain_da": "`occupée` (ligne mo2annath)."},
+  {"type": "dictation", "say_en": "Pouvez-vous me rappeler, s'il vous plaît ?", "da": "T9der t3awed tttasel biya, 3afak?", "explain_da": "`rappeler` b jouj `p`."},
+  {"type": "speak", "target_en": "Allô, bonjour. Je pourrais parler à madame Dubois, s'il vous plaît ?", "da": "Allo, salam. N9der nhder m3a madame Dubois, 3afak?", "pron": "a-lo, bon-jour. je pou-rè par-lé a ma-dam du-bwa, sil vou plè"}
+ ],
+ "reading": {"title_en": "Un e-mail à l'école", "title_da": "Email l lmedrasa", "emoji": "📖",
+  "text_en": "Objet : Absence de mon fils Adam. Bonjour Madame Lefèvre, je suis la tante d'Adam Karimi, élève de votre classe de CE1. Je vous écris parce qu'Adam est malade depuis hier. Il a de la fièvre et il tousse beaucoup. Le médecin a dit qu'il doit rester à la maison jusqu'à jeudi. Pourriez-vous me dire quels exercices il doit faire à la maison ? Vous trouverez le certificat médical en pièce jointe. Je vous remercie pour votre compréhension. Cordialement, Nouha Alaoui.",
+  "text_da": "Lmawdou3: ghiyab dyal Adam. Salam a madame Lefèvre, ana khalt Adam Karimi, tilmid f l9ism dyalek CE1. Kanktb lik 7it Adam mrid men lbare7. Fih ssekhana w kayko77 bzzaf. Ttbib 9al khasso yb9a f ddar 7ta l lkhmis. T9edri t9ouli liya chno ttamarin khasso ydir f ddar? Ghadi tl9ay chahada ttibiya f lmorfa9. Choukran 3la ttafahom dyalek. M3a ta7iyati, Nouha Alaoui.",
+  "glossary": [{"en": "objet", "da": "lmawdou3"}, {"en": "absence", "da": "ghiyab"}, {"en": "un élève", "da": "tilmid"}, {"en": "jusqu'à", "da": "7ta l"}, {"en": "le certificat médical", "da": "chahada ttibiya"}, {"en": "votre compréhension", "da": "ttafahom dyalek"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Chkoun Nouha l Adam?", "options": ["Khaltou", "Mmo", "L'oustada", "Khtou"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Adam est malade depuis une semaine.", "statement_da": "Adam mrid hadi simana.", "answer": false, "explain_da": "La, men lbare7."},
+   {"type": "mcq", "question_da": "7ta fo9ach khass yb9a f ddar?", "options": ["Lkhmis", "Letnin", "Jjem3a", "Ssebt"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Le certificat médical est en pièce jointe.", "statement_da": "Chahada ttibiya f lmorfa9.", "answer": true}
+  ]},
+ "listening": {"title_da": "Messaj f répondeur", "emoji": "🎧", "pre_da": "Nouha khellat messaj l ttbib. Sem3i: 3lach kattasel w chno nnemra dyalha?", "lines": [
+   {"speaker": "Le répondeur", "en": "Vous êtes bien au cabinet du docteur Alami. Laissez un message après le bip.", "da": "Nti f l3iyada dyal ttbib Alami. Khelli messaj men ba3d lbip."},
+   {"speaker": "Nouha", "en": "Bonjour, c'est Nouha Alaoui.", "da": "Salam, m3akom Nouha Alaoui."},
+   {"speaker": "Nouha", "en": "J'appelle pour changer mon rendez-vous de mardi.", "da": "Kanttasel bach nbeddel rendez-vous dyali dyal tlat."},
+   {"speaker": "Nouha", "en": "Je ne peux pas venir, je dois travailler.", "da": "Man9derch nji, khassni nkhdem."},
+   {"speaker": "Nouha", "en": "Est-ce que jeudi matin, c'est possible ?", "da": "Wach lkhmis f sbah mumkin?"},
+   {"speaker": "Nouha", "en": "Mon numéro est le 06 61 22 45 80. Merci, bonne journée !", "da": "Nnemra dyali 06 61 22 45 80. Choukran, nhar mabrouk!"}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "3lach kattasel Nouha?", "options": ["Bach tbeddel rendez-vous", "Bach takhod rendez-vous jdid", "Hiya mrida bzzaf", "Bach tsewwel 3la ddwa"], "answer": 0},
+   {"type": "listen_mcq", "say_en": "Est-ce que jeudi matin, c'est possible ?", "question_da": "Sem3i: achmen nhar bghat?", "options": ["Lkhmis f sbah", "Tlat f sbah", "Lkhmis f l3chiya", "Jjem3a"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Le premier rendez-vous était mardi.", "statement_da": "Rendez-vous lewwel kan nhar tlat.", "answer": true},
+   {"type": "truefalse", "statement_en": "Nouha ne peut pas venir parce qu'elle est malade.", "statement_da": "Nouha ma t9derch tji 7it mrida.", "answer": false, "explain_da": "La, 7it khassha tkhdem."}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "Allô, bonjour. C'est Nouha.", "da": "Allo, salam. M3ak Nouha.", "pron": "a-lo, bon-jour. sè nou-a"},
+   {"target_en": "Je pourrais parler à monsieur Martin ?", "da": "N9der nhder m3a monsieur Martin?", "pron": "je pou-rè par-lé a me-syeu mar-tan"},
+   {"target_en": "Je peux laisser un message ?", "da": "N9der nkhelli messaj?", "pron": "je peu lè-sé an mè-saj"},
+   {"target_en": "Pouvez-vous me rappeler ?", "da": "T9der t3awed tttasel biya?", "pron": "pou-vé vou me ra-p-lé"},
+   {"target_en": "Je vous écris pour demander une information.", "da": "Kanktb lik bach nsewwel 3la ma3louma.", "pron": "je vou zé-kri pour de-man-dé un nan-for-ma-syon"}
+  ],
+  "roleplay": {"title_da": "Ttasli b lbanka", "context_da": "Nti kattasli b lbanka bach thdri m3a Monsieur Tazi. Huwa ma kaynch.", "turns": [
+   {"bot_en": "Banque Atlas, bonjour.", "bot_da": "Banka Atlas, salam.", "expect_keywords": ["je pourrais parler", "parler à", "monsieur tazi", "bonjour"], "sample_en": "Bonjour, je pourrais parler à monsieur Tazi, s'il vous plaît ?"},
+   {"bot_en": "C'est de la part de qui ?", "bot_da": "Men 3nd mn?", "expect_keywords": ["c'est", "de la part de", "nouha", "je m'appelle"], "sample_en": "C'est de la part de Nouha Alaoui."},
+   {"bot_en": "Désolé, il n'est pas là. Vous voulez laisser un message ?", "bot_da": "Sme7li, ma kaynch. Bghiti tkhelli messaj?", "expect_keywords": ["oui", "rappeler", "message", "mon numéro"], "sample_en": "Oui, il peut me rappeler, s'il vous plaît ?"},
+   {"bot_en": "Bien sûr. Votre numéro ?", "bot_da": "Akid. Nnemra dyalek?", "expect_keywords": ["zéro", "mon numéro", "c'est le", "06"], "sample_en": "Mon numéro est le 06 61 22 45 80. Merci !"}
+  ]}
+ },
+ "writing": {"title_da": "Email rasmi", "prompt_da": "Ktbi email rasmi l l'école dyal lfransawiya: bghiti tsewwli 3la lwa9t dyal ddrous w taman dyal l'inscription.", "helper_en": ["Madame, Monsieur,", "Je vous écris pour …", "Je voudrais savoir …", "Pourriez-vous … ?", "Je vous remercie. Cordialement,"], "min_words": 40, "keywords": ["je vous écris", "je voudrais", "cordialement"], "model_en": "Madame, Monsieur, je vous écris pour demander des informations sur vos cours de français. Je voudrais savoir à quelle heure commencent les cours du soir. Pourriez-vous aussi me dire le prix de l'inscription ? Je travaille la journée, alors je préfère étudier le soir. Je vous remercie. Cordialement, Nouha Alaoui."}
+},
+{
+ "id": "l24", "order": 24, "level": "A2.2", "emoji": "🏆",
+ "title_en": "Tu as déjà… ? L'imparfait (un peu) et la grande révision",
+ "title_da": "Wach 3emrek…? L'imparfait w lmoraja3a lkbira",
+ "goals_da": ["Ghadi t7ki 3la ttajarib dyalek: `J'ai déjà…`, `Je n'ai jamais…`", "Ghadi tfhmi l'imparfait: `c'était`, `il y avait`, `quand j'étais petite`", "Ghadi traj3i ga3 lmohimm men A1 l A2"],
+ "sections": [
+  {"type": "explain", "title_da": "Déjà / jamais: ttajarib", "body_da": "Bach tsewwli wla t7ki 3la ttajarib (wach 3emrek dertti chi 7aja):\n\n- `Tu es déjà allée en France ?` = Wach 3emrek mchiti l Fransa?\n- `Oui, j'y suis déjà allée.` = Iyeh, deja mchit.\n- `Non, je ne suis jamais allée en France.` = La, 3emmerni ma mchit l Fransa.\n- `Tu as déjà mangé des escargots ?` = Wach 3emrek klit lbebbouch?\n- `Je n'ai jamais pris l'avion.` = 3emmerni ma rkebt f ttiyara.\n\nChofi: `déjà` w `jamais` katjiw bin `avoir` / `être` w lfi3l.", "examples": [{"en": "Tu as déjà vu la neige ?", "da": "Wach 3emrek chefti ttelj?", "pron": "tu a dé-ja vu la nèj"}, {"en": "Oui, j'ai déjà vu la neige à Ifrane.", "da": "Iyeh, deja chft ttelj f Ifrane.", "pron": "wi, jé dé-ja vu la nèj a i-fran"}, {"en": "Je ne suis jamais allée à Paris.", "da": "3emmerni ma mchit l Paris.", "pron": "je ne swi ja-mè za-lé a pa-ri"}, {"en": "Il n'a jamais pris le train.", "da": "3emmro ma rkeb f ttran.", "pron": "il na ja-mè pri le tran"}]},
+  {"type": "explain", "title_da": "L'imparfait: c'était, j'étais…", "body_da": "Kayn madi khor: **l'imparfait**. Kansta3mloh bach nwesfo (kifach kanet l7aja) w l3adat f lmadi (\"kont kandir…\"):\n\n- `c'était` = kan (wesf): `C'était magnifique !` (kan ra2i3!)\n- `il y avait` = kan kayn: `Il y avait beaucoup de monde.`\n- `il faisait beau` = kan ljow zwin\n- `j'étais` = kont: `Quand j'étais petite…` (melli kont sghira…)\n- `j'avais` = kan 3ndi: `J'avais dix ans.`\n- `j'habitais` = kont saakna\n\nLfar9: passé composé = 7aja w9e3at merra (`J'ai visité Fès`); imparfait = lwesf w l3ada (`C'était beau`, `Je jouais tous les jours`).", "examples": [{"en": "C'était magnifique !", "da": "Kan ra2i3!", "pron": "sé-tè ma-gni-fik"}, {"en": "Il y avait beaucoup de monde.", "da": "Kan bzzaf d nnas.", "pron": "il ya-vè bo-kou de mond"}, {"en": "Quand j'étais petite, j'habitais à Fès.", "da": "Melli kont sghira, kont saakna f Fas.", "pron": "kan jé-tè pe-tit, ja-bi-tè a fès"}, {"en": "Il faisait très chaud.", "da": "Kan l7ar bzzaf.", "pron": "il fe-zè trè cho"}]},
+  {"type": "explain", "title_da": "Lmoraja3a lkbira", "body_da": "Mabrouk Nouha, wslti l akhir dars! 🎉 Ha l'assassiyat li t3ellmti:\n\n- **Tta3arof:** `Je m'appelle…`, `Je suis marocaine`, `J'ai 30 ans` (m3a `avoir`!)\n- **L7adir:** `je parle`, `nous parlons`; `aller` / `faire` / `prendre`\n- **Nnafy:** `ne… pas`, `ne… jamais`\n- **Lmakla:** `du`, `de la`, `des`; `je voudrais…`\n- **Lmadi:** `j'ai mangé` / `je suis allée` (+e!)\n- **Lmosta9bal:** `je vais` + lfi3l\n- **Ladab:** `Vous pourriez…?`, `s'il vous plaît`, `Cordialement`\n- **Lmo9arana:** `plus… que`, `meilleur`, `mieux`\n\nKemmli kol nhar, 15 d9i9a kafya. Nti 9adra! 💪", "examples": [{"en": "J'ai appris beaucoup de choses.", "da": "T3ellemt bzzaf d l7wayj.", "pron": "jé a-pri bo-kou de chouz"}, {"en": "Je parle mieux français maintenant.", "da": "Daba kanhder lfransawiya a7sen.", "pron": "je parl myeu fran-sè man-te-nan"}, {"en": "Je vais continuer à étudier.", "da": "Ghadi nkemmel n9ra.", "pron": "je vè kon-ti-nu-é a é-tu-dyé"}, {"en": "Je suis fière de moi !", "da": "Ana fakhoura b rassi!", "pron": "je swi fyèr de mwa"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "déjà", "da": "deja / 3emmer (f so2al)", "emoji": "✔️", "pron": "dé-ja", "example_en": "Tu as déjà vu ce film ?", "example_da": "Wach 3emrek chefti had lfilm?"},
+   {"en": "jamais", "da": "3emmer… ma", "emoji": "🚫", "pron": "ja-mè", "example_en": "Je n'ai jamais vu la mer.", "example_da": "3emmerni ma chft lb7er."},
+   {"en": "une expérience", "da": "tajriba", "emoji": "🌟", "pron": "un nèk-spé-ryans", "example_en": "C'était une belle expérience.", "example_da": "Kanet tajriba zwina."},
+   {"en": "c'était", "da": "kan", "emoji": "🕰️", "pron": "sé-tè", "example_en": "C'était délicieux !", "example_da": "Kan bnin!"},
+   {"en": "il y avait", "da": "kan kayn", "emoji": "👥", "pron": "il ya-vè", "example_en": "Il y avait une grande fête.", "example_da": "Kanet 7efla kbira."},
+   {"en": "quand j'étais petite", "da": "melli kont sghira", "emoji": "👧", "pron": "kan jé-tè pe-tit", "example_en": "Quand j'étais petite, j'aimais les dessins animés.", "example_da": "Melli kont sghira, kont kanbghi rrosoum lmota7arrika."},
+   {"en": "magnifique", "da": "ra2i3", "emoji": "😍", "pron": "ma-gni-fik", "example_en": "Le paysage est magnifique.", "example_da": "Lmandar ra2i3."},
+   {"en": "inoubliable", "da": "ma kaytensach", "emoji": "💖", "pron": "i-nou-bli-yabl", "example_en": "Un voyage inoubliable.", "example_da": "Safar ma kaytensach."},
+   {"en": "apprendre", "da": "t3ellem", "emoji": "📚", "pron": "a-prandr", "example_en": "J'apprends le français.", "example_da": "Kant3ellem lfransawiya."},
+   {"en": "progresser", "da": "twer / t9eddem", "emoji": "📈", "pron": "pro-grè-sé", "example_en": "Tu as beaucoup progressé !", "example_da": "T9eddemti bzzaf!"},
+   {"en": "fière", "da": "fakhoura", "emoji": "🏅", "pron": "fyèr", "example_en": "Je suis fière de toi.", "example_da": "Ana fakhoura bik."},
+   {"en": "les escargots", "da": "lbebbouch", "emoji": "🐌", "pron": "lé zès-kar-go", "example_en": "Tu as déjà mangé des escargots ?", "example_da": "Wach 3emrek klit lbebbouch?"},
+   {"en": "la neige", "da": "ttelj", "emoji": "❄️", "pron": "la nèj", "example_en": "Il y avait de la neige à Ifrane.", "example_da": "Kan ttelj f Ifrane."},
+   {"en": "le souvenir", "da": "ttidkar / dikra", "emoji": "📸", "pron": "le sou-ve-nir", "example_en": "C'est un beau souvenir.", "example_da": "Hadi dikra zwina."},
+   {"en": "continuer", "da": "kemmel", "emoji": "▶️", "pron": "kon-ti-nu-é", "example_en": "Continue, Nouha !", "example_da": "Kemmli, Nouha!"}
+  ]},
+  {"type": "dialogue", "title_da": "Ttajarib", "context_da": "Nouha w Claire f l9ahwa, kayhdro 3la ttajarib dyalhom.", "lines": [
+   {"speaker": "Claire", "en": "Nouha, tu es déjà allée en Europe ?", "da": "Nouha, wach 3emrek mchiti l Oroppa?"},
+   {"speaker": "Nouha", "en": "Oui, je suis allée en Espagne il y a trois ans.", "da": "Iyeh, mchit l Sbanya hadi tlata d snin."},
+   {"speaker": "Claire", "en": "C'était comment ?", "da": "Kifach kan?"},
+   {"speaker": "Nouha", "en": "C'était magnifique ! Il faisait beau et il y avait beaucoup de monuments.", "da": "Kan ra2i3! Kan ljow zwin w kanou bzzaf d lma3alim."},
+   {"speaker": "Claire", "en": "Et tu as déjà mangé des escargots ?", "da": "W wach 3emrek klit lbebbouch?"},
+   {"speaker": "Nouha", "en": "Oui ! Au Maroc, on les mange à Jemaa el-Fna. Et toi, tu as déjà mangé une pastilla ?", "da": "Iyeh! F lMeghrib kanakloh f Jemaa lFna. W nti, wach 3emrek klit pastilla?"},
+   {"speaker": "Claire", "en": "Non, jamais ! Mais je vais en manger chez toi, j'espère !", "da": "La, 3emmerni! Walakin ghadi nakol 3ndek, nchallah!"},
+   {"speaker": "Nouha", "en": "Bien sûr ! Et maintenant, je peux te parler en français. C'est un rêve !", "da": "Akid! W daba n9der nhder m3ak b lfransawiya. Hada 7lem!"}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a lkbira", "body_da": "Bravo Nouha! Kemmelti 24 dars. Daba: 1) 3awdi ddrous li kanou s3ab 3lik. 2) Diri \"Kelmat\" kol nhar (5 d9ay9). 3) Sem3i lfransawiya f YouTube, f ttilfaza (2M, TV5Monde) wla f radio. 4) Hdri b lfransawiya m3a nnas f lidara, f lbanka, f sbitar — lMeghrib 3amer b lfransawiya, sta3mliha! 🇫🇷🇲🇦"}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "\"Wach 3emrek mchiti l Fransa?\"", "options": ["Tu es déjà allée en France ?", "Tu vas en France ?", "Tu as allé en France ?", "Tu es jamais en France ?"], "answer": 0, "explain_da": "`déjà` + `être allée`."},
+  {"type": "mcq", "question_da": "\"Kan ra2i3!\" b lfransawiya?", "options": ["C'était magnifique !", "C'est magnifique !", "Ça va magnifique !", "J'ai magnifique !"], "answer": 0, "explain_da": "`c'était` = kan (imparfait)."},
+  {"type": "listen_mcq", "say_en": "Je n'ai jamais pris l'avion.", "question_da": "Sem3i: wach 3emrha rkbat f ttiyara?", "options": ["La, 3emmerha", "Iyeh, bzzaf", "Iyeh, merra", "Ghadi terkeb ghedda"], "answer": 0, "explain_da": "`ne… jamais` = 3emmer."},
+  {"type": "listen_mcq", "say_en": "Quand j'étais petite, j'habitais à Tanger.", "question_da": "Sem3i: fin kanet saakna?", "options": ["Tanja", "Fas", "Kaza", "Rbat"], "answer": 0, "explain_da": "`j'habitais` = kont saakna."},
+  {"type": "match", "instruction_da": "Wessli lkelma m3a lma3na", "pairs": [{"en": "c'était", "da": "kan"}, {"en": "il y avait", "da": "kan kayn"}, {"en": "jamais", "da": "3emmer"}, {"en": "un souvenir", "da": "dikra"}, {"en": "fière", "da": "fakhoura"}]},
+  {"type": "fill", "sentence_en": "Je ne suis ___ allée au Canada.", "options": ["jamais", "déjà", "pas jamais"], "answer": "jamais", "hint_da": "3emmerni ma…", "explain_da": "`ne… jamais`."},
+  {"type": "fill", "sentence_en": "Hier, il ___ beaucoup de monde au marché.", "options": ["y avait", "a", "était"], "answer": "y avait", "hint_da": "Kan kayn…", "explain_da": "`il y avait` = kan kayn."},
+  {"type": "fill", "sentence_en": "Demain, je ___ appeler ma mère.", "options": ["vais", "suis", "ai"], "answer": "vais", "hint_da": "Lmosta9bal…", "explain_da": "Moraja3a: `je vais` + lfi3l."},
+  {"type": "truefalse", "statement_en": "« J'ai trente ans » est correct.", "statement_da": "`J'ai trente ans` s7i7a.", "answer": true, "explain_da": "Iyeh! L3mer dima b `avoir`."},
+  {"type": "order", "words": ["déjà", "Tu", "vu", "as", "la", "neige", "?"], "answer": "Tu as déjà vu la neige ?", "da": "Wach 3emrek chefti ttelj?"},
+  {"type": "order", "words": ["magnifique.", "C'était", "voyage", "un"], "answer": "C'était un voyage magnifique.", "da": "Kan safar ra2i3."},
+  {"type": "translate", "da": "3emmerni ma mchit l Paris.", "answers": ["Je ne suis jamais allée à Paris.", "Je suis jamais allée à Paris."], "hint_en": "Je ne suis jamais …", "explain_da": "`aller` m3a `être`, mra → `allée`."},
+  {"type": "translate", "da": "Melli kont sghira, kont saakna f Fas.", "answers": ["Quand j'étais petite, j'habitais à Fès.", "Quand j'étais petite, j'habitais à Fes."], "hint_en": "Quand j'étais petite, …", "explain_da": "Imparfait: `j'étais`, `j'habitais`."},
+  {"type": "dictation", "say_en": "C'était un beau souvenir.", "da": "Kanet dikra zwina.", "explain_da": "`c'était` b `ait` f lekher."},
+  {"type": "speak", "target_en": "J'apprends le français et je suis fière de moi !", "da": "Kant3ellem lfransawiya w ana fakhoura b rassi!", "pron": "ja-pran le fran-sè é je swi fyèr de mwa"}
+ ],
+ "reading": {"title_en": "Mon année de français", "title_da": "L3am dyali m3a lfransawiya", "emoji": "📖",
+  "text_en": "Il y a un an, je ne parlais pas français. Quand j'allais à la banque ou chez le médecin, je ne comprenais pas tout et c'était difficile. Alors, j'ai décidé d'apprendre. Au début, c'était dur : la prononciation, le masculin et le féminin, les verbes… Mais j'ai étudié un peu tous les jours. Maintenant, je peux me présenter, faire les courses, prendre un rendez-vous et écrire un e-mail. La semaine dernière, j'ai passé un entretien en français et j'ai eu le poste ! Je n'ai jamais été aussi fière. L'année prochaine, je vais continuer et je vais peut-être visiter Paris avec Claire.",
+  "text_da": "Hadi 3am, ma kontch kanhder lfransawiya. Melli kont kanmchi l lbanka wla l ttbib, ma kontch kanfhem kolchi w kan s3ib. Dakchi 3lach, 9errert nt3ellem. F lbdya, kan s3ib: nnot9, lmodakkar w lmo2annath, l'af3al… Walakin 9rit chwiya kol nhar. Daba, n9der n9eddem rassi, ndir tte9ssira, nakhod rendez-vous w nktb email. Ssimana li fatet, dert entretien b lfransawiya w khdit lmansib! 3emmerni ma kont fakhoura hakka. L3am jay, ghadi nkemmel w ymken nzour Paris m3a Claire.",
+  "glossary": [{"en": "je ne parlais pas", "da": "ma kontch kanhder"}, {"en": "je ne comprenais pas", "da": "ma kontch kanfhem"}, {"en": "j'ai décidé", "da": "9errert"}, {"en": "au début", "da": "f lbdya"}, {"en": "dur", "da": "s3ib / 9a7"}, {"en": "j'ai eu le poste", "da": "khdit lmansib"}, {"en": "aussi fière", "da": "fakhoura hakka"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Chno kan s3ib f lbdya?", "options": ["Nnot9 w l'af3al", "Lmakla", "Lkhedma", "Ttilifoun"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Nouha a eu le poste.", "statement_da": "Nouha khdat lmansib.", "answer": true},
+   {"type": "truefalse", "statement_en": "Nouha étudiait une fois par mois.", "statement_da": "Nouha kanet kat9ra merra f chhar.", "answer": false, "explain_da": "La, `un peu tous les jours` = chwiya kol nhar."},
+   {"type": "mcq", "question_da": "Chno ghadi ddir l3am jay?", "options": ["Tkemmel w ymken tzour Paris", "T7bes lfransawiya", "Tbeddel lkhedma", "Tre7el l Fransa"], "answer": 0}
+  ]},
+ "listening": {"title_da": "Dikrayat jeddati", "emoji": "🎧", "pre_da": "Kenza katsewwel jeddatha 3la ssghor dyalha. Rakkzi 3la l'imparfait: fin kanet saakna w chno kanet kat3jebha.", "lines": [
+   {"speaker": "Kenza", "en": "Mamie, quand tu étais petite, tu habitais où ?", "da": "A jeddati, melli kenti sghira, fin kenti saakna?"},
+   {"speaker": "La grand-mère", "en": "J'habitais dans un petit village près de Fès.", "da": "Kont saakna f wa7d dowar sghir 9rib men Fas."},
+   {"speaker": "Kenza", "en": "Il y avait une école ?", "da": "Kanet chi medrasa?"},
+   {"speaker": "La grand-mère", "en": "Non, il n'y avait pas d'école. J'aidais ma mère à la maison.", "da": "La, ma kantch medrasa. Kont kan3awen mmi f ddar."},
+   {"speaker": "Kenza", "en": "Et tu as déjà pris l'avion ?", "da": "W wach 3emrek rkebti f ttiyara?"},
+   {"speaker": "La grand-mère", "en": "Oui, une fois, pour aller à La Mecque. C'était inoubliable !", "da": "Iyeh, merra wa7da, bach nmchi l Mekka. Kan ma kaytensach!"}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "Fin kanet saakna jdda?", "options": ["F dowar 9rib men Fas", "F Kaza", "F Fas lmdina", "F Rbat"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Il y avait une école dans le village.", "statement_da": "Kanet medrasa f ddowar.", "answer": false, "explain_da": "La, `il n'y avait pas d'école`."},
+   {"type": "listen_mcq", "say_en": "J'aidais ma mère à la maison.", "question_da": "Sem3i: chno kanet katdir?", "options": ["Kat3awen mmha f ddar", "Kat9ra f lmedrasa", "Katkhdem f lbiro", "Katl3eb f zzan9a"], "answer": 0},
+   {"type": "truefalse", "statement_en": "La grand-mère a déjà pris l'avion.", "statement_da": "Jdda 3emmerha rkbat f ttiyara.", "answer": true, "explain_da": "Iyeh, merra wa7da l Mekka."}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "Tu es déjà allée en France ?", "da": "Wach 3emrek mchiti l Fransa?", "pron": "tu è dé-ja a-lé an frans"},
+   {"target_en": "Je n'ai jamais pris l'avion.", "da": "3emmerni ma rkebt f ttiyara.", "pron": "je né ja-mè pri la-vyon"},
+   {"target_en": "C'était magnifique !", "da": "Kan ra2i3!", "pron": "sé-tè ma-gni-fik"},
+   {"target_en": "Quand j'étais petite, j'habitais à Fès.", "da": "Melli kont sghira, kont saakna f Fas.", "pron": "kan jé-tè pe-tit, ja-bi-tè a fès"},
+   {"target_en": "Je parle français et je suis fière de moi !", "da": "Kanhder lfransawiya w ana fakhoura b rassi!", "pron": "je parl fran-sè é je swi fyèr de mwa"}
+  ],
+  "roleplay": {"title_da": "Lmoraja3a lkbira: hdri 3la rassek", "context_da": "Lmo7awara lekhra! Sa7btek Claire katsewlek 3la kolchi. Jawbi b ga3 dakchi li t3ellmti.", "turns": [
+   {"bot_en": "Présente-toi : comment tu t'appelles, tu as quel âge, tu habites où ?", "bot_da": "9eddmi rassek: smiytek, 3emrek, fin saakna?", "expect_keywords": ["je m'appelle", "j'ai", "ans", "j'habite"], "sample_en": "Je m'appelle Nouha, j'ai trente ans et j'habite à Casablanca."},
+   {"bot_en": "Qu'est-ce que tu as fait le week-end dernier ?", "bot_da": "Chno dertti f lwikand li fat?", "expect_keywords": ["j'ai", "je suis allée", "nous avons", "nous sommes"], "sample_en": "Je suis allée chez ma mère et nous avons mangé un couscous."},
+   {"bot_en": "Tu es déjà allée en France ?", "bot_da": "Wach 3emrek mchiti l Fransa?", "expect_keywords": ["jamais", "déjà", "oui", "non"], "sample_en": "Non, je ne suis jamais allée en France."},
+   {"bot_en": "Et qu'est-ce que tu vas faire l'année prochaine ?", "bot_da": "W chno ghadi tdiri l3am jay?", "expect_keywords": ["je vais", "j'espère", "continuer", "voyager"], "sample_en": "Je vais continuer le français et j'espère visiter Paris !"}
+  ]}
+ },
+ "writing": {"title_da": "Lktaba lkbira", "prompt_da": "Ktbi texte 3la rassek: chkoun nti (l7adir), chi tajriba mzyana (lmadi), kifach kanet (`c'était`), w lmachari3 dyalek (lmosta9bal).", "helper_en": ["Je m'appelle … J'habite …", "L'année dernière, je suis allée …", "C'était …", "Je n'ai jamais …", "L'année prochaine, je vais …"], "min_words": 50, "keywords": ["je suis", "c'était", "je vais", "j'ai"], "model_en": "Je m'appelle Nouha. J'ai trente ans et j'habite à Casablanca avec ma famille. Je travaille comme assistante dans une entreprise française. L'été dernier, je suis allée à Chefchaouen avec ma famille. C'était magnifique : il y avait des rues bleues partout et il faisait beau. Je n'ai jamais vu une ville aussi belle ! L'année prochaine, je vais continuer à apprendre le français et je vais peut-être visiter Paris."}
+}
+]

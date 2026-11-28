@@ -1,0 +1,193 @@
+[
+{
+ "id": "l13", "order": 13, "level": "A2.1", "emoji": "🏃‍♀️",
+ "title_en": "Aller, faire, prendre : les loisirs",
+ "title_da": "Aller, faire, prendre: lwa9t lfaragh",
+ "goals_da": ["Ghadi tsrrfi `aller`, `faire`, `prendre` mzyan", "Ghadi t7ki 3la chno katdiri f lwa9t lfaragh", "Ghadi tsta3mli `être en train de` (daba kandir…)"],
+ "sections": [
+  {"type": "explain", "title_da": "Aller (mcha) + au / à la", "body_da": "`aller`: `je vais`, `tu vas`, `il / elle va`, `nous allons`, `vous allez`, `ils vont`.\n\nM3a blassa: `à` + `le` = `au`, `à` + `les` = `aux`:\n- `Je vais au cinéma.` (l cinéma)\n- `Je vais à la plage.` (l lb7er)\n- `Je vais à l'école.`\n- `Je vais aux toilettes.`\n\nW m3a nnas: `chez`: `Je vais chez ma tante.` (kanmchi l 3nd khalti).", "examples": [{"en": "Je vais au hammam le samedi.", "da": "Kanmchi l 7mmam nhar ssebt.", "pron": "je vè o a-mam le sam-di"}, {"en": "Nous allons à la plage.", "da": "Ghadi nmchiw l lb7er.", "pron": "nou za-lon a la plaj"}, {"en": "Ils vont au cinéma ce soir.", "da": "Ghadi ymchiw l cinéma had l3chiya.", "pron": "il von o si-né-ma se swar"}, {"en": "Tu vas chez ta mère ?", "da": "Ghadi tmchi l 3nd mmok?", "pron": "tu va ché ta mèr"}]},
+  {"type": "explain", "title_da": "Faire du sport, jouer au foot…", "body_da": "`faire`: `je fais`, `tu fais`, `il fait`, `nous faisons`, `vous faites`, `ils font`.\n\nM3a rriyada w l'anchita: `faire du / de la / des`:\n- `Je fais du sport.` / `du yoga` / `de la natation` (l3oum) / `de la marche` (ttmchya)\n\nM3a l'al3ab: `jouer au / à la`: `jouer au football`, `jouer aux cartes`.\nM3a lmousi9a: `jouer du piano`.\n\n`prendre` (khda): `je prends`, `tu prends`, `il prend`, `nous prenons`, `vous prenez`, `ils prennent`: `prendre le bus`, `prendre un café`.", "examples": [{"en": "Je fais de la marche le matin.", "da": "Kandir ttmchya f sbah.", "pron": "je fè de la march le ma-tan"}, {"en": "Mon frère joue au football.", "da": "Khouya kayl3eb lkoura.", "pron": "mon frèr jou o fout-bol"}, {"en": "Vous faites du sport ?", "da": "Katdiro rriyada?", "pron": "vou fèt du spor"}, {"en": "Nous prenons un thé ensemble.", "da": "Kanchrbo atay m3a ba3d.", "pron": "nou pre-non an té an-sanbl"}]},
+  {"type": "explain", "title_da": "Daba kandir: être en train de", "body_da": "F lfransawiya l7adir (`je lis`) kafi bach t9oli \"kan9ra daba\". Walakin ila bghiti tbyni belli l7aja kat9e3 **f had l9e7da**, sta3mli:\n\n`être en train de` + lfi3l: \n- `Je suis en train de cuisiner.` = Daba kanteyyeb (f wesst ttyab).\n- `Elle est en train de dormir.` = Hiya na3sa daba.\n\nSo2al: `Qu'est-ce que tu fais ?` = Chno katdiri (daba)?", "examples": [{"en": "Qu'est-ce que tu fais ?", "da": "Chno katdiri?", "pron": "kès-ke tu fè"}, {"en": "Je suis en train de lire.", "da": "Daba kan9ra.", "pron": "je swi zan tran de lir"}, {"en": "Les enfants sont en train de jouer.", "da": "Ddrari kayl3bo daba.", "pron": "lé zan-fan son tan tran de jwé"}, {"en": "Il est en train de travailler.", "da": "Howa khddam daba.", "pron": "il è tan tran de tra-va-yé"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "les loisirs", "da": "lwa9t lfaragh / l'hiwayat", "emoji": "🎨", "pron": "lé lwa-zir", "example_en": "Quels sont tes loisirs ?", "example_da": "Chno l'hiwayat dyalek?"},
+   {"en": "le cinéma", "da": "ssinima", "emoji": "🎬", "pron": "le si-né-ma", "example_en": "On va au cinéma ?", "example_da": "Nmchiw l ssinima?"},
+   {"en": "la plage", "da": "lb7er / ccht", "emoji": "🏖️", "pron": "la plaj", "example_en": "La plage est belle.", "example_da": "Lb7er zwin."},
+   {"en": "la piscine", "da": "lpiscine", "emoji": "🏊‍♀️", "pron": "la pi-sin", "example_en": "Je vais à la piscine.", "example_da": "Kanmchi l lpiscine."},
+   {"en": "la natation", "da": "l3oum", "emoji": "🏊", "pron": "la na-ta-syon", "example_en": "Elle fait de la natation.", "example_da": "Kat3oum."},
+   {"en": "la marche", "da": "ttmchya", "emoji": "🚶‍♀️", "pron": "la march", "example_en": "La marche, c'est bon pour la santé.", "example_da": "Ttmchya mzyana l ss7a."},
+   {"en": "lire", "da": "9ra", "emoji": "📖", "pron": "lir", "example_en": "J'aime lire le soir.", "example_da": "Kanbghi n9ra f l3chiya."},
+   {"en": "dormir", "da": "n3es", "emoji": "😴", "pron": "dor-mir", "example_en": "Le bébé dort.", "example_da": "Lbebe na3es."},
+   {"en": "jouer", "da": "l3eb", "emoji": "⚽", "pron": "jwé", "example_en": "Ils jouent au foot.", "example_da": "Kayl3bo lkoura."},
+   {"en": "sortir", "da": "khrej", "emoji": "🚪", "pron": "sor-tir", "example_en": "On sort ce soir ?", "example_da": "Nkhrjo had l3chiya?"},
+   {"en": "prendre", "da": "khda", "emoji": "✋", "pron": "prandr", "example_en": "Je prends le train.", "example_da": "Kanakhod ttran."},
+   {"en": "chez", "da": "3nd", "emoji": "🏡", "pron": "ché", "example_en": "Je vais chez mon amie.", "example_da": "Kanmchi 3nd sa7bti."},
+   {"en": "le hammam", "da": "l7mmam (dyal l7ouma)", "emoji": "🧖‍♀️", "pron": "le a-mam", "example_en": "Le hammam est chaud.", "example_da": "L7mmam skhoun."},
+   {"en": "se promener", "da": "tsara", "emoji": "🌳", "pron": "se pro-me-né", "example_en": "On se promène sur la corniche.", "example_da": "Kantsaraw f lcorniche."},
+   {"en": "en train de", "da": "daba (f wesst)", "emoji": "⏳", "pron": "an tran de", "example_en": "Je suis en train de manger.", "example_da": "Daba kanakol."}
+  ]},
+  {"type": "dialogue", "title_da": "Chno ghadi ndiro f lwikand?", "context_da": "Nouha kattsel b Claire nhar ljem3a f l3chiya.", "lines": [
+   {"speaker": "Claire", "en": "Allô ? Salut, Nouha !", "da": "Allo? Ahlan, Nouha!"},
+   {"speaker": "Nouha", "en": "Salut ! Qu'est-ce que tu fais ?", "da": "Ahlan! Chno katdiri?"},
+   {"speaker": "Claire", "en": "Je suis en train de préparer le dîner. Et toi ?", "da": "Kanwejjed l3cha daba. W nti?"},
+   {"speaker": "Nouha", "en": "Je regarde un film. Dis, tu fais quoi samedi ?", "da": "Kantferrej f film. 9oli, chno ghadi tdiri nhar ssebt?"},
+   {"speaker": "Claire", "en": "Le matin, je fais du yoga. L'après-midi, je suis libre.", "da": "F sbah, kandir lyoga. F l3chiya, ana khawya."},
+   {"speaker": "Nouha", "en": "On va à la plage ? Il va faire beau.", "da": "Nmchiw l lb7er? Ljow ghadi ykoun zwin."},
+   {"speaker": "Claire", "en": "Bonne idée ! On prend le tram ?", "da": "Fikra zwina! Nchedo ttram?"},
+   {"speaker": "Nouha", "en": "D'accord. Rendez-vous à deux heures à la station.", "da": "Wakha. Nt9aw f jouj f lmo7atta."}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "Rd lbal: `à` + `le` = `au` w `de` + `le` = `du` — hadchi dima! Ma kan9oulouch \"à le cinéma\" wla \"de le sport\". Sem3i bzzaf w ghadi ywelli toumatik."}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "Khtari: Je vais ___ cinéma.", "options": ["au", "à le", "à la", "aux"], "answer": 0, "explain_da": "`à` + `le` = `au`."},
+  {"type": "mcq", "question_da": "Khtari: Elle fait ___ natation.", "options": ["de la", "du", "des", "à la"], "answer": 0, "explain_da": "`natation` mo2annath → `de la`."},
+  {"type": "listen_mcq", "say_en": "Nous allons à la piscine.", "question_da": "Sem3i: fin ghadyin?", "options": ["L lpiscine", "L ssinima", "L lb7er", "L 7mmam"], "answer": 0, "explain_da": "`la piscine`."},
+  {"type": "listen_mcq", "say_en": "Je suis en train de lire.", "question_da": "Sem3i: chno katdir daba?", "options": ["Kat9ra", "Katn3es", "Katteyyeb", "Katl3eb"], "answer": 0, "explain_da": "`lire` = 9ra."},
+  {"type": "match", "instruction_da": "Wessli lfi3l m3a lma3na", "pairs": [{"en": "lire", "da": "9ra", "emoji": "📖"}, {"en": "dormir", "da": "n3es", "emoji": "😴"}, {"en": "jouer", "da": "l3eb", "emoji": "⚽"}, {"en": "sortir", "da": "khrej", "emoji": "🚪"}, {"en": "prendre", "da": "khda", "emoji": "✋"}]},
+  {"type": "fill", "sentence_en": "Ils ___ au marché.", "options": ["vont", "allez", "vais"], "answer": "vont", "hint_da": "houma kaymchiw…", "explain_da": "`ils vont`."},
+  {"type": "fill", "sentence_en": "Vous ___ du sport ?", "options": ["faites", "faisez", "font"], "answer": "faites", "hint_da": "M3a vous…", "explain_da": "`vous faites` (machi \"faisez\")."},
+  {"type": "truefalse", "statement_en": "On dit « je vais chez le médecin ».", "statement_da": "Kan9oulo `je vais chez le médecin`.", "answer": true, "explain_da": "Iyeh, m3a nnas → `chez`."},
+  {"type": "order", "words": ["fais", "Je", "sport.", "du"], "answer": "Je fais du sport.", "da": "Kandir rriyada."},
+  {"type": "order", "words": ["train", "suis", "en", "de", "Je", "cuisiner."], "answer": "Je suis en train de cuisiner.", "da": "Daba kanteyyeb."},
+  {"type": "translate", "da": "Ghadi nmchi l lb7er.", "answers": ["Je vais à la plage.", "Je vais à la plage"], "hint_en": "Je vais à …", "explain_da": "`à la plage`."},
+  {"type": "translate", "da": "Chno katdiri?", "answers": ["Qu'est-ce que tu fais ?", "Tu fais quoi ?", "Que fais-tu ?"], "hint_en": "Qu'est-ce que …", "explain_da": "So2al mohimm bzzaf!"},
+  {"type": "dictation", "say_en": "Nous prenons le tram.", "da": "Kanchedo ttram.", "explain_da": "`nous prenons` b `n` wa7da."},
+  {"type": "speak", "target_en": "Le samedi, je vais à la plage avec mes amies.", "da": "Nhar ssebt kanmchi l lb7er m3a s7abati.", "pron": "le sam-di, je vè a la plaj a-vèk mé za-mi"}
+ ],
+ "reading": {"title_en": "Le week-end de Nouha", "title_da": "Lwikand dyal Nouha", "emoji": "📖",
+  "text_en": "Le week-end, Nouha ne travaille pas. Le samedi matin, elle fait de la marche sur la corniche avec sa sœur. Ensuite, elles prennent un café au bord de la mer. L'après-midi, Nouha va au hammam avec sa mère. Le soir, elle reste à la maison : elle lit ou elle regarde une série. Le dimanche, toute la famille va chez la grand-mère. Les enfants jouent dans le jardin et les adultes boivent du thé. En ce moment, Nouha est en train d'apprendre le français : elle étudie une heure tous les jours.",
+  "text_da": "F lwikand, Nouha matatkhdemch. Nhar ssebt f sbah, katdir ttmchya f lcorniche m3a khtha. Men ba3d, kayakhdo ka7wa 7da lb7er. F l3chiya, Nouha katmchi l 7mmam m3a mmha. F lil, katb9a f ddar: kat9ra wla katferrej f mosalsal. Nhar l7ed, l3a2ila kamla katmchi l 3nd jdda. Ddrari kayl3bo f jjarda w lkbar kaychrbo atay. Had liyam, Nouha kat3ellem lfransawiya: kat9ra sa3a kol nhar.",
+  "glossary": [{"en": "au bord de la mer", "da": "7da lb7er"}, {"en": "elle reste", "da": "katb9a"}, {"en": "une série", "da": "mosalsal"}, {"en": "les adultes", "da": "lkbar"}, {"en": "boivent", "da": "kaychrbo"}, {"en": "en ce moment", "da": "had liyam / daba"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Chno katdir Nouha nhar ssebt f sbah?", "options": ["Ttmchya", "L3oum", "Lyoga", "Katn3es"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Nouha va au hammam avec sa sœur.", "statement_da": "Nouha katmchi l 7mmam m3a khtha.", "answer": false, "explain_da": "La, m3a mmha."},
+   {"type": "mcq", "question_da": "Fin katmchi l3a2ila nhar l7ed?", "options": ["3nd jdda", "L lb7er", "L ssinima", "L ssou9"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Nouha étudie le français tous les jours.", "statement_da": "Nouha kat9ra lfransawiya kol nhar.", "answer": true}
+  ]},
+ "listening": {"title_da": "L'hiwayat dyal Karim", "emoji": "🎧", "pre_da": "Nouha katsewwel Karim 3la l'hiwayat dyalo. Rakkzi: chno kaydir w fo9ach?", "lines": [
+   {"speaker": "Nouha", "en": "Karim, tu fais du sport ?", "da": "Karim, katdir rriyada?"},
+   {"speaker": "Karim", "en": "Oui, je joue au basket le mardi et le jeudi.", "da": "Iyeh, kanl3eb lbasket nhar tlat w lkhmis."},
+   {"speaker": "Nouha", "en": "Et le week-end ?", "da": "W f lwikand?"},
+   {"speaker": "Karim", "en": "Le samedi, je vais à la montagne avec des amis. On fait de la randonnée.", "da": "Nhar ssebt, kanmchi l jbel m3a s7abi. Kandiro rrandonnée (ttmchya f jbel)."},
+   {"speaker": "Nouha", "en": "Super ! Et tu lis ?", "da": "Zwin! W kat9ra?"},
+   {"speaker": "Karim", "en": "Pas beaucoup. Je préfère écouter de la musique.", "da": "Machi bzzaf. Kanfeddel nsme3 lmousi9a."}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "Achmen riyada kaydir Karim?", "options": ["Lbasket", "Lkoura", "L3oum", "Lyoga"], "answer": 0},
+   {"type": "listen_mcq", "say_en": "Le mardi et le jeudi.", "question_da": "Sem3i: fo9ach kayl3eb?", "options": ["Tlat w lkhmis", "Letnin w larb3", "Ssebt w l7ed", "Jjem3a"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Le samedi, Karim va à la plage.", "statement_da": "Nhar ssebt Karim kaymchi l lb7er.", "answer": false, "explain_da": "La, l jbel (`la montagne`)."},
+   {"type": "truefalse", "statement_en": "Karim préfère la musique à la lecture.", "statement_da": "Karim kayfeddel lmousi9a 3la l9raya.", "answer": true}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "Je vais au cinéma ce soir.", "da": "Ghadi nmchi l ssinima had l3chiya.", "pron": "je vè o si-né-ma se swar"},
+   {"target_en": "Vous faites du sport ?", "da": "Katdiro rriyada?", "pron": "vou fèt du spor"},
+   {"target_en": "Je suis en train de cuisiner.", "da": "Daba kanteyyeb.", "pron": "je swi zan tran de kwi-zi-né"},
+   {"target_en": "Nous prenons le bus.", "da": "Kanchedo ttobis.", "pron": "nou pre-non le bus"},
+   {"target_en": "Le dimanche, je vais chez ma grand-mère.", "da": "Nhar l7ed kanmchi l 3nd jeddati.", "pron": "le di-manch, je vè ché ma gran-mèr"}
+  ],
+  "roleplay": {"title_da": "L'hiwayat dyalek", "context_da": "Sa7btek jdida katsewlek 3la lwa9t lfaragh dyalek.", "turns": [
+   {"bot_en": "Qu'est-ce que tu fais le week-end ?", "bot_da": "Chno katdiri f lwikand?", "expect_keywords": ["je vais", "je fais", "je regarde", "je lis", "le samedi", "le dimanche"], "sample_en": "Le samedi, je vais au hammam. Le dimanche, je vais chez ma mère."},
+   {"bot_en": "Tu fais du sport ?", "bot_da": "Katdiri rriyada?", "expect_keywords": ["oui", "non", "je fais", "marche", "natation", "yoga"], "sample_en": "Oui, je fais de la marche le matin."},
+   {"bot_en": "Et en ce moment, qu'est-ce que tu fais ?", "bot_da": "W daba, chno katdiri?", "expect_keywords": ["en train de", "je suis", "j'apprends", "j'étudie"], "sample_en": "Je suis en train d'apprendre le français !"},
+   {"bot_en": "On va au cinéma samedi ?", "bot_da": "Nmchiw l ssinima nhar ssebt?", "expect_keywords": ["oui", "d'accord", "bonne idée", "désolée", "non"], "sample_en": "D'accord, bonne idée !"}
+  ]}
+ },
+ "writing": {"title_da": "Lwikand dyali", "prompt_da": "7ki 3la lwikand dyalek: fin katmchi, chno katdiri, m3a mn.", "helper_en": ["Le samedi, je vais …", "Je fais du / de la …", "Le dimanche, …", "Je prends …", "J'aime …"], "min_words": 30, "keywords": ["je vais", "je fais", "le samedi"], "model_en": "Le samedi matin, je fais de la marche avec ma sœur. Ensuite, nous prenons un café. L'après-midi, je vais au hammam avec ma mère. Le dimanche, je vais chez ma grand-mère. Le soir, je lis ou je regarde un film."}
+},
+{
+ "id": "l14", "order": 14, "level": "A2.1", "emoji": "💪",
+ "title_en": "Pouvoir, vouloir, devoir",
+ "title_da": "9der, bgha, khass",
+ "goals_da": ["Ghadi tsrrfi `pouvoir`, `vouloir`, `devoir`", "Ghadi t9edri ttlbi b l7tiram: `Vous pourriez… ?`", "Ghadi t9oli chno t9edri dir w chno ma t9edrich"],
+ "sections": [
+  {"type": "explain", "title_da": "Pouvoir (9der)", "body_da": "`pouvoir`: `je peux`, `tu peux`, `il peut`, `nous pouvons`, `vous pouvez`, `ils peuvent`.\n\nMen ba3d dima lfi3l b lasl dyalo (`-er`, `-ir`, `-re`): `Je peux venir.` (n9der nji).\n\nKansta3mloh l:\n- l9odra: `Je peux nager.` (kan3ref n3oum)\n- l'idn: `Je peux entrer ?` (n9der ndkhol?)\n- nnafy: `Je ne peux pas venir.` (man9derch nji)\n\nW bach t3erfi chi 7aja (talent): `savoir`: `Je sais nager.` `Je sais cuisiner.`", "examples": [{"en": "Je peux entrer ?", "da": "N9der ndkhol?", "pron": "je peu an-tré"}, {"en": "Tu peux m'aider ?", "da": "T9der t3awenni?", "pron": "tu peu mè-dé"}, {"en": "Je ne peux pas venir demain.", "da": "Man9derch nji ghedda.", "pron": "je ne peu pa ve-nir de-man"}, {"en": "Elle sait conduire.", "da": "Kat3ref tsoug.", "pron": "èl sè kon-dwir"}]},
+  {"type": "explain", "title_da": "Vouloir (bgha) w devoir (khass)", "body_da": "`vouloir`: `je veux`, `tu veux`, `il veut`, `nous voulons`, `vous voulez`, `ils veulent`.\n- `Je veux apprendre le français.` (bghit nt3ellem lfransawiya)\n\n`devoir`: `je dois`, `tu dois`, `il doit`, `nous devons`, `vous devez`, `ils doivent`.\n- `Je dois travailler.` = Khassni nkhdem.\n\nW kayna `il faut` = khass (3amm, l ga3 nnas): `Il faut payer ici.` (khass tkhelles hna).", "examples": [{"en": "Je veux un café.", "da": "Bghit ka7wa.", "pron": "je veu an ka-fé"}, {"en": "Tu veux venir avec nous ?", "da": "Bghiti tji m3ana?", "pron": "tu veu ve-nir a-vèk nou"}, {"en": "Je dois partir à cinq heures.", "da": "Khassni nmchi f lkhamsa.", "pron": "je dwa par-tir a san keur"}, {"en": "Il faut réserver.", "da": "Khass tdir réservation.", "pron": "il fo ré-zèr-vé"}]},
+  {"type": "explain", "title_da": "B l7tiram: vous pourriez… ?", "body_da": "Bach ttlbi b drafa kbira, kansta3mlo **lconditionnel** (chwiya ra9i):\n\n- `Vous pourriez m'aider, s'il vous plaît ?` = Wach t9der t3awenni, 3afak? (b l7tiram)\n- `Tu pourrais fermer la porte ?` = T9der tsedd lbab?\n- `Je voudrais…` = Bghit… (ra9i)\n\nJawab:\n- `Bien sûr !` / `Avec plaisir !` = Akid! / B koll farah!\n- `Désolée, je ne peux pas.` = Sme7li, man9derch.", "examples": [{"en": "Vous pourriez répéter, s'il vous plaît ?", "da": "T9der t3awed, 3afak?", "pron": "vou pou-ryé ré-pé-té, sil vou plè"}, {"en": "Tu pourrais ouvrir la fenêtre ?", "da": "T9der t7el ccherjem?", "pron": "tu pou-rè ou-vrir la fe-nètr"}, {"en": "Avec plaisir !", "da": "B koll farah!", "pron": "a-vèk plè-zir"}, {"en": "Désolée, je ne peux pas.", "da": "Sme7li, man9derch.", "pron": "dé-zo-lé, je ne peu pa"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "pouvoir", "da": "9der", "emoji": "💪", "pron": "pou-vwar", "example_en": "Je peux t'aider.", "example_da": "N9der n3awnek."},
+   {"en": "vouloir", "da": "bgha", "emoji": "🙋‍♀️", "pron": "vou-lwar", "example_en": "Qu'est-ce que tu veux ?", "example_da": "Chno bghiti?"},
+   {"en": "devoir", "da": "khass", "emoji": "📌", "pron": "de-vwar", "example_en": "Je dois partir.", "example_da": "Khassni nmchi."},
+   {"en": "savoir", "da": "3ref", "emoji": "🧠", "pron": "sa-vwar", "example_en": "Tu sais nager ?", "example_da": "Kat3ref t3oum?"},
+   {"en": "nager", "da": "3am", "emoji": "🏊‍♀️", "pron": "na-jé", "example_en": "Je ne sais pas nager.", "example_da": "Ma kan3refch n3oum."},
+   {"en": "conduire", "da": "sag (tomobil)", "emoji": "🚗", "pron": "kon-dwir", "example_en": "Elle conduit bien.", "example_da": "Katsoug mzyan."},
+   {"en": "aider", "da": "3awen", "emoji": "🤝", "pron": "è-dé", "example_en": "Vous pouvez m'aider ?", "example_da": "T9der t3awenni?"},
+   {"en": "ouvrir", "da": "7el", "emoji": "🔓", "pron": "ou-vrir", "example_en": "Ouvre la porte.", "example_da": "7el lbab."},
+   {"en": "fermer", "da": "sedd", "emoji": "🔒", "pron": "fèr-mé", "example_en": "Ferme la fenêtre.", "example_da": "Sedd ccherjem."},
+   {"en": "venir", "da": "ja", "emoji": "👋", "pron": "ve-nir", "example_en": "Tu peux venir ?", "example_da": "T9der tji?"},
+   {"en": "partir", "da": "mcha / msha", "emoji": "🚶‍♀️", "pron": "par-tir", "example_en": "Le train part à midi.", "example_da": "Ttran kaykhrej f tnach."},
+   {"en": "il faut", "da": "khass", "emoji": "⚠️", "pron": "il fo", "example_en": "Il faut payer ici.", "example_da": "Khass tkhelles hna."},
+   {"en": "bien sûr", "da": "akid", "emoji": "👍", "pron": "byan sur", "example_en": "Bien sûr, avec plaisir !", "example_da": "Akid, b koll farah!"},
+   {"en": "désolée", "da": "sme7li (mra)", "emoji": "😔", "pron": "dé-zo-lé", "example_en": "Désolée, je suis en retard.", "example_da": "Sme7li, t3ettelt."},
+   {"en": "avec plaisir", "da": "b koll farah", "emoji": "😊", "pron": "a-vèk plè-zir", "example_en": "Je viens avec plaisir.", "example_da": "Ghadi nji b koll farah."}
+  ]},
+  {"type": "dialogue", "title_da": "F lbanka", "context_da": "Nouha f lbanka. Bghat t7el compte.", "lines": [
+   {"speaker": "L'employé", "en": "Bonjour, madame. Je peux vous aider ?", "da": "Salam a lalla. N9der n3awnek?"},
+   {"speaker": "Nouha", "en": "Oui, je voudrais ouvrir un compte.", "da": "Iyeh, bghit n7el compte."},
+   {"speaker": "L'employé", "en": "Très bien. Vous devez remplir ce formulaire.", "da": "Mzyan. Khassek t3emmri had lwer9a."},
+   {"speaker": "Nouha", "en": "Vous pourriez m'expliquer ? Je ne comprends pas tout.", "da": "T9der tcher7 liya? Ma fhemtch kolchi."},
+   {"speaker": "L'employé", "en": "Bien sûr. Ici, vous écrivez votre nom et votre adresse.", "da": "Akid. Hna katktbi smiytek w l'adresse dyalek."},
+   {"speaker": "Nouha", "en": "Et je dois apporter quels documents ?", "da": "W chno l2wra9 khassni njib?"},
+   {"speaker": "L'employé", "en": "Il faut votre carte d'identité. Vous pouvez revenir demain.", "da": "Khass lbita9a dyalek. T9edri trje3i ghedda."},
+   {"speaker": "Nouha", "en": "D'accord. Merci beaucoup, monsieur.", "da": "Wakha. Choukran bzzaf a sidi."}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "`Je veux` (bghit) mzyana m3a s7ab, walakin m3a nnas li ma kat3refihomch, 9oli `je voudrais` wla `vous pourriez`. F Fransa, ladab mohimm bzzaf: dima zidi `s'il vous plaît` w `merci`!"}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "Khtari: Nous ___ partir.", "options": ["devons", "dois", "doivent", "devez"], "answer": 0, "explain_da": "`nous devons`."},
+  {"type": "mcq", "question_da": "Achmen talab ra9i kter?", "options": ["Vous pourriez m'aider, s'il vous plaît ?", "Aide-moi !", "Tu dois m'aider.", "Je veux aide."], "answer": 0, "explain_da": "`Vous pourriez…` = b l7tiram."},
+  {"type": "listen_mcq", "say_en": "Je ne peux pas venir ce soir.", "question_da": "Sem3i: wach ghadi tji?", "options": ["La, ma t9derch", "Iyeh, akid", "Ghedda", "Ma3refatch"], "answer": 0, "explain_da": "`je ne peux pas` = man9derch."},
+  {"type": "listen_mcq", "say_en": "Il faut réserver une table.", "question_da": "Sem3i: chno khass?", "options": ["Tdir réservation", "Tkhelles", "Tji bekri", "Tsedd lbab"], "answer": 0, "explain_da": "`réserver` = tdir réservation."},
+  {"type": "match", "instruction_da": "Wessli lfi3l m3a lma3na", "pairs": [{"en": "pouvoir", "da": "9der"}, {"en": "vouloir", "da": "bgha"}, {"en": "devoir", "da": "khass"}, {"en": "savoir", "da": "3ref"}, {"en": "aider", "da": "3awen"}]},
+  {"type": "fill", "sentence_en": "Tu ___ venir avec nous ?", "options": ["veux", "voulez", "veut"], "answer": "veux", "hint_da": "M3a tu…", "explain_da": "`tu veux`."},
+  {"type": "fill", "sentence_en": "Elle ___ nager.", "options": ["sait", "sais", "savez"], "answer": "sait", "hint_da": "Hiya kat3ref…", "explain_da": "`elle sait`."},
+  {"type": "truefalse", "statement_en": "Après « je peux », le verbe reste à l'infinitif.", "statement_da": "Men ba3d `je peux` lfi3l kayb9a b lasl dyalo.", "answer": true, "explain_da": "Iyeh: `je peux venir`, `je peux manger`."},
+  {"type": "order", "words": ["m'aider", "pourriez", "Vous", "?"], "answer": "Vous pourriez m'aider ?", "da": "T9der t3awenni? (b l7tiram)"},
+  {"type": "order", "words": ["travailler", "dois", "Je", "demain."], "answer": "Je dois travailler demain.", "da": "Khassni nkhdem ghedda."},
+  {"type": "translate", "da": "Man9derch nji.", "answers": ["Je ne peux pas venir.", "Je peux pas venir."], "hint_en": "Je ne peux pas …", "explain_da": "`ne` + `peux` + `pas` + lfi3l."},
+  {"type": "translate", "da": "Bghiti tji m3ana?", "answers": ["Tu veux venir avec nous ?", "Veux-tu venir avec nous ?"], "hint_en": "Tu veux …", "explain_da": "`avec nous` = m3ana."},
+  {"type": "dictation", "say_en": "Vous pouvez fermer la porte ?", "da": "T9der tsedd lbab?", "explain_da": "`fermer` = sedd."},
+  {"type": "speak", "target_en": "Excusez-moi, vous pourriez m'aider, s'il vous plaît ?", "da": "Sme7li, t9der t3awenni, 3afak?", "pron": "èk-sku-zé mwa, vou pou-ryé mè-dé, sil vou plè"}
+ ],
+ "reading": {"title_en": "Un message de Claire", "title_da": "Messaj men Claire", "emoji": "📖",
+  "text_en": "Salut Nouha ! Samedi, c'est l'anniversaire de mon fils. Tu veux venir à la fête ? Elle commence à trois heures. Tu peux venir avec ta sœur, bien sûr. Je dois préparer beaucoup de choses : le gâteau, les jus, la décoration… Tu pourrais m'aider le matin ? Tu sais faire des cornes de gazelle ? Les enfants adorent ça ! Attention, il faut prendre un taxi, parce qu'il n'y a pas de bus le samedi après-midi. Réponds-moi vite ! Bisous, Claire.",
+  "text_da": "Ahlan Nouha! Nhar ssebt 3id milad weldi. Bghiti tji l l7efla? Katbda f ttlata. T9edri tji m3a khtek, akid. Khassni nwejjed bzzaf d l7wayj: lgato, l3asir, ttazyin… T9edri t3awenni f sbah? Kat3refi tsaybi kaab lghzal? Ddrari kaymoutou 3lih! 3endak, khass tchedi taxi, 7it makaynch ttobis nhar ssebt f l3chiya. Jawbini dghya! Bousat, Claire.",
+  "glossary": [{"en": "la fête", "da": "l7efla"}, {"en": "elle commence", "da": "katbda"}, {"en": "beaucoup de choses", "da": "bzzaf d l7wayj"}, {"en": "le gâteau", "da": "lgato"}, {"en": "cornes de gazelle", "da": "kaab lghzal"}, {"en": "attention", "da": "3endak / rd lbal"}, {"en": "réponds-moi vite", "da": "jawbini dghya"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Fo9ach katbda l7efla?", "options": ["3:00", "2:00", "5:00", "12:00"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Claire veut de l'aide le matin.", "statement_da": "Claire bghat lmosa3ada f sbah.", "answer": true},
+   {"type": "mcq", "question_da": "3lach khass taxi?", "options": ["Makaynch ttobis", "Ttaxi rkhis", "Ddar b3ida", "Claire katsoug"], "answer": 0},
+   {"type": "truefalse", "statement_en": "C'est l'anniversaire de Claire.", "statement_da": "Hada 3id milad Claire.", "answer": false, "explain_da": "La, 3id milad weldha."}
+  ]},
+ "listening": {"title_da": "Talab f lkhedma", "emoji": "🎧", "pre_da": "Lmodira dyal Omar kat9oul lih chi 7wayj. Sem3i: chno khasso ydir?", "lines": [
+   {"speaker": "La directrice", "en": "Omar, vous pourriez venir dans mon bureau, s'il vous plaît ?", "da": "Omar, t9der tji l lbiro dyali, 3afak?"},
+   {"speaker": "Omar", "en": "Bien sûr, madame.", "da": "Akid a lalla."},
+   {"speaker": "La directrice", "en": "Demain, vous devez aller à Rabat pour une réunion.", "da": "Ghedda, khassek tmchi l Rbat l wa7ed lijtima3."},
+   {"speaker": "Omar", "en": "À quelle heure ? Je ne peux pas partir avant huit heures.", "da": "Fo9ach? Man9derch nkhrej 9bel ttmenya."},
+   {"speaker": "La directrice", "en": "Pas de problème. La réunion commence à dix heures.", "da": "Machi mochkil. Lijtima3 kaybda f l3achra."},
+   {"speaker": "Omar", "en": "Parfait. Je peux prendre la voiture de la société ?", "da": "Mzyan. N9der nakhod tomobil dyal charika?"},
+   {"speaker": "La directrice", "en": "Oui, vous pouvez.", "da": "Iyeh, t9der."}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "Fin khass Omar ymchi ghedda?", "options": ["Rbat", "Kaza", "Marrakech", "Fas"], "answer": 0},
+   {"type": "listen_mcq", "say_en": "La réunion commence à dix heures.", "question_da": "Sem3i: fo9ach kaybda lijtima3?", "options": ["10:00", "8:00", "2:00", "12:00"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Omar peut prendre la voiture de la société.", "statement_da": "Omar y9der yakhod tomobil dyal charika.", "answer": true},
+   {"type": "truefalse", "statement_en": "Omar peut partir à six heures.", "statement_da": "Omar y9der ykhrej f ssetta.", "answer": false, "explain_da": "La, ma y9derch 9bel ttmenya."}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "Je peux vous aider ?", "da": "N9der n3awnek?", "pron": "je peu vou zè-dé"},
+   {"target_en": "Je voudrais un rendez-vous.", "da": "Bghit maw3id.", "pron": "je vou-drè an ran-dé-vou"},
+   {"target_en": "Vous pourriez parler plus lentement ?", "da": "T9der thder bchwiya?", "pron": "vou pou-ryé par-lé plu lan-te-man"},
+   {"target_en": "Je dois partir. Au revoir !", "da": "Khassni nmchi. Bslama!", "pron": "je dwa par-tir. o re-vwar"},
+   {"target_en": "Désolée, je ne peux pas.", "da": "Sme7li, man9derch.", "pron": "dé-zo-lé, je ne peu pa"}
+  ],
+  "roleplay": {"title_da": "Talab w jawab", "context_da": "Jartek katsewlek chi 7wayj. Jawbi b `je peux`, `je dois`, `je veux`.", "turns": [
+   {"bot_en": "Bonjour Nouha ! Tu peux m'aider à porter ces sacs ?", "bot_da": "Salam Nouha! T9edri t3awenni nhezz had sacat?", "expect_keywords": ["oui", "bien sûr", "avec plaisir", "je peux"], "sample_en": "Oui, bien sûr ! Avec plaisir."},
+   {"bot_en": "Merci ! Tu veux prendre un thé chez moi ?", "bot_da": "Choukran! Bghiti tchrbi atay 3ndi?", "expect_keywords": ["oui", "je veux", "désolée", "je dois", "je ne peux pas"], "sample_en": "Désolée, je ne peux pas. Je dois travailler."},
+   {"bot_en": "Pas de problème. Tu sais faire le msemen ?", "bot_da": "Machi mochkil. Kat3refi dir lmsemmen?", "expect_keywords": ["oui", "non", "je sais", "je ne sais pas"], "sample_en": "Oui, je sais faire le msemen !"},
+   {"bot_en": "Tu pourrais m'apprendre ?", "bot_da": "T9edri t3allemni?", "expect_keywords": ["oui", "bien sûr", "avec plaisir", "d'accord"], "sample_en": "Bien sûr, avec plaisir !"}
+  ]}
+ },
+ "writing": {"title_da": "Chno t9edri w chno khassek", "prompt_da": "Ktbi 3la rassek: chno kat3refi dir (`je sais`), chno bghiti tdiri (`je veux`), w chno khassek tdiri had ssimana (`je dois`).", "helper_en": ["Je sais …", "Je ne sais pas …", "Je veux …", "Cette semaine, je dois …", "Je peux …"], "min_words": 30, "keywords": ["je sais", "je veux", "je dois"], "model_en": "Je sais cuisiner et je sais conduire, mais je ne sais pas nager. Je veux apprendre le français parce que je veux voyager en France. Cette semaine, je dois aller à la banque et je dois aider ma mère. Le week-end, je peux me reposer."}
+}
+]

@@ -1,4 +1,8 @@
-# Nouha English — site d'apprentissage de l'anglais (A1 → A2) expliqué en darija
+# Nouha English / Nouha Français — apprendre l'anglais ou le français (A1 → A2) expliqué en darija
+
+Le même site propose **deux cours** : anglais 🇬🇧 et français 🇫🇷. On change de langue avec le bouton
+« 🇬🇧 EN ⇄ 🇫🇷 » en haut de la page (ou dans *L'i3dadat*). Chaque langue a ses propres leçons, son test de
+niveau et **sa propre progression**. Lien direct vers le français : `…/nouha-english/?course=fr`.
 
 **Site en ligne : https://yasbou2001-source.github.io/nouha-english/** (fonctionne sur n'importe quel PC avec Chrome ou Edge — à mettre en favori).
 Dépôt : https://github.com/yasbou2001-source/nouha-english
@@ -10,7 +14,7 @@ de chaque PC ; pour la transférer d'un PC à l'autre : page *Ttaqaddom* → « 
 
 ## Mettre à jour le site en ligne
 
-- Depuis ce dossier : modifier → `python tools/build.py` → `git add -A && git commit -m "..." && git push`.
+- Depuis ce dossier : modifier → `python tools/build.py all` (anglais + français) → `git add -A && git commit -m "..." && git push`.
   GitHub Pages republie en 1 à 2 minutes.
 - Ou directement sur GitHub (éditer un `content/lessons_XX.json` dans le navigateur) : l'action
   `.github/workflows/build-content.yml` valide le contenu et régénère `data/content.js` toute seule.
@@ -32,6 +36,8 @@ voix « naturelles » de meilleure qualité.
   explications en darija + vocabulaire + dialogue + 12–16 exercices + lecture + écoute + oral (prononciation
   et jeu de rôle) + écriture.
 - `content/placement.json` : test de niveau (16 questions).
+- `content_fr/` : le cours de français, même structure (24 leçons + test de niveau). Les champs gardent
+  leurs noms `en`, `title_en`… mais contiennent du français. Voir `content_fr/SYLLABUS.md`.
 - `content/STYLE_GUIDE.md`, `SCHEMA.md`, `SYLLABUS.md` : règles d'écriture du contenu (darija en lettres
   latines, schéma JSON, programme).
 
@@ -40,6 +46,7 @@ voix « naturelles » de meilleure qualité.
 1. Éditer ou ajouter un fichier `content/lessons_XX.json` (respecter `content/SCHEMA.md`).
 2. Vérifier : `python tools/validate.py content/lessons_XX.json`
 3. Reconstruire : `python tools/build.py` → régénère `data/content.js` (le fichier chargé par le site).
+   Pour le français : `python tools/validate.py content_fr/lessons_XX.json` puis `python tools/build.py fr`.
 4. Recharger la page.
 
 ## Fonctionnement
@@ -58,9 +65,11 @@ voix « naturelles » de meilleure qualité.
 ```
 index.html            page unique (application)
 css/style.css         styles
-js/*.js               application (util, store, speech, exercises, views, app)
-data/content.js       contenu compilé (généré par tools/build.py)
-content/*.json        sources du contenu
+js/*.js               application (course, util, store, speech, exercises, views, app)
+data/content.js       contenu anglais compilé (généré par tools/build.py)
+data/content_fr.js    contenu français compilé (tools/build.py fr)
+content/*.json        sources du contenu anglais
+content_fr/*.json     sources du contenu français
 tools/validate.py     validateur de contenu
 tools/build.py        génération de data/content.js
 Nouha English.bat     lanceur (serveur local + navigateur)

@@ -1,0 +1,196 @@
+[
+{
+ "id": "l17", "order": 17, "level": "A2.1", "emoji": "🗺️",
+ "title_en": "Les directions et la ville",
+ "title_da": "Ttri9 w lblayes f lmdina",
+ "goals_da": ["Ghadi t9edri tsewwli 3la ttri9 b l7tiram", "Ghadi tfhmi w t3tay ttwjihat: `tournez à gauche`, `allez tout droit`", "Ghadi t3erfi lblayes f lmdina w wasa2il nn9el"],
+ "sections": [
+  {"type": "explain", "title_da": "Tsewwli 3la ttri9", "body_da": "Dima bdi b `Excusez-moi` (sme7li) wla `Pardon, madame / monsieur`:\n\n- `Excusez-moi, où est la gare ?` = Sme7li, fin lgar?\n- `Pour aller à la poste, s'il vous plaît ?` = Bach nmchi l lbosta, 3afak?\n- `Il y a une pharmacie près d'ici ?` = Kayna chi sseydaliya 9rib men hna?\n- `C'est loin ?` = B3id?\n\nJawab: `C'est tout près.` (9rib bzzaf) / `C'est à dix minutes à pied.` (3echr d9aye9 3la rjlik).", "examples": [{"en": "Excusez-moi, où est la gare ?", "da": "Sme7li, fin lgar?", "pron": "èk-sku-zé mwa, ou è la gar"}, {"en": "Il y a une banque près d'ici ?", "da": "Kayna chi banka 9rib men hna?", "pron": "il ya un bank prè di-si"}, {"en": "C'est loin ?", "da": "B3id?", "pron": "sè lwan"}, {"en": "C'est à cinq minutes à pied.", "da": "Khams d9aye9 3la rjlik.", "pron": "sè ta sank mi-nut a pyé"}]},
+  {"type": "explain", "title_da": "L'amr: tournez, allez, prenez", "body_da": "Bach t3tay ttwjihat, kansta3mlo l'amr (impératif). M3a `vous` howa nefs lfi3l bla `vous`:\n\n- `Allez tout droit.` = Sir nichan.\n- `Tournez à gauche / à droite.` = Dour 3la lisar / limen.\n- `Prenez la deuxième rue.` = Dkhol f zzan9a ttanya.\n- `Traversez la place.` = 9te3 ssa7a.\n- `Continuez jusqu'au feu.` = Kemmel 7ta l dow l7mer.\n\nM3a `tu`: `Va tout droit`, `Tourne à gauche`, `Prends le bus`.", "examples": [{"en": "Allez tout droit.", "da": "Siri nichan.", "pron": "a-lé tou drwa"}, {"en": "Tournez à droite après la banque.", "da": "Douri 3la limen men ba3d lbanka.", "pron": "tour-né a drwat a-prè la bank"}, {"en": "Prenez la première rue à gauche.", "da": "Dkhli f zzan9a lewla 3la lisar.", "pron": "pre-né la pre-myèr ru a goch"}, {"en": "Traversez le boulevard.", "da": "9et3i lboulevard.", "pron": "tra-vèr-sé le boul-var"}]},
+  {"type": "explain", "title_da": "Fin? W kifach nmchi?", "body_da": "Lblassa:\n- `en face de` = 9bala\n- `au coin de la rue` = f rras zzan9a\n- `au bout de la rue` = f lekher dyal zzan9a\n- `près de` = 9rib men, `loin de` = b3id 3la\n\nWasa2il nn9el:\n- `en bus`, `en taxi`, `en voiture`, `en train`, `en tram` (f…)\n- `à pied` = 3la rjlik, `à vélo` = b bisklita\n\n`Ça prend combien de temps ?` = Ch7al dyal lwa9t? — `Vingt minutes en bus.`", "examples": [{"en": "La pharmacie est en face de la mosquée.", "da": "Sseydaliya 9balat jjame3.", "pron": "la far-ma-si è tan fas de la mos-ké"}, {"en": "Je vais au travail en tram.", "da": "Kanmchi l lkhedma f ttram.", "pron": "je vè o tra-vay an tram"}, {"en": "L'école est au bout de la rue.", "da": "Lmedrasa f lekher dyal zzan9a.", "pron": "lé-kol è to bou de la ru"}, {"en": "Ça prend vingt minutes à pied.", "da": "Kat3teb 3echrin d9i9a 3la rjlik.", "pron": "sa pran van mi-nut a pyé"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "la rue", "da": "zzan9a / zzen9a", "emoji": "🛣️", "pron": "la ru", "example_en": "J'habite dans cette rue.", "example_da": "Saakna f had zzan9a."},
+   {"en": "la gare", "da": "lgar", "emoji": "🚉", "pron": "la gar", "example_en": "La gare est loin ?", "example_da": "Lgar b3ida?"},
+   {"en": "la poste", "da": "lbosta", "emoji": "📮", "pron": "la post", "example_en": "Je vais à la poste.", "example_da": "Kanmchi l lbosta."},
+   {"en": "la pharmacie", "da": "sseydaliya / lfarmasyan", "emoji": "💊", "pron": "la far-ma-si", "example_en": "Il y a une pharmacie ici ?", "example_da": "Kayna sseydaliya hna?"},
+   {"en": "l'hôpital", "da": "sbitar", "emoji": "🏥", "pron": "lo-pi-tal", "example_en": "L'hôpital est en face du parc.", "example_da": "Sbitar 9bala l7di9a."},
+   {"en": "la mosquée", "da": "jjame3", "emoji": "🕌", "pron": "la mos-ké", "example_en": "La mosquée est au coin de la rue.", "example_da": "Jjame3 f rras zzan9a."},
+   {"en": "la place", "da": "ssa7a", "emoji": "⛲", "pron": "la plas", "example_en": "La place Jemaa el-Fna.", "example_da": "Ssa7a dyal Jemaa lFna."},
+   {"en": "le feu", "da": "dow l7mer (feu)", "emoji": "🚦", "pron": "le feu", "example_en": "Tournez au feu.", "example_da": "Dour f lfeu."},
+   {"en": "à gauche", "da": "3la lisar", "emoji": "⬅️", "pron": "a goch", "example_en": "Tournez à gauche.", "example_da": "Dour 3la lisar."},
+   {"en": "à droite", "da": "3la limen", "emoji": "➡️", "pron": "a drwat", "example_en": "C'est à droite.", "example_da": "3la limen."},
+   {"en": "tout droit", "da": "nichan", "emoji": "⬆️", "pron": "tou drwa", "example_en": "Allez tout droit.", "example_da": "Sir nichan."},
+   {"en": "près de", "da": "9rib men", "emoji": "📍", "pron": "prè de", "example_en": "J'habite près de la gare.", "example_da": "Saakna 9rib men lgar."},
+   {"en": "loin de", "da": "b3id 3la", "emoji": "🧭", "pron": "lwan de", "example_en": "C'est loin d'ici.", "example_da": "B3id 3la hna."},
+   {"en": "en face de", "da": "9bala", "emoji": "↕️", "pron": "an fas de", "example_en": "Le café est en face de la banque.", "example_da": "L9ahwa 9balat lbanka."},
+   {"en": "à pied", "da": "3la rjlin", "emoji": "🚶", "pron": "a pyé", "example_en": "Je vais à l'école à pied.", "example_da": "Kanmchi l lmedrasa 3la rjliya."},
+   {"en": "traverser", "da": "9te3", "emoji": "🚸", "pron": "tra-vèr-sé", "example_en": "Traversez la rue.", "example_da": "9et3i zzan9a."}
+  ]},
+  {"type": "dialogue", "title_da": "Fin lmat7af?", "context_da": "Wa7d ssa2i7a fransawiya tal3a f Marrakech katsewwel Nouha.", "lines": [
+   {"speaker": "La touriste", "en": "Excusez-moi, madame. Où est le musée de Marrakech, s'il vous plaît ?", "da": "Sme7li a lalla. Fin lmat7af dyal Marrakech, 3afak?"},
+   {"speaker": "Nouha", "en": "Ce n'est pas loin. Allez tout droit jusqu'à la place.", "da": "Machi b3id. Siri nichan 7ta l ssa7a."},
+   {"speaker": "La touriste", "en": "Jusqu'à la place Jemaa el-Fna ?", "da": "7ta l Jemaa lFna?"},
+   {"speaker": "Nouha", "en": "Oui. Ensuite, traversez la place et prenez la rue à gauche.", "da": "Iyeh. Men ba3d, 9et3i ssa7a w dkhli f zzan9a li 3la lisar."},
+   {"speaker": "La touriste", "en": "D'accord. Et après ?", "da": "Wakha. W men ba3d?"},
+   {"speaker": "Nouha", "en": "Continuez tout droit. Le musée est à droite, en face d'une mosquée.", "da": "Kemmli nichan. Lmat7af 3la limen, 9bala wa7d jjame3."},
+   {"speaker": "La touriste", "en": "Ça prend combien de temps à pied ?", "da": "Ch7al dyal lwa9t 3la rjliya?"},
+   {"speaker": "Nouha", "en": "Environ quinze minutes.", "da": "Ta9riban khmasta3ch d9i9a."},
+   {"speaker": "La touriste", "en": "Merci beaucoup, vous êtes très gentille !", "da": "Choukran bzzaf, nti drifa bzzaf!"}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "Ila ma fhemtich ttwjihat, 9oli: `Vous pouvez me montrer sur le plan ?` (t9der twerrini f lkharita?) wla `Vous pouvez répéter plus lentement ?`. W 3a9li: `à gauche` (lisar) w `à droite` (limen) — machi `tout droit` (nichan)!"}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "\"Dour 3la limen\" b lfransawiya?", "options": ["Tournez à droite.", "Tournez à gauche.", "Allez tout droit.", "Traversez."], "answer": 0, "explain_da": "`à droite` = 3la limen."},
+  {"type": "mcq", "question_da": "Kifach tsewwli b l7tiram 3la lgar?", "options": ["Excusez-moi, où est la gare ?", "Gare où ?", "Toi, la gare !", "Je veux gare."], "answer": 0, "explain_da": "`Excusez-moi` + so2al."},
+  {"type": "listen_mcq", "say_en": "Prenez la deuxième rue à gauche.", "question_da": "Sem3i: achmen zzan9a?", "options": ["Ttanya 3la lisar", "Lewla 3la limen", "Ttanya 3la limen", "Ttalta 3la lisar"], "answer": 0, "explain_da": "`deuxième` = ttanya, `à gauche` = lisar."},
+  {"type": "listen_mcq", "say_en": "La pharmacie est en face de la poste.", "question_da": "Sem3i: fin sseydaliya?", "options": ["9balat lbosta", "7da lbosta", "Mor lbosta", "F lbosta"], "answer": 0, "explain_da": "`en face de` = 9bala."},
+  {"type": "match", "instruction_da": "Wessli lblassa m3a lma3na", "pairs": [{"en": "la gare", "da": "lgar", "emoji": "🚉"}, {"en": "la poste", "da": "lbosta", "emoji": "📮"}, {"en": "l'hôpital", "da": "sbitar", "emoji": "🏥"}, {"en": "la mosquée", "da": "jjame3", "emoji": "🕌"}, {"en": "la rue", "da": "zzan9a", "emoji": "🛣️"}]},
+  {"type": "fill", "sentence_en": "Allez tout ___.", "options": ["droit", "droite", "gauche"], "answer": "droit", "hint_da": "Nichan…", "explain_da": "`tout droit` = nichan."},
+  {"type": "fill", "sentence_en": "Je vais au travail ___ bus.", "options": ["en", "à", "de"], "answer": "en", "hint_da": "Wasila…", "explain_da": "`en bus`, `en taxi`. Walakin `à pied`."},
+  {"type": "truefalse", "statement_en": "« À pied » veut dire « 3la rjlin ».", "statement_da": "`à pied` = 3la rjlin.", "answer": true},
+  {"type": "order", "words": ["à", "Tournez", "gauche."], "answer": "Tournez à gauche.", "da": "Douri 3la lisar."},
+  {"type": "order", "words": ["est", "Où", "gare", "la", "?"], "answer": "Où est la gare ?", "da": "Fin lgar?"},
+  {"type": "translate", "da": "Wach b3id?", "answers": ["C'est loin ?", "Est-ce que c'est loin ?"], "hint_en": "C'est …", "explain_da": "`loin` = b3id."},
+  {"type": "translate", "da": "Kayna chi sseydaliya 9rib men hna?", "answers": ["Il y a une pharmacie près d'ici ?", "Est-ce qu'il y a une pharmacie près d'ici ?"], "hint_en": "Il y a une … près d'ici ?", "explain_da": "`près d'ici` = 9rib men hna."},
+  {"type": "dictation", "say_en": "Traversez la place et tournez à droite.", "da": "9et3i ssa7a w douri 3la limen.", "explain_da": "`traversez` = 9et3i."},
+  {"type": "speak", "target_en": "Excusez-moi, où est la pharmacie, s'il vous plaît ?", "da": "Sme7li, fin sseydaliya, 3afak?", "pron": "èk-sku-zé mwa, ou è la far-ma-si, sil vou plè"}
+ ],
+ "reading": {"title_en": "Mon quartier", "title_da": "L7ouma dyali", "emoji": "📖",
+  "text_en": "J'habite dans le quartier Maârif, à Casablanca. C'est un quartier très vivant. Ma maison est au bout d'une petite rue calme. Au coin de la rue, il y a une épicerie et une pharmacie. En face de la pharmacie, il y a un café où je prends souvent un thé avec mes amies. Pour aller au travail, je prends le tram. La station est à cinq minutes à pied. Le centre commercial est un peu loin : il faut prendre un taxi. Le week-end, je vais au parc à pied, c'est tout près.",
+  "text_da": "Saakna f l7ouma dyal Maârif f Kaza. Hiya 7ouma 3amra b l7raka. Ddar dyali f lekher dyal wa7d zzan9a sghira w hadya. F rras zzan9a, kayn 7anout w sseydaliya. 9balat sseydaliya, kayna 9ahwa fin bzzaf d lmerrat kanchrob atay m3a s7abati. Bach nmchi l lkhedma, kanakhod ttram. Lmo7atta khams d9aye9 3la rjliya. Lcentre commercial b3id chwiya: khass taxi. F lwikand, kanmchi l l7di9a 3la rjliya, 9riba bzzaf.",
+  "glossary": [{"en": "le quartier", "da": "l7ouma"}, {"en": "vivant", "da": "3amer b l7raka"}, {"en": "une épicerie", "da": "7anout (bi9ala)"}, {"en": "la station", "da": "lmo7atta"}, {"en": "le centre commercial", "da": "lcentre commercial / lmall"}, {"en": "le parc", "da": "l7di9a"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Chno kayn f rras zzan9a?", "options": ["7anout w sseydaliya", "Lbanka w lbosta", "Jjame3", "Lmedrasa"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Nouha va au travail en taxi.", "statement_da": "Nouha katmchi l lkhedma f taxi.", "answer": false, "explain_da": "La, katakhod ttram."},
+   {"type": "mcq", "question_da": "Fin l9ahwa?", "options": ["9balat sseydaliya", "7da ddar", "F lcentre commercial", "F l7di9a"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Le parc est près de chez Nouha.", "statement_da": "L7di9a 9riba men ddar Nouha.", "answer": true}
+  ]},
+ "listening": {"title_da": "Kifach nwsel l sbitar?", "emoji": "🎧", "pre_da": "Omar f tomobil, kaysewwel wa7ed rajel 3la ttri9 l sbitar. Rakkzi 3la ttwjihat.", "lines": [
+   {"speaker": "Omar", "en": "Pardon, monsieur, pour aller à l'hôpital Ibn Rochd, s'il vous plaît ?", "da": "Sme7li a sidi, bach nmchi l sbitar Ibn Rochd, 3afak?"},
+   {"speaker": "Le passant", "en": "Continuez tout droit jusqu'au deuxième feu.", "da": "Kemmel nichan 7ta l lfeu ttani."},
+   {"speaker": "Omar", "en": "Au deuxième feu, d'accord.", "da": "F lfeu ttani, wakha."},
+   {"speaker": "Le passant", "en": "Là, tournez à droite. L'hôpital est à côté d'une grande mosquée.", "da": "Temma, dour 3la limen. Sbitar 7da wa7d jjame3 kbir."},
+   {"speaker": "Omar", "en": "C'est loin ?", "da": "B3id?"},
+   {"speaker": "Le passant", "en": "Non, en voiture, ça prend cinq minutes.", "da": "La, f tomobil, khams d9aye9."}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "Fin bgha ymchi Omar?", "options": ["Sbitar", "Lgar", "Jjame3", "Lbosta"], "answer": 0},
+   {"type": "listen_mcq", "say_en": "Jusqu'au deuxième feu.", "question_da": "Sem3i: 7ta fin?", "options": ["Lfeu ttani", "Lfeu lewwel", "Ssa7a", "Jjame3"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Au feu, il faut tourner à gauche.", "statement_da": "F lfeu khass ydour 3la lisar.", "answer": false, "explain_da": "La, `à droite` = 3la limen."},
+   {"type": "truefalse", "statement_en": "L'hôpital est à côté d'une mosquée.", "statement_da": "Sbitar 7da jjame3.", "answer": true}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "Excusez-moi, où est la gare ?", "da": "Sme7li, fin lgar?", "pron": "èk-sku-zé mwa, ou è la gar"},
+   {"target_en": "Allez tout droit.", "da": "Siri nichan.", "pron": "a-lé tou drwa"},
+   {"target_en": "Tournez à gauche au feu.", "da": "Douri 3la lisar f lfeu.", "pron": "tour-né a goch o feu"},
+   {"target_en": "C'est à dix minutes à pied.", "da": "3echr d9aye9 3la rjlik.", "pron": "sè ta di mi-nut a pyé"},
+   {"target_en": "Je prends le tram.", "da": "Kanakhod ttram.", "pron": "je pran le tram"}
+  ],
+  "roleplay": {"title_da": "3awni ssa2i7", "context_da": "Wa7ed ssa2i7 kaysewlek 3la ttri9 f mdintek. 3tih ttwjihat.", "turns": [
+   {"bot_en": "Excusez-moi, il y a une pharmacie près d'ici ?", "bot_da": "Sme7li, kayna sseydaliya 9rib men hna?", "expect_keywords": ["oui", "il y a", "près", "c'est"], "sample_en": "Oui, il y a une pharmacie près d'ici."},
+   {"bot_en": "Pour y aller, s'il vous plaît ?", "bot_da": "Kifach nmchi liha, 3afak?", "expect_keywords": ["allez", "tournez", "tout droit", "à gauche", "à droite", "prenez"], "sample_en": "Allez tout droit et tournez à gauche."},
+   {"bot_en": "C'est loin ?", "bot_da": "B3ida?", "expect_keywords": ["non", "minutes", "près", "loin", "à pied"], "sample_en": "Non, c'est à cinq minutes à pied."},
+   {"bot_en": "Merci beaucoup !", "bot_da": "Choukran bzzaf!", "expect_keywords": ["de rien", "avec plaisir", "bonne journée", "je vous en prie"], "sample_en": "De rien. Bonne journée !"}
+  ]}
+ },
+ "writing": {"title_da": "Ttri9 l ddar dyali", "prompt_da": "Ktbi l sa7btek kifach twsel men lmo7atta (wla jjame3) l ddar dyalek. Sta3mli l'amr: `prends`, `tourne`, `va`.", "helper_en": ["Prends le bus / le tram …", "Descends à …", "Va tout droit.", "Tourne à gauche / à droite.", "Ma maison est en face de …"], "min_words": 30, "keywords": ["tourne", "tout droit", "à"], "model_en": "Prends le tram jusqu'à la station Maârif. Ensuite, va tout droit jusqu'à la pharmacie. Tourne à droite et prends la première rue à gauche. Ma maison est au bout de la rue, en face d'une petite épicerie. C'est à cinq minutes à pied."}
+},
+{
+ "id": "l18", "order": 18, "level": "A2.1", "emoji": "🩺",
+ "title_en": "La santé et le corps : chez le médecin",
+ "title_da": "Ss7a w ljism: 3nd ttbib",
+ "goals_da": ["Ghadi t3erfi smiyat ljism", "Ghadi t9edri t9oli fin kaydirek: `j'ai mal à la tête`", "Ghadi tfhmi nnasa2i7 dyal ttbib w sseydali: `il faut`, `vous devriez`"],
+ "sections": [
+  {"type": "explain", "title_da": "J'ai mal à… (kaydirni…)", "body_da": "Bach t9oli fin kaydirek: `avoir mal à` + l3odw:\n\n- `J'ai mal à la tête.` = Kaydirni rassi.\n- `J'ai mal au ventre.` = Kaydirni kerchi. (`à` + `le` = `au`)\n- `J'ai mal aux dents.` = Kaydirouni ssnan. (`à` + `les` = `aux`)\n- `J'ai mal à l'oreille.` = Kaydirni wedni.\n\nSo2al dyal ttbib: `Qu'est-ce qui ne va pas ?` / `Où avez-vous mal ?` = Chno 3ndek? / Fin kaydirek?", "examples": [{"en": "J'ai mal à la tête.", "da": "Kaydirni rassi.", "pron": "jé mal a la tèt"}, {"en": "Mon fils a mal au ventre.", "da": "Weldi kaydiro kerchou.", "pron": "mon fis a mal o vantr"}, {"en": "J'ai mal aux dents.", "da": "Kaydirouni ssnan.", "pron": "jé mal o dan"}, {"en": "Où avez-vous mal ?", "da": "Fin kaydirek?", "pron": "ou a-vé vou mal"}]},
+  {"type": "explain", "title_da": "Lmard: j'ai de la fièvre…", "body_da": "- `Je suis malade.` = Ana mrida.\n- `J'ai de la fièvre.` = Fiya sskhana.\n- `Je tousse.` = Kankoh7.\n- `J'ai un rhume.` = Fiya rrwa7 (zokam).\n- `J'ai la grippe.` = Fiya lgrippe.\n- `Je suis fatiguée.` = Ana 3eyyana.\n- `Je me sens mal.` = Ma mertaa7ach / kan7ess b rassi 3eyyana.\n\nW `depuis` = hadi / men: `J'ai mal à la gorge depuis trois jours.` (kaydirni 7el9i hadi tlata d iyam).", "examples": [{"en": "Je suis malade.", "da": "Ana mrida.", "pron": "je swi ma-lad"}, {"en": "J'ai de la fièvre depuis hier.", "da": "Fiya sskhana men lbare7.", "pron": "jé de la fyèvr de-pwi yèr"}, {"en": "Je tousse beaucoup.", "da": "Kankoh7 bzzaf.", "pron": "je tous bo-kou"}, {"en": "J'ai mal à la gorge.", "da": "Kaydirni 7el9i.", "pron": "jé mal a la gorj"}]},
+  {"type": "explain", "title_da": "Nnasa2i7: il faut, vous devriez", "body_da": "Ttbib wla sseydali kay3tik nnasa2i7:\n\n- `Il faut rester au lit.` = Khassek tb9ay f nnamousiya.\n- `Vous devez prendre ce médicament.` = Khassek takhdi had ddwa.\n- `Vous devriez boire beaucoup d'eau.` = Mzyan tchrbi bzzaf d lma. (nasi7a ra9iya)\n- `Ne mangez pas trop gras.` = Ma takliych lmakla fiha zzit bzzaf.\n\nL ddwa: `trois fois par jour` (tlata d lmerrat f nhar), `avant / après les repas` (9bel / men ba3d lmakla).", "examples": [{"en": "Il faut vous reposer.", "da": "Khassek tertaa7i.", "pron": "il fo vou re-po-zé"}, {"en": "Vous devriez boire du thé chaud.", "da": "Mzyan tchrbi atay skhoun.", "pron": "vou de-vryé bwar du té cho"}, {"en": "Prenez ce sirop trois fois par jour.", "da": "Khodi had ssiro tlata d lmerrat f nhar.", "pron": "pre-né se si-ro trwa fwa par jour"}, {"en": "Après les repas.", "da": "Men ba3d lmakla.", "pron": "a-prè lé re-pa"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "la tête", "da": "rras", "emoji": "🧠", "pron": "la tèt", "example_en": "J'ai mal à la tête.", "example_da": "Kaydirni rassi."},
+   {"en": "le ventre", "da": "lkerch", "emoji": "🤰", "pron": "le vantr", "example_en": "Il a mal au ventre.", "example_da": "Kaydiro kerchou."},
+   {"en": "la gorge", "da": "l7el9", "emoji": "🗣️", "pron": "la gorj", "example_en": "J'ai mal à la gorge.", "example_da": "Kaydirni 7el9i."},
+   {"en": "le dos", "da": "dhar", "emoji": "🧍‍♀️", "pron": "le do", "example_en": "Mon père a mal au dos.", "example_da": "Bba kaydiro dharou."},
+   {"en": "les dents", "da": "ssnan", "emoji": "🦷", "pron": "lé dan", "example_en": "Je vais chez le dentiste, j'ai mal aux dents.", "example_da": "Ghadi l tbib ssnan, kaydirouni ssnan."},
+   {"en": "les yeux", "da": "l3inin", "emoji": "👀", "pron": "lé zyeu", "example_en": "Elle a les yeux verts.", "example_da": "3ndha 3inin khdrin."},
+   {"en": "la main", "da": "lyedd", "emoji": "✋", "pron": "la man", "example_en": "Lave-toi les mains.", "example_da": "Ghsel yeddik."},
+   {"en": "le pied", "da": "rrjel", "emoji": "🦶", "pron": "le pyé", "example_en": "J'ai mal au pied.", "example_da": "Kaydirni rjli."},
+   {"en": "malade", "da": "mrid / mrida", "emoji": "🤒", "pron": "ma-lad", "example_en": "Ma fille est malade.", "example_da": "Benti mrida."},
+   {"en": "la fièvre", "da": "ssekhana", "emoji": "🌡️", "pron": "la fyèvr", "example_en": "Il a de la fièvre.", "example_da": "Fih ssekhana."},
+   {"en": "tousser", "da": "ko7", "emoji": "😷", "pron": "tou-sé", "example_en": "Tu tousses beaucoup.", "example_da": "Katko77i bzzaf."},
+   {"en": "le médicament", "da": "ddwa", "emoji": "💊", "pron": "le mé-di-ka-man", "example_en": "Prenez ce médicament.", "example_da": "Khodi had ddwa."},
+   {"en": "l'ordonnance", "da": "lwer9a dyal ttbib (ordonnance)", "emoji": "📝", "pron": "lor-do-nans", "example_en": "Voici votre ordonnance.", "example_da": "Ha l'ordonnance dyalek."},
+   {"en": "se reposer", "da": "rta7", "emoji": "🛌", "pron": "se re-po-zé", "example_en": "Il faut te reposer.", "example_da": "Khassek tertaa7."},
+   {"en": "depuis", "da": "men / hadi", "emoji": "⏱️", "pron": "de-pwi", "example_en": "Depuis deux jours.", "example_da": "Hadi jouj iyam."},
+   {"en": "un rendez-vous", "da": "maw3id (rendez-vous)", "emoji": "📅", "pron": "an ran-dé-vou", "example_en": "J'ai un rendez-vous chez le médecin.", "example_da": "3ndi rendez-vous 3nd ttbib."}
+  ]},
+  {"type": "dialogue", "title_da": "3nd ttbib", "context_da": "Nouha mrida. Mchat l ttbib.", "lines": [
+   {"speaker": "Le médecin", "en": "Bonjour, madame. Qu'est-ce qui ne va pas ?", "da": "Salam a lalla. Chno 3ndek?"},
+   {"speaker": "Nouha", "en": "J'ai mal à la gorge et j'ai de la fièvre.", "da": "Kaydirni 7el9i w fiya ssekhana."},
+   {"speaker": "Le médecin", "en": "Depuis quand ?", "da": "Men imta?"},
+   {"speaker": "Nouha", "en": "Depuis trois jours. Et je tousse beaucoup la nuit.", "da": "Hadi tlata d iyam. W kankoh7 bzzaf f lil."},
+   {"speaker": "Le médecin", "en": "Ouvrez la bouche, s'il vous plaît… Vous avez une angine.", "da": "7elli fommek, 3afak… 3ndek angine (lewzat)."},
+   {"speaker": "Nouha", "en": "C'est grave, docteur ?", "da": "Khatira, a ttbib?"},
+   {"speaker": "Le médecin", "en": "Non. Prenez ces médicaments trois fois par jour, après les repas.", "da": "La. Khodi had ddwa tlata d lmerrat f nhar, men ba3d lmakla."},
+   {"speaker": "Le médecin", "en": "Vous devriez boire beaucoup d'eau et vous reposer.", "da": "Mzyan tchrbi bzzaf d lma w tertaa7i."},
+   {"speaker": "Nouha", "en": "D'accord. Merci, docteur.", "da": "Wakha. Choukran a ttbib."}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "F lMeghrib bzzaf d ttbibat w sseydaliyat kayhdro lfransawiya. Ila 7fdti `J'ai mal à…`, `depuis…` w `trois fois par jour`, ghadi tfhmi ttbib mzyan. W ma t7chemich tsewwli: `C'est grave ?`, `Je dois prendre ça combien de fois ?`."}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "\"Kaydirni kerchi\" b lfransawiya?", "options": ["J'ai mal au ventre.", "J'ai mal à la ventre.", "Je mal ventre.", "J'ai ventre mal."], "answer": 0, "explain_da": "`le ventre` → `au ventre`."},
+  {"type": "mcq", "question_da": "Ttbib kay9oul \"khassek tertaa7i\":", "options": ["Il faut vous reposer.", "Vous êtes malade.", "Ouvrez la bouche.", "J'ai de la fièvre."], "answer": 0, "explain_da": "`il faut` + `se reposer`."},
+  {"type": "listen_mcq", "say_en": "J'ai mal aux dents.", "question_da": "Sem3i: fin kaydirha?", "options": ["Ssnan", "Rras", "Lkerch", "Dhar"], "answer": 0, "explain_da": "`les dents` = ssnan."},
+  {"type": "listen_mcq", "say_en": "Prenez ce médicament deux fois par jour.", "question_da": "Sem3i: ch7al men merra?", "options": ["Jouj d lmerrat f nhar", "Merra f nhar", "Tlata d lmerrat", "Merra f ssimana"], "answer": 0, "explain_da": "`deux fois par jour`."},
+  {"type": "match", "instruction_da": "Wessli l3odw m3a lma3na", "pairs": [{"en": "la tête", "da": "rras", "emoji": "🧠"}, {"en": "le dos", "da": "dhar", "emoji": "🧍‍♀️"}, {"en": "la main", "da": "lyedd", "emoji": "✋"}, {"en": "le pied", "da": "rrjel", "emoji": "🦶"}, {"en": "la gorge", "da": "l7el9", "emoji": "🗣️"}]},
+  {"type": "fill", "sentence_en": "J'ai mal ___ tête.", "options": ["à la", "au", "aux"], "answer": "à la", "hint_da": "tête mo2annath…", "explain_da": "`la tête` → `à la tête`."},
+  {"type": "fill", "sentence_en": "J'ai de la fièvre ___ hier.", "options": ["depuis", "pendant", "il y a"], "answer": "depuis", "hint_da": "Men lbare7…", "explain_da": "`depuis` = men (w mazal)."},
+  {"type": "truefalse", "statement_en": "« Je suis malade » veut dire « ana mrida ».", "statement_da": "`Je suis malade` = ana mrida.", "answer": true},
+  {"type": "order", "words": ["mal", "J'ai", "dos.", "au"], "answer": "J'ai mal au dos.", "da": "Kaydirni dhari."},
+  {"type": "order", "words": ["devriez", "Vous", "d'eau.", "boire", "beaucoup"], "answer": "Vous devriez boire beaucoup d'eau.", "da": "Mzyan tchrbi bzzaf d lma."},
+  {"type": "translate", "da": "Kaydirni rassi.", "answers": ["J'ai mal à la tête.", "J'ai mal à la tête"], "hint_en": "J'ai mal à …", "explain_da": "`avoir mal à` + l3odw."},
+  {"type": "translate", "da": "Ana mrida hadi jouj iyam.", "answers": ["Je suis malade depuis deux jours.", "Depuis deux jours, je suis malade."], "hint_en": "Je suis malade depuis …", "explain_da": "`depuis` = hadi (w mazal)."},
+  {"type": "dictation", "say_en": "J'ai mal à la gorge et je tousse.", "da": "Kaydirni 7el9i w kankoh7.", "explain_da": "`tousse` b jouj `s`."},
+  {"type": "speak", "target_en": "Bonjour, docteur. J'ai mal à la tête depuis hier.", "da": "Salam a ttbib. Kaydirni rassi men lbare7.", "pron": "bon-jour, dok-teur. jé mal a la tèt de-pwi yèr"}
+ ],
+ "reading": {"title_en": "À la pharmacie", "title_da": "F sseydaliya", "emoji": "📖",
+  "text_en": "Ce matin, Kenza, la petite sœur de Nouha, ne se sent pas bien. Elle a mal au ventre et elle a un peu de fièvre. Elle ne peut pas aller au lycée. Nouha va à la pharmacie près de la maison. Elle explique au pharmacien : « Ma sœur a mal au ventre depuis hier soir. » Le pharmacien donne un sirop et dit : « Elle doit prendre une cuillère trois fois par jour, avant les repas. Elle devrait manger léger : du riz, de la soupe. Si elle a encore de la fièvre demain, il faut aller chez le médecin. » Nouha paie quarante-cinq dirhams et rentre vite.",
+  "text_da": "Had sbah, Kenza, lokht sghira dyal Nouha, ma mertaa7ach. Kaydirha kerchha w fiha chwiya d ssekhana. Ma t9derch tmchi l lycée. Nouha katmchi l sseydaliya li 9riba men ddar. Katcher7 l sseydali: \"Khti kaydirha kerchha men lbare7 f l3chiya.\" Sseydali kay3tiha siro w kay9oul: \"Khassha takhod m3el9a tlata d lmerrat f nhar, 9bel lmakla. Mzyan takol 7aja khfifa: rrouz, l7rira. Ila b9at fiha ssekhana ghedda, khass tmchi l ttbib.\" Nouha katkhelles 45 derham w katrje3 dghya.",
+  "glossary": [{"en": "elle ne se sent pas bien", "da": "ma mertaa7ach"}, {"en": "elle explique", "da": "katcher7"}, {"en": "le pharmacien", "da": "sseydali"}, {"en": "une cuillère", "da": "m3el9a"}, {"en": "léger", "da": "khfif"}, {"en": "si", "da": "ila"}, {"en": "encore", "da": "mazal"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Fin kaydir Kenza?", "options": ["Lkerch", "Rras", "Ssnan", "Dhar"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Kenza va au lycée ce matin.", "statement_da": "Kenza mchat l lycée had sbah.", "answer": false, "explain_da": "La, ma t9derch tmchi."},
+   {"type": "mcq", "question_da": "Ch7al men merra takhod ssiro?", "options": ["3 d lmerrat f nhar", "Merra f nhar", "2 d lmerrat", "Kol sa3a"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Le sirop coûte quarante-cinq dirhams.", "statement_da": "Ssiro b 45 derham.", "answer": true}
+  ]},
+ "listening": {"title_da": "Rendez-vous 3nd ttbib", "emoji": "🎧", "pre_da": "Omar kayttasel b l3iyada bach yakhod rendez-vous. Rakkzi 3la nhar w ssa3a.", "lines": [
+   {"speaker": "La secrétaire", "en": "Cabinet médical, bonjour.", "da": "L3iyada, salam."},
+   {"speaker": "Omar", "en": "Bonjour. Je voudrais un rendez-vous avec le docteur Alami, s'il vous plaît.", "da": "Salam. Bghit rendez-vous m3a ttbib Alami, 3afak."},
+   {"speaker": "La secrétaire", "en": "Qu'est-ce qui ne va pas ?", "da": "Chno 3ndek?"},
+   {"speaker": "Omar", "en": "J'ai mal au dos depuis une semaine.", "da": "Kaydirni dhari hadi simana."},
+   {"speaker": "La secrétaire", "en": "Jeudi à dix heures et demie, ça vous va ?", "da": "Nhar lkhmis f l3achra w ness, mzyan lik?"},
+   {"speaker": "Omar", "en": "Parfait. Merci beaucoup.", "da": "Mzyan bzzaf. Choukran."}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "Fin kaydir Omar?", "options": ["Dhar", "Rras", "Rrjel", "Lkerch"], "answer": 0},
+   {"type": "listen_mcq", "say_en": "Jeudi à dix heures et demie.", "question_da": "Sem3i: fo9ach rendez-vous?", "options": ["Lkhmis 10:30", "Larb3 10:30", "Lkhmis 12:30", "Letnin 10:00"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Omar a mal depuis un mois.", "statement_da": "Omar kaydiro hadi chhar.", "answer": false, "explain_da": "La, `une semaine` = simana."},
+   {"type": "truefalse", "statement_en": "Le médecin s'appelle docteur Alami.", "statement_da": "Ttbib smiyto Alami.", "answer": true}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "J'ai mal à la tête.", "da": "Kaydirni rassi.", "pron": "jé mal a la tèt"},
+   {"target_en": "J'ai de la fièvre depuis hier.", "da": "Fiya ssekhana men lbare7.", "pron": "jé de la fyèvr de-pwi yèr"},
+   {"target_en": "Je voudrais un rendez-vous, s'il vous plaît.", "da": "Bghit rendez-vous, 3afak.", "pron": "je vou-drè an ran-dé-vou, sil vou plè"},
+   {"target_en": "C'est grave, docteur ?", "da": "Khatira, a ttbib?", "pron": "sè grav, dok-teur"},
+   {"target_en": "Trois fois par jour, après les repas.", "da": "Tlata d lmerrat f nhar, men ba3d lmakla.", "pron": "trwa fwa par jour, a-prè lé re-pa"}
+  ],
+  "roleplay": {"title_da": "3nd ttbib", "context_da": "Nti 3nd ttbib. Kaydirek 7el9ek w fik ssekhana. Jawbi 3la ttbib.", "turns": [
+   {"bot_en": "Bonjour, madame. Qu'est-ce qui ne va pas ?", "bot_da": "Salam a lalla. Chno 3ndek?", "expect_keywords": ["j'ai mal", "mal à", "fièvre", "malade", "gorge"], "sample_en": "J'ai mal à la gorge et j'ai de la fièvre."},
+   {"bot_en": "Depuis quand ?", "bot_da": "Men imta?", "expect_keywords": ["depuis", "hier", "jours", "semaine"], "sample_en": "Depuis deux jours."},
+   {"bot_en": "Vous toussez ?", "bot_da": "Katko77i?", "expect_keywords": ["oui", "non", "je tousse", "un peu", "beaucoup"], "sample_en": "Oui, je tousse un peu la nuit."},
+   {"bot_en": "Prenez ce médicament trois fois par jour et reposez-vous.", "bot_da": "Khodi had ddwa tlata d lmerrat f nhar w rta7i.", "expect_keywords": ["merci", "d'accord", "avant", "après", "combien"], "sample_en": "D'accord. Avant ou après les repas ?"}
+  ]}
+ },
+ "writing": {"title_da": "Messaj l lkhedma", "prompt_da": "Nti mrida w ma t9edrich tmchi l lkhedma. Ktbi messaj l lmodir: chno 3ndek, men imta, w chno 9al ttbib.", "helper_en": ["Bonjour Monsieur / Madame,", "Je suis malade.", "J'ai mal à … depuis …", "Le médecin dit que je dois …", "Je ne peux pas venir aujourd'hui."], "min_words": 30, "keywords": ["malade", "mal", "médecin"], "model_en": "Bonjour Madame, je suis désolée, mais je suis malade. J'ai de la fièvre et j'ai mal à la gorge depuis hier. Je suis allée chez le médecin ce matin. Il dit que je dois me reposer deux jours. Je ne peux pas venir aujourd'hui. Cordialement, Nouha."}
+}
+]

@@ -1,0 +1,21 @@
+[
+  {"level":"A1.1","type":"mcq","question_da":"Kifach kan9oulo \"choukran\" b lfransawiya?","options":["Merci","Pardon","Bonjour","Oui"],"answer":0},
+  {"level":"A1.1","type":"mcq","question_en":"Je ___ marocaine.","question_da":"Khtari lkelma s7i7a.","options":["suis","es","est","sont"],"answer":0},
+  {"level":"A1.1","type":"mcq","question_en":"Tu t'appelles comment ?","question_da":"Achmen jawab s7i7?","options":["Je m'appelle Sara.","Ça va bien.","J'ai vingt ans.","Oui, merci."],"answer":0},
+  {"level":"A1.1","type":"mcq","question_da":"Achmen kelma kat3ni \"ktab\"?","options":["un livre","une table","une voiture","une porte"],"answer":0},
+
+  {"level":"A1.2","type":"mcq","question_en":"Nous ___ à huit heures.","question_da":"Khtari lkelma s7i7a.","options":["mangeons","mange","manges","mangent"],"answer":0},
+  {"level":"A1.2","type":"mcq","question_en":"Elle ne travaille ___ le dimanche.","question_da":"Khtari lkelma s7i7a.","options":["pas","non","rien","ne"],"answer":0},
+  {"level":"A1.2","type":"mcq","question_en":"Dans la chambre, il y ___ deux lits.","question_da":"Khtari lkelma s7i7a.","options":["a","est","sont","ont"],"answer":0},
+  {"level":"A1.2","type":"mcq","question_en":"Je voudrais ___ eau, s'il vous plaît.","question_da":"Khtari lkelma s7i7a.","options":["de l'","du","des","le"],"answer":0},
+
+  {"level":"A2.1","type":"mcq","question_en":"Hier, j'___ mangé un tajine.","question_da":"Khtari lkelma s7i7a.","options":["ai","suis","as","est"],"answer":0},
+  {"level":"A2.1","type":"mcq","question_en":"Samedi, je suis ___ au marché.","question_da":"Nouha kat9oul (mra).","options":["allée","allé","aller","va"],"answer":0},
+  {"level":"A2.1","type":"mcq","question_en":"Vous ___ m'aider, s'il vous plaît ?","question_da":"Talab b l7tiram.","options":["pouvez","peux","peut","pouvons"],"answer":0},
+  {"level":"A2.1","type":"mcq","question_en":"J'ai mal ___ tête.","question_da":"Khtari lkelma s7i7a.","options":["à la","au","aux","de la"],"answer":0},
+
+  {"level":"A2.2","type":"mcq","question_en":"Demain, je ___ voir ma mère.","question_da":"Lmosta9bal 9rib.","options":["vais","vas","va","allons"],"answer":0},
+  {"level":"A2.2","type":"mcq","question_en":"Casablanca est ___ grande que Rabat.","question_da":"Lmo9arana.","options":["plus","très","beaucoup","le plus"],"answer":0},
+  {"level":"A2.2","type":"mcq","question_en":"Je ___ réserver une chambre, s'il vous plaît.","question_da":"B l7tiram f lotil.","options":["voudrais","veux bien","voulons","vouloir"],"answer":0},
+  {"level":"A2.2","type":"mcq","question_en":"Tu es ___ allée en France ?","question_da":"Wach 3emrek…?","options":["déjà","jamais","encore","toujours"],"answer":0}
+]

@@ -62,7 +62,7 @@ function freeAnswer(opts = {}) {
   } else {
     node.append(el('div', { class: 'da small' }, Speech.micError('unsupported') + ' Daba ktbi ljawab:'));
   }
-  const inp = el('input', { class: 'input', type: 'text', placeholder: 'Ktbi b lingliziya…', autocomplete: 'off', spellcheck: 'false' });
+  const inp = el('input', { class: 'input', type: 'text', placeholder: `Ktbi b ${COURSE.da}…`, autocomplete: 'off', spellcheck: 'false' });
   const send = el('button', { class: 'btn btn-primary', onClick: () => { if (inp.value.trim()) { heard.textContent = inp.value; opts.onText && opts.onText([inp.value]); inp.value = ''; } } }, 'Sift');
   inp.addEventListener('keydown', e => { if (e.key === 'Enter') send.click(); });
   node.append(el('div', { class: 'typed' }, inp, send), status, heard);
@@ -149,7 +149,7 @@ RENDER.order = (card, ex, api) => {
   card.append(line, bank, el('div', { class: 'actions' }, check));
 };
 RENDER.translate = (card, ex, api) => {
-  card.append(el('p', { class: 'da q' }, 'Terjmi had ljomla l lingliziya:'), el('div', { class: 'da-big' }, ex.da));
+  card.append(el('p', { class: 'da q' }, `Terjmi had ljomla l ${COURSE.da}:`), el('div', { class: 'da-big' }, ex.da));
   const ta = el('textarea', { class: 'input', rows: 2, placeholder: 'Ktbi b lingliziya hna…', spellcheck: 'false' });
   const check = el('button', { class: 'btn btn-primary btn-lg check', disabled: true }, 'Se77i ✓');
   const hintWrap = el('div');

@@ -1,0 +1,1401 @@
+[
+ {
+  "id": "l15",
+  "order": 15,
+  "level": "A2.1",
+  "emoji": "📆",
+  "title_en": "Hier : le passé composé avec « avoir »",
+  "title_da": "Lbare7: lmadi m3a \"avoir\"",
+  "goals_da": [
+   "Ghadi t9edri t7ki 3la chno dertti lbare7",
+   "Ghadi tsta3mli `j'ai` + lfi3l f lmadi (`j'ai mangé`)",
+   "Ghadi t3erfi kelmat lmadi: `hier`, `la semaine dernière`, `il y a deux jours`"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "Lmadi: j'ai + mangé",
+    "body_da": "Bach t7ki 3la chi 7aja salat (bhal \"klit\", \"khdemt\"), lfransawiya katsta3mel jouj kelmat:\n\n`avoir` (f l7adir) + lfi3l f lmadi (participe passé)\n\n- `j'ai mangé` = klit\n- `tu as travaillé` = khdemti\n- `il / elle a parlé` = hder / hdrat\n- `nous avons regardé` = tferrejna\n- `vous avez acheté` = chritou\n- `ils ont écouté` = sme3o\n\nL'af3al b `-er` sahlin: `-er` → `-é`: `manger` → `mangé`, `parler` → `parlé`. Nnot9 howa howa!",
+    "examples": [
+     {
+      "en": "Hier, j'ai mangé un tajine.",
+      "da": "Lbare7 klit tajine.",
+      "pron": "yèr, jé man-jé an ta-jin"
+     },
+     {
+      "en": "Elle a travaillé samedi.",
+      "da": "Khedmat nhar ssebt.",
+      "pron": "èl a tra-va-yé sam-di"
+     },
+     {
+      "en": "Nous avons regardé un film.",
+      "da": "Tferrejna f film.",
+      "pron": "nou za-von re-gar-dé an film"
+     },
+     {
+      "en": "Tu as acheté du pain ?",
+      "da": "Chriti lkhobz?",
+      "pron": "tu a ach-té du pan"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Nnafy f lmadi",
+    "body_da": "F lmadi, `ne` w `pas` kaydouro b `avoir` (machi b lfi3l lmadi):\n\n- `Je n'ai pas mangé.` = Ma klitch.\n- `Il n'a pas travaillé.` = Ma khdemch.\n- `Nous n'avons pas regardé la télé.` = Ma tferrejnach f ttilfaza.\n\nSo2al: `Tu as mangé ?` (b sot tal3) wla `Est-ce que tu as mangé ?`",
+    "examples": [
+     {
+      "en": "Je n'ai pas travaillé hier.",
+      "da": "Ma khdemtch lbare7.",
+      "pron": "je né pa tra-va-yé yèr"
+     },
+     {
+      "en": "Elle n'a pas téléphoné.",
+      "da": "Ma ttaslatch.",
+      "pron": "èl na pa té-lé-fo-né"
+     },
+     {
+      "en": "Est-ce que tu as dîné ?",
+      "da": "T3cheyti?",
+      "pron": "ès-ke tu a di-né"
+     },
+     {
+      "en": "Non, je n'ai pas dîné.",
+      "da": "La, ma t3cheytch.",
+      "pron": "non, je né pa di-né"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Kelmat lmadi",
+    "body_da": "- `hier` = lbare7\n- `avant-hier` = wlbare7\n- `hier soir` = lbare7 f l3chiya\n- `la semaine dernière` = ssimana li fatet\n- `le mois dernier` = chhar li fat\n- `l'année dernière` = l3am li fat\n- `il y a deux jours` = hadi jouj iyam\n- `il y a un an` = hadi 3am\n- `en 2020` = f 2020\n\nChofi: `il y a` + lwa9t = \"hadi\" (machi \"kayn\")!",
+    "examples": [
+     {
+      "en": "Hier soir, j'ai regardé un match.",
+      "da": "Lbare7 f l3chiya tferrejt f match.",
+      "pron": "yèr swar, jé re-gar-dé an match"
+     },
+     {
+      "en": "La semaine dernière, nous avons visité Fès.",
+      "da": "Ssimana li fatet zerna Fas.",
+      "pron": "la se-mèn dèr-nyèr, nou za-von vi-zi-té fès"
+     },
+     {
+      "en": "Il y a deux jours, j'ai acheté une robe.",
+      "da": "Hadi jouj iyam chrit keswa.",
+      "pron": "il ya deu jour, jé ach-té un rob"
+     },
+     {
+      "en": "L'année dernière, il a habité à Paris.",
+      "da": "L3am li fat sken f Paris.",
+      "pron": "la-né dèr-nyèr, il a a-bi-té a pa-ri"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "hier",
+      "da": "lbare7",
+      "emoji": "⬅️",
+      "pron": "yèr",
+      "example_en": "Hier, il a fait beau.",
+      "example_da": "Lbare7 kan ljow zwin."
+     },
+     {
+      "en": "avant-hier",
+      "da": "wlbare7",
+      "emoji": "⏪",
+      "pron": "a-van-tyèr",
+      "example_en": "Avant-hier, j'ai travaillé tard.",
+      "example_da": "Wlbare7 khdemt m3ettla."
+     },
+     {
+      "en": "la semaine dernière",
+      "da": "ssimana li fatet",
+      "emoji": "📅",
+      "pron": "la se-mèn dèr-nyèr",
+      "example_en": "La semaine dernière, j'ai visité Rabat.",
+      "example_da": "Ssimana li fatet zert Rbat."
+     },
+     {
+      "en": "l'année dernière",
+      "da": "l3am li fat",
+      "emoji": "🗓️",
+      "pron": "la-né dèr-nyèr",
+      "example_en": "L'année dernière, j'ai commencé le français.",
+      "example_da": "L3am li fat bdit lfransawiya."
+     },
+     {
+      "en": "il y a",
+      "da": "hadi (+ lwa9t)",
+      "emoji": "⏳",
+      "pron": "il ya",
+      "example_en": "Il y a trois jours.",
+      "example_da": "Hadi tlata d iyam."
+     },
+     {
+      "en": "déjà",
+      "da": "deja / sbe9",
+      "emoji": "✔️",
+      "pron": "dé-ja",
+      "example_en": "J'ai déjà mangé.",
+      "example_da": "Deja klit."
+     },
+     {
+      "en": "visiter",
+      "da": "zar (blassa)",
+      "emoji": "🏛️",
+      "pron": "vi-zi-té",
+      "example_en": "Nous avons visité le musée.",
+      "example_da": "Zerna lmat7af."
+     },
+     {
+      "en": "téléphoner",
+      "da": "ttasel (b ttilifoun)",
+      "emoji": "📞",
+      "pron": "té-lé-fo-né",
+      "example_en": "J'ai téléphoné à ma mère.",
+      "example_da": "Ttasselt b mmi."
+     },
+     {
+      "en": "commencer",
+      "da": "bda",
+      "emoji": "▶️",
+      "pron": "ko-man-sé",
+      "example_en": "Le film a commencé.",
+      "example_da": "Lfilm bda."
+     },
+     {
+      "en": "terminer",
+      "da": "kemmel / sala",
+      "emoji": "🏁",
+      "pron": "tèr-mi-né",
+      "example_en": "J'ai terminé mon travail.",
+      "example_da": "Kemmelt lkhedma dyali."
+     },
+     {
+      "en": "oublier",
+      "da": "nsa",
+      "emoji": "🤦‍♀️",
+      "pron": "ou-bli-yé",
+      "example_en": "J'ai oublié mes clés.",
+      "example_da": "Nsit ssarout dyali."
+     },
+     {
+      "en": "trouver",
+      "da": "l9a",
+      "emoji": "🔎",
+      "pron": "trou-vé",
+      "example_en": "Tu as trouvé ton téléphone ?",
+      "example_da": "L9iti ttilifoun dyalek?"
+     },
+     {
+      "en": "rencontrer",
+      "da": "tla9a / t3erref 3la",
+      "emoji": "🤝",
+      "pron": "ran-kon-tré",
+      "example_en": "J'ai rencontré Claire au café.",
+      "example_da": "Tla9it Claire f l9ahwa."
+     },
+     {
+      "en": "fatiguée",
+      "da": "3eyyana",
+      "emoji": "😩",
+      "pron": "fa-ti-gé",
+      "example_en": "Hier, j'étais fatiguée.",
+      "example_da": "Lbare7 kont 3eyyana."
+     },
+     {
+      "en": "le week-end dernier",
+      "da": "lwikand li fat",
+      "emoji": "🏖️",
+      "pron": "le wi-kènd dèr-nyé",
+      "example_en": "Le week-end dernier, j'ai cuisiné.",
+      "example_da": "Lwikand li fat teyyebt."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "Chno dertti lbare7?",
+    "context_da": "Nouha w Claire kaytla9aw f l'école nhar letnin.",
+    "lines": [
+     {
+      "speaker": "Claire",
+      "en": "Salut ! Tu as passé un bon week-end ?",
+      "da": "Ahlan! Douzti wikand zwin?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Oui, très bon ! Samedi, j'ai visité la mosquée Hassan II.",
+      "da": "Iyeh, zwin bzzaf! Nhar ssebt zert jjame3 l7assan ttani."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Super ! Tu as pris des photos ?",
+      "da": "Zwin! Khditi tsawer?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Oui, j'ai pris beaucoup de photos. Et toi ?",
+      "da": "Iyeh, khdit bzzaf d tsawer. W nti?"
+     },
+     {
+      "speaker": "Claire",
+      "en": "Moi, j'ai travaillé samedi. Dimanche, j'ai cuisiné pour mes amis.",
+      "da": "Ana khdemt nhar ssebt. Nhar l7ed teyyebt l s7abi."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Qu'est-ce que tu as préparé ?",
+      "da": "Chno wejjedti?"
+     },
+     {
+      "speaker": "Claire",
+      "en": "J'ai essayé de préparer une pastilla !",
+      "da": "Jarrebt nwejjed pastilla!"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Bravo ! Tu as aimé ?",
+      "da": "Bravo! 3jbatek?"
+     },
+     {
+      "speaker": "Claire",
+      "en": "Oui, mais je n'ai pas trouvé de bonnes amandes.",
+      "da": "Iyeh, walakin ma l9itch louz mzyan."
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "Chi af3al ghir `-er` 3ndhom madi khas: `prendre` → `pris`, `faire` → `fait`, `voir` → `vu`, `boire` → `bu`, `avoir` → `eu`. Ghadi nchoufouhom mzyan f dars jay. Daba 7fdi: `j'ai` + `-é`!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "\"Klit\" b lfransawiya?",
+    "options": [
+     "J'ai mangé.",
+     "Je mange.",
+     "Je mangé.",
+     "J'ai manger."
+    ],
+    "answer": 0,
+    "explain_da": "`j'ai` + `mangé` (b `-é`)."
+   },
+   {
+    "type": "mcq",
+    "question_da": "Achmen jomla f nnafy s7i7a?",
+    "options": [
+     "Je n'ai pas travaillé.",
+     "Je n'ai travaillé pas.",
+     "Je ne travaillé pas.",
+     "Je pas ai travaillé."
+    ],
+    "answer": 0,
+    "explain_da": "`ne` + `ai` + `pas` + `travaillé`."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Hier soir, nous avons regardé un film.",
+    "question_da": "Sem3i: chno daro lbare7?",
+    "options": [
+     "Tferrjo f film",
+     "Klaw f restaurant",
+     "Mchaw l lb7er",
+     "Khedmo"
+    ],
+    "answer": 0,
+    "explain_da": "`regardé un film` = tferrjo f film."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Il y a trois jours.",
+    "question_da": "Sem3i: fo9ach?",
+    "options": [
+     "Hadi tlata d iyam",
+     "F tlata d iyam",
+     "Men ba3d tlata d iyam",
+     "Kol tlata d iyam"
+    ],
+    "answer": 0,
+    "explain_da": "`il y a` + lwa9t = hadi."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli lkelma m3a lma3na",
+    "pairs": [
+     {
+      "en": "hier",
+      "da": "lbare7"
+     },
+     {
+      "en": "avant-hier",
+      "da": "wlbare7"
+     },
+     {
+      "en": "la semaine dernière",
+      "da": "ssimana li fatet"
+     },
+     {
+      "en": "déjà",
+      "da": "deja"
+     },
+     {
+      "en": "oublier",
+      "da": "nsa"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Nous ___ visité Marrakech.",
+    "options": [
+     "avons",
+     "sommes",
+     "avez"
+    ],
+    "answer": "avons",
+    "hint_da": "7na…",
+    "explain_da": "`nous avons` + `visité`."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Elle a ___ à sa mère.",
+    "options": [
+     "téléphoné",
+     "téléphoner",
+     "téléphone"
+    ],
+    "answer": "téléphoné",
+    "hint_da": "Madi: -é",
+    "explain_da": "Lmadi: `téléphoné`."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "« Il y a deux jours » veut dire « kaynin jouj iyam ».",
+    "statement_da": "`il y a deux jours` = kaynin jouj iyam.",
+    "answer": false,
+    "explain_da": "La! M3a lwa9t = \"hadi jouj iyam\"."
+   },
+   {
+    "type": "order",
+    "words": [
+     "mangé",
+     "J'ai",
+     "couscous.",
+     "du"
+    ],
+    "answer": "J'ai mangé du couscous.",
+    "da": "Klit lkesksou."
+   },
+   {
+    "type": "order",
+    "words": [
+     "pas",
+     "n'a",
+     "Il",
+     "travaillé."
+    ],
+    "answer": "Il n'a pas travaillé.",
+    "da": "Ma khdemch."
+   },
+   {
+    "type": "translate",
+    "da": "Nsit ssarout dyali.",
+    "answers": [
+     "J'ai oublié mes clés.",
+     "J'ai oublié ma clé."
+    ],
+    "hint_en": "J'ai oublié …",
+    "explain_da": "`oublier` → `oublié`."
+   },
+   {
+    "type": "translate",
+    "da": "Lbare7 ttasselt b mmi.",
+    "answers": [
+     "Hier, j'ai téléphoné à ma mère.",
+     "J'ai téléphoné à ma mère hier."
+    ],
+    "hint_en": "Hier, j'ai …",
+    "explain_da": "`téléphoner à` + chi wa7ed."
+   },
+   {
+    "type": "dictation",
+    "say_en": "La semaine dernière, j'ai visité Rabat.",
+    "da": "Ssimana li fatet zert Rbat.",
+    "explain_da": "`dernière` b `è`."
+   },
+   {
+    "type": "speak",
+    "target_en": "Hier, j'ai travaillé et j'ai regardé un film.",
+    "da": "Lbare7 khdemt w tferrejt f film.",
+    "pron": "yèr, jé tra-va-yé é jé re-gar-dé an film"
+   }
+  ],
+  "reading": {
+   "title_en": "Une journée à Rabat",
+   "title_da": "Nhar f Rbat",
+   "emoji": "📖",
+   "text_en": "La semaine dernière, Nouha a visité Rabat avec sa cousine Imane. Elles ont pris le train à huit heures. À Rabat, elles ont visité la tour Hassan et les Oudayas. Elles ont marché dans la médina et Nouha a acheté un joli tapis. À midi, elles ont mangé du poisson dans un petit restaurant. L'après-midi, elles ont pris un thé au café Maure. Elles ont beaucoup parlé et elles ont rigolé. Le soir, elles ont raté le train de six heures ! Elles ont attendu une heure à la gare.",
+   "text_da": "Ssimana li fatet, Nouha zarat Rbat m3a bent 3emmha Imane. Chedo ttran f ttmenya. F Rbat, zaro Sseme3 dyal 7assan w l'Oudaya. Tmechaw f lmdina l9dima w Nouha chrat zerbiya zwina. F tnach, klaw lhout f wa7ed restaurant sghir. F l3chiya, chrbo atay f l9ahwa Maure. Hdro bzzaf w d7ko. F l3chiya, fatehom ttran dyal ssetta! Tsennaw sa3a f lgar.",
+   "glossary": [
+    {
+     "en": "sa cousine",
+     "da": "bent 3emmha / bent khalha"
+    },
+    {
+     "en": "elles ont marché",
+     "da": "tmechaw"
+    },
+    {
+     "en": "un tapis",
+     "da": "zerbiya"
+    },
+    {
+     "en": "elles ont rigolé",
+     "da": "d7ko"
+    },
+    {
+     "en": "elles ont raté",
+     "da": "fatehom"
+    },
+    {
+     "en": "elles ont attendu",
+     "da": "tsennaw"
+    },
+    {
+     "en": "la gare",
+     "da": "lgar"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "M3a mn mchat Nouha?",
+     "options": [
+      "Bent 3emmha Imane",
+      "Khtha Salma",
+      "Claire",
+      "Mmha"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mcq",
+     "question_da": "Chno chrat Nouha?",
+     "options": [
+      "Zerbiya",
+      "Keswa",
+      "Sac",
+      "Lhout"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Elles ont mangé de la viande à midi.",
+     "statement_da": "Klaw lle7m f tnach.",
+     "answer": false,
+     "explain_da": "La, klaw lhout."
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Elles ont raté le train.",
+     "statement_da": "Fatehom ttran.",
+     "answer": true
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "Lbare7 dyal Omar",
+   "emoji": "🎧",
+   "pre_da": "Leïla katsewwel Omar 3la lbare7. Rakkzi: chno dar w chno ma darch?",
+   "lines": [
+    {
+     "speaker": "Leïla",
+     "en": "Omar, tu as l'air fatigué !",
+     "da": "Omar, ban lia 3eyyan!"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Oui, hier j'ai travaillé jusqu'à dix heures du soir.",
+     "da": "Iyeh, lbare7 khdemt 7ta l l3achra d lil."
+    },
+    {
+     "speaker": "Leïla",
+     "en": "Tu as dîné ?",
+     "da": "T3cheyti?"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Non, je n'ai pas dîné. J'ai seulement mangé un sandwich.",
+     "da": "La, ma t3cheytch. Klit ghir sandwich."
+    },
+    {
+     "speaker": "Leïla",
+     "en": "Et tu as téléphoné à ta mère ? C'est son anniversaire !",
+     "da": "W ttasselti b mmok? 3id milad dyalha!"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Oh non ! J'ai oublié !",
+     "da": "Oh la! Nsit!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "7ta fo9ach khdem Omar?",
+     "options": [
+      "10 d lil",
+      "6 d l3chiya",
+      "8 d lil",
+      "12 d lil"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "J'ai seulement mangé un sandwich.",
+     "question_da": "Sem3i: chno kla?",
+     "options": [
+      "Ghir sandwich",
+      "Tajine",
+      "Walou",
+      "Pizza"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Omar a téléphoné à sa mère.",
+     "statement_da": "Omar ttasel b mmo.",
+     "answer": false,
+     "explain_da": "La, nsa!"
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "C'est l'anniversaire de la mère d'Omar.",
+     "statement_da": "3id milad mm Omar.",
+     "answer": true
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "Hier, j'ai mangé un tajine.",
+     "da": "Lbare7 klit tajine.",
+     "pron": "yèr, jé man-jé an ta-jin"
+    },
+    {
+     "target_en": "Je n'ai pas travaillé.",
+     "da": "Ma khdemtch.",
+     "pron": "je né pa tra-va-yé"
+    },
+    {
+     "target_en": "Nous avons visité Fès.",
+     "da": "Zerna Fas.",
+     "pron": "nou za-von vi-zi-té fès"
+    },
+    {
+     "target_en": "Il y a deux jours, j'ai téléphoné à Claire.",
+     "da": "Hadi jouj iyam ttasselt b Claire.",
+     "pron": "il ya deu jour, jé té-lé-fo-né a klèr"
+    },
+    {
+     "target_en": "Tu as passé un bon week-end ?",
+     "da": "Douzti wikand zwin?",
+     "pron": "tu a pa-sé an bon wi-kènd"
+    }
+   ],
+   "roleplay": {
+    "title_da": "Chno dertti?",
+    "context_da": "Sa7btek katsewlek 3la lwikand li fat. Jawbi f lmadi.",
+    "turns": [
+     {
+      "bot_en": "Tu as passé un bon week-end ?",
+      "bot_da": "Douzti wikand zwin?",
+      "expect_keywords": [
+       "oui",
+       "non",
+       "très bon",
+       "j'ai"
+      ],
+      "sample_en": "Oui, très bon, merci !"
+     },
+     {
+      "bot_en": "Qu'est-ce que tu as fait samedi ?",
+      "bot_da": "Chno dertti nhar ssebt?",
+      "expect_keywords": [
+       "j'ai",
+       "visité",
+       "travaillé",
+       "regardé",
+       "cuisiné",
+       "mangé"
+      ],
+      "sample_en": "Samedi, j'ai cuisiné pour ma famille."
+     },
+     {
+      "bot_en": "Tu as travaillé dimanche ?",
+      "bot_da": "Khdemti nhar l7ed?",
+      "expect_keywords": [
+       "non",
+       "je n'ai pas",
+       "oui",
+       "j'ai travaillé"
+      ],
+      "sample_en": "Non, je n'ai pas travaillé. J'ai regardé un film."
+     },
+     {
+      "bot_en": "Tu as téléphoné à ta mère ?",
+      "bot_da": "Ttasselti b mmok?",
+      "expect_keywords": [
+       "oui",
+       "j'ai téléphoné",
+       "non",
+       "pas encore"
+      ],
+      "sample_en": "Oui, j'ai téléphoné à ma mère hier soir."
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "Lwikand li fat",
+   "prompt_da": "7ki 3la lwikand li fat dyalek f lmadi: chno dertti, fin, m3a mn.",
+   "helper_en": [
+    "Samedi, j'ai …",
+    "Dimanche, nous avons …",
+    "J'ai mangé …",
+    "Je n'ai pas …",
+    "Le soir, j'ai regardé …"
+   ],
+   "min_words": 30,
+   "keywords": [
+    "j'ai",
+    "samedi",
+    "dimanche"
+   ],
+   "model_en": "Samedi, j'ai travaillé le matin. L'après-midi, j'ai acheté des vêtements avec ma sœur. Le soir, nous avons mangé une pizza. Dimanche, je n'ai pas travaillé. J'ai téléphoné à ma grand-mère et j'ai regardé un film avec ma famille."
+  }
+ },
+ {
+  "id": "l16",
+  "order": 16,
+  "level": "A2.1",
+  "emoji": "🕰️",
+  "title_en": "Le passé composé avec « être » et les verbes irréguliers",
+  "title_da": "Lmadi m3a \"être\" w l'af3al lkhassa",
+  "goals_da": [
+   "Ghadi t3erfi l'af3al li kaydiro lmadi m3a `être` (`je suis allée`)",
+   "Ghadi t3erfi lmadi dyal l'af3al lmohimmin: `fait`, `pris`, `vu`, `eu`, `bu`",
+   "Ghadi t7ki 9issa b `d'abord`, `ensuite`, `enfin`"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "Lmadi m3a être",
+    "body_da": "Chi af3al dyal l7araka (mcha, ja, dkhel, khrej, tla3, hbet, tzad, mat…) kaydiro lmadi m3a `être`, machi `avoir`:\n\n- `aller` → `je suis allée` (mchit)\n- `venir` → `je suis venue` (jit)\n- `partir` → `je suis partie` (mchit / khrejt)\n- `arriver` → `je suis arrivée` (wslt)\n- `sortir` → `je suis sortie` (khrejt)\n- `rester` → `je suis restée` (b9it)\n- `naître` → `je suis née` (tzadt)\n\n**Mohimm:** m3a `être`, lfi3l katbeddel bhal ssifa: mra → `+e`: `Nouha est allée`, rajel → `Omar est allé`, jam3 → `+s`: `Ils sont allés`.\nW m3a l'af3al b `se`: `je me suis levée` (nodt).",
+    "examples": [
+     {
+      "en": "Je suis allée au marché.",
+      "da": "Mchit l ssou9.",
+      "pron": "je swi za-lé o mar-ché"
+     },
+     {
+      "en": "Omar est arrivé à huit heures.",
+      "da": "Omar wsel f ttmenya.",
+      "pron": "o-mar è ta-ri-vé a ui teur"
+     },
+     {
+      "en": "Nous sommes restés à la maison.",
+      "da": "B9ina f ddar.",
+      "pron": "nou som rès-té a la mè-zon"
+     },
+     {
+      "en": "Je suis née à Casablanca.",
+      "da": "Tzadt f Kaza.",
+      "pron": "je swi né a ka-za-blan-ka"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "L'af3al lkhassa (m3a avoir)",
+    "body_da": "Had l'af3al mohimmin bzzaf w lmadi dyalhom khas — 7fdihom:\n\n- `faire` → `j'ai fait` (dert)\n- `prendre` → `j'ai pris` (khdit)\n- `voir` → `j'ai vu` (chft)\n- `boire` → `j'ai bu` (chrebt)\n- `avoir` → `j'ai eu` (kan 3ndi / khdit)\n- `être` → `j'ai été` (kont)\n- `lire` → `j'ai lu` (9rit)\n- `écrire` → `j'ai écrit` (ktebt)\n- `dire` → `j'ai dit` (9olt)\n- `mettre` → `j'ai mis` (dert / lbest)",
+    "examples": [
+     {
+      "en": "J'ai fait les courses.",
+      "da": "Dert tte9ssira.",
+      "pron": "jé fè lé kours"
+     },
+     {
+      "en": "Elle a pris le taxi.",
+      "da": "Khdat ttaxi.",
+      "pron": "èl a pri le tak-si"
+     },
+     {
+      "en": "Nous avons vu un beau film.",
+      "da": "Chefna film zwin.",
+      "pron": "nou za-von vu an bo film"
+     },
+     {
+      "en": "Ils ont bu du thé.",
+      "da": "Chrbo atay.",
+      "pron": "il zon bu du té"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "T7ki 9issa: d'abord, ensuite, enfin",
+    "body_da": "Bach t7ki b tartib:\n- `d'abord` = lewwel\n- `ensuite` / `puis` / `après` = men ba3d\n- `à ce moment-là` = f dak lwa9t\n- `tout à coup` = fja2atan / ghir hakka\n- `enfin` / `finalement` = f lekher\n\nMital: `D'abord, je suis allée au marché. Ensuite, j'ai fait le ménage. Enfin, j'ai vu mes amies.`",
+    "examples": [
+     {
+      "en": "D'abord, je me suis levée tôt.",
+      "da": "Lewwel, nodt bekri.",
+      "pron": "da-bor, je me swi le-vé to"
+     },
+     {
+      "en": "Ensuite, j'ai pris le bus.",
+      "da": "Men ba3d, khdit ttobis.",
+      "pron": "an-swit, jé pri le bus"
+     },
+     {
+      "en": "Tout à coup, il a commencé à pleuvoir.",
+      "da": "Fja2atan bdat tchta.",
+      "pron": "tou ta kou, il a ko-man-sé a pleu-vwar"
+     },
+     {
+      "en": "Enfin, nous sommes rentrés.",
+      "da": "F lekher, rje3na.",
+      "pron": "an-fan, nou som ran-tré"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "je suis allée",
+      "da": "mchit",
+      "emoji": "🚶‍♀️",
+      "pron": "je swi za-lé",
+      "example_en": "Je suis allée à Fès.",
+      "example_da": "Mchit l Fas."
+     },
+     {
+      "en": "je suis venue",
+      "da": "jit",
+      "emoji": "👋",
+      "pron": "je swi ve-nu",
+      "example_en": "Je suis venue en taxi.",
+      "example_da": "Jit f taxi."
+     },
+     {
+      "en": "je suis arrivée",
+      "da": "wslt",
+      "emoji": "📍",
+      "pron": "je swi za-ri-vé",
+      "example_en": "Je suis arrivée en retard.",
+      "example_da": "Wslt m3ettla."
+     },
+     {
+      "en": "je suis partie",
+      "da": "mchit / khrejt",
+      "emoji": "🚪",
+      "pron": "je swi par-ti",
+      "example_en": "Je suis partie à six heures.",
+      "example_da": "Khrejt f ssetta."
+     },
+     {
+      "en": "je suis restée",
+      "da": "b9it",
+      "emoji": "🏠",
+      "pron": "je swi rès-té",
+      "example_en": "Je suis restée chez moi.",
+      "example_da": "B9it f ddar."
+     },
+     {
+      "en": "je suis née",
+      "da": "tzadt",
+      "emoji": "👶",
+      "pron": "je swi né",
+      "example_en": "Je suis née en 1995.",
+      "example_da": "Tzadt f 1995."
+     },
+     {
+      "en": "j'ai fait",
+      "da": "dert",
+      "emoji": "🛠️",
+      "pron": "jé fè",
+      "example_en": "J'ai fait un gâteau.",
+      "example_da": "Dert gato."
+     },
+     {
+      "en": "j'ai pris",
+      "da": "khdit",
+      "emoji": "✋",
+      "pron": "jé pri",
+      "example_en": "J'ai pris le train.",
+      "example_da": "Khdit ttran."
+     },
+     {
+      "en": "j'ai vu",
+      "da": "chft",
+      "emoji": "👀",
+      "pron": "jé vu",
+      "example_en": "J'ai vu Omar au marché.",
+      "example_da": "Chft Omar f ssou9."
+     },
+     {
+      "en": "j'ai bu",
+      "da": "chrebt",
+      "emoji": "🥤",
+      "pron": "jé bu",
+      "example_en": "J'ai bu un café.",
+      "example_da": "Chrebt ka7wa."
+     },
+     {
+      "en": "j'ai lu",
+      "da": "9rit",
+      "emoji": "📖",
+      "pron": "jé lu",
+      "example_en": "J'ai lu un livre.",
+      "example_da": "9rit ktab."
+     },
+     {
+      "en": "j'ai écrit",
+      "da": "ktebt",
+      "emoji": "✍️",
+      "pron": "jé é-kri",
+      "example_en": "J'ai écrit un message.",
+      "example_da": "Ktebt messaj."
+     },
+     {
+      "en": "d'abord",
+      "da": "lewwel",
+      "emoji": "1️⃣",
+      "pron": "da-bor",
+      "example_en": "D'abord, je me suis douchée.",
+      "example_da": "Lewwel, doucht."
+     },
+     {
+      "en": "ensuite",
+      "da": "men ba3d",
+      "emoji": "2️⃣",
+      "pron": "an-swit",
+      "example_en": "Ensuite, j'ai mangé.",
+      "example_da": "Men ba3d, klit."
+     },
+     {
+      "en": "enfin",
+      "da": "f lekher",
+      "emoji": "🏁",
+      "pron": "an-fan",
+      "example_en": "Enfin, je suis rentrée.",
+      "example_da": "F lekher, rje3t."
+     },
+     {
+      "en": "tout à coup",
+      "da": "fja2atan",
+      "emoji": "⚡",
+      "pron": "tou ta kou",
+      "example_en": "Tout à coup, j'ai vu un chat.",
+      "example_da": "Fja2atan chft mech."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "L3ers dyal Salma",
+    "context_da": "Nouha kat7ki l Claire 3la l3ers dyal bent 3emmha.",
+    "lines": [
+     {
+      "speaker": "Claire",
+      "en": "Alors, le mariage, c'était bien ?",
+      "da": "Iwa, l3ers, kan zwin?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Magnifique ! D'abord, je suis allée chez la coiffeuse.",
+      "da": "Ra2i3! Lewwel, mchit 3nd lkoiffeuse."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Et tu as mis quelle robe ?",
+      "da": "W achmen keswa lbesti?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "J'ai mis un caftan vert. Ensuite, nous sommes partis à la salle.",
+      "da": "Lbest 9eftan khder. Men ba3d, mchina l ssala."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Il y avait beaucoup de monde ?",
+      "da": "Kan bzzaf d nnas?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Oui, trois cents invités ! On a dansé toute la nuit.",
+      "da": "Iyeh, tlat miya d lmed3ouwin! Che97na lil kamel."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Vous êtes rentrés à quelle heure ?",
+      "da": "Fo9ach rje3tou?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Nous sommes rentrés à cinq heures du matin !",
+      "da": "Rje3na f lkhamsa d sbah!"
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "Bach t3a9li 3la l'af3al m3a `être`, tkhayyli wa7d ddar: `je suis arrivée`, `entrée`, `montée`, `descendue`, `sortie`, `partie`, `restée`… Kolhom 3la l7araka. Nti mra: dima zidi `e`: `je suis allée`, `je suis venue`!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "Nouha kat9oul \"mchit l Rbat\":",
+    "options": [
+     "Je suis allée à Rabat.",
+     "J'ai allé à Rabat.",
+     "Je suis allé à Rabat.",
+     "J'ai allée à Rabat."
+    ],
+    "answer": 0,
+    "explain_da": "`aller` m3a `être`, w mra → `allée`."
+   },
+   {
+    "type": "mcq",
+    "question_da": "Lmadi dyal `prendre`:",
+    "options": [
+     "pris",
+     "prendé",
+     "prendu",
+     "prit"
+    ],
+    "answer": 0,
+    "explain_da": "`j'ai pris`."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Nous sommes rentrés à minuit.",
+    "question_da": "Sem3i: fo9ach rje3o?",
+    "options": [
+     "F tnach d lil",
+     "F tnach d nhar",
+     "F l7dach",
+     "F lwe7da"
+    ],
+    "answer": 0,
+    "explain_da": "`minuit` = tnach d lil."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "J'ai vu un film hier.",
+    "question_da": "Sem3i: chno dar lbare7?",
+    "options": [
+     "Chaf film",
+     "Kla film",
+     "Ktb film",
+     "Chra film"
+    ],
+    "answer": 0,
+    "explain_da": "`j'ai vu` = chft."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli lfi3l m3a lmadi dyalo",
+    "pairs": [
+     {
+      "en": "faire",
+      "da": "fait"
+     },
+     {
+      "en": "voir",
+      "da": "vu"
+     },
+     {
+      "en": "boire",
+      "da": "bu"
+     },
+     {
+      "en": "lire",
+      "da": "lu"
+     },
+     {
+      "en": "écrire",
+      "da": "écrit"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Elle est ___ en retard.",
+    "options": [
+     "arrivée",
+     "arrivé",
+     "arriver"
+    ],
+    "answer": "arrivée",
+    "hint_da": "Hiya (mra)…",
+    "explain_da": "M3a `être` + mra → `arrivée`."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Nous ___ fait les courses.",
+    "options": [
+     "avons",
+     "sommes",
+     "ont"
+    ],
+    "answer": "avons",
+    "hint_da": "faire m3a…",
+    "explain_da": "`faire` m3a `avoir`: `nous avons fait`."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "On dit « je suis restée à la maison ».",
+    "statement_da": "Kan9oulo `je suis restée`.",
+    "answer": true,
+    "explain_da": "Iyeh, `rester` m3a `être`."
+   },
+   {
+    "type": "order",
+    "words": [
+     "suis",
+     "Je",
+     "née",
+     "Fès.",
+     "à"
+    ],
+    "answer": "Je suis née à Fès.",
+    "da": "Tzadt f Fas."
+   },
+   {
+    "type": "order",
+    "words": [
+     "j'ai",
+     "D'abord,",
+     "taxi.",
+     "le",
+     "pris"
+    ],
+    "answer": "D'abord, j'ai pris le taxi.",
+    "da": "Lewwel, khdit ttaxi."
+   },
+   {
+    "type": "translate",
+    "da": "B9it f ddar.",
+    "answers": [
+     "Je suis restée à la maison.",
+     "Je suis restée chez moi."
+    ],
+    "hint_en": "Je suis restée …",
+    "explain_da": "`rester` m3a `être`, mra → `restée`."
+   },
+   {
+    "type": "translate",
+    "da": "Chrebt atay.",
+    "answers": [
+     "J'ai bu du thé.",
+     "J'ai bu un thé.",
+     "J'ai bu le thé."
+    ],
+    "hint_en": "J'ai bu …",
+    "explain_da": "`boire` → `bu`."
+   },
+   {
+    "type": "dictation",
+    "say_en": "Ensuite, nous sommes partis à la plage.",
+    "da": "Men ba3d, mchina l lb7er.",
+    "explain_da": "`partis` (jam3) m3a `nous sommes`."
+   },
+   {
+    "type": "speak",
+    "target_en": "Samedi, je suis allée au marché et j'ai fait les courses.",
+    "da": "Nhar ssebt mchit l ssou9 w dert tte9ssira.",
+    "pron": "sam-di, je swi za-lé o mar-ché é jé fè lé kours"
+   }
+  ],
+  "reading": {
+   "title_en": "Un dimanche à Essaouira",
+   "title_da": "Nhar l7ed f Sswira",
+   "emoji": "📖",
+   "text_en": "Dimanche dernier, je suis allée à Essaouira avec ma famille. D'abord, nous sommes partis de Marrakech à sept heures. Nous sommes arrivés à dix heures. Ensuite, nous avons fait une promenade sur la plage. Il y avait beaucoup de vent ! À midi, nous avons mangé des sardines grillées au port. Après, mon frère a pris des photos et ma mère a acheté des bijoux en argent. Tout à coup, il a commencé à pleuvoir. Alors, nous sommes entrés dans un café et nous avons bu un thé. Enfin, nous sommes rentrés le soir, fatigués mais heureux.",
+   "text_da": "Nhar l7ed li fat, mchit l Sswira m3a l3a2ila dyali. Lewwel, khrejna men Marrakech f ssab3a. Wselna f l3achra. Men ba3d, tsarina f lb7er. Kan bzzaf d rri7! F tnach, klina ssardin mechwi f lmersa. Men ba3d, khouya khda tsawer w mmi chrat jouhar d nnoqra. Fja2atan bdat tchta. Dakchi 3lach, dkhelna l wa7d l9ahwa w chrebna atay. F lekher, rje3na f l3chiya, 3eyyanin walakin fer7anin.",
+   "glossary": [
+    {
+     "en": "une promenade",
+     "da": "tsari / tmchya"
+    },
+    {
+     "en": "il y avait",
+     "da": "kan"
+    },
+    {
+     "en": "sardines grillées",
+     "da": "ssardin mechwi"
+    },
+    {
+     "en": "le port",
+     "da": "lmersa"
+    },
+    {
+     "en": "des bijoux en argent",
+     "da": "jouhar d nnoqra"
+    },
+    {
+     "en": "alors",
+     "da": "dakchi 3lach"
+    },
+    {
+     "en": "heureux",
+     "da": "fer7anin"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Fo9ach wslo l Sswira?",
+     "options": [
+      "10:00",
+      "7:00",
+      "12:00",
+      "9:00"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mcq",
+     "question_da": "Chno klaw f tnach?",
+     "options": [
+      "Ssardin mechwi",
+      "Tajine",
+      "Lkesksou",
+      "Pizza"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "La mère a pris des photos.",
+     "statement_da": "Lom khdat tsawer.",
+     "answer": false,
+     "explain_da": "La, lkhou khda tsawer. Lom chrat jouhar."
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Ils sont entrés dans un café à cause de la pluie.",
+     "statement_da": "Dkhlo l l9ahwa 7it chtat.",
+     "answer": true
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "Ssafar dyal Karim",
+   "emoji": "🎧",
+   "pre_da": "Karim kay7ki 3la ssafar dyalo l Fransa. Rakkzi: fin mcha w chno dar?",
+   "lines": [
+    {
+     "speaker": "Nouha",
+     "en": "Karim, tu es rentré de France ?",
+     "da": "Karim, rje3ti men Fransa?"
+    },
+    {
+     "speaker": "Karim",
+     "en": "Oui, je suis rentré hier soir.",
+     "da": "Iyeh, rje3t lbare7 f l3chiya."
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Qu'est-ce que tu as fait là-bas ?",
+     "da": "Chno dertti temma?"
+    },
+    {
+     "speaker": "Karim",
+     "en": "Je suis allé à Paris et à Lyon. J'ai vu la tour Eiffel !",
+     "da": "Mchit l Paris w Lyon. Chft la tour Eiffel!"
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Tu as pris l'avion ou le train ?",
+     "da": "Khditi ttiyara wla ttran?"
+    },
+    {
+     "speaker": "Karim",
+     "en": "J'ai pris l'avion pour Paris, puis le TGV pour Lyon.",
+     "da": "Khdit ttiyara l Paris, men ba3d TGV l Lyon."
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Tu es resté combien de temps ?",
+     "da": "Ch7al b9iti?"
+    },
+    {
+     "speaker": "Karim",
+     "en": "Je suis resté deux semaines.",
+     "da": "B9it jouj simanat."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Fo9ach rje3 Karim?",
+     "options": [
+      "Lbare7 f l3chiya",
+      "Lyouma f sbah",
+      "Ssimana li fatet",
+      "Wlbare7"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "J'ai vu la tour Eiffel.",
+     "question_da": "Sem3i: chno chaf?",
+     "options": [
+      "La tour Eiffel",
+      "Lb7er",
+      "Ljbel",
+      "Lmat7af"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Karim a pris le train pour aller à Lyon.",
+     "statement_da": "Karim khda ttran l Lyon.",
+     "answer": true
+    },
+    {
+     "type": "mcq",
+     "question_da": "Ch7al b9a f Fransa?",
+     "options": [
+      "Jouj simanat",
+      "Simana",
+      "Chhar",
+      "Tlata d iyam"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "Je suis allée au marché.",
+     "da": "Mchit l ssou9.",
+     "pron": "je swi za-lé o mar-ché"
+    },
+    {
+     "target_en": "J'ai pris le train.",
+     "da": "Khdit ttran.",
+     "pron": "jé pri le tran"
+    },
+    {
+     "target_en": "Nous sommes rentrés tard.",
+     "da": "Rje3na m3ettlin.",
+     "pron": "nou som ran-tré tar"
+    },
+    {
+     "target_en": "D'abord, j'ai fait les courses.",
+     "da": "Lewwel, dert tte9ssira.",
+     "pron": "da-bor, jé fè lé kours"
+    },
+    {
+     "target_en": "Je suis née à Casablanca.",
+     "da": "Tzadt f Kaza.",
+     "pron": "je swi né a ka-za-blan-ka"
+    }
+   ],
+   "roleplay": {
+    "title_da": "7ki 3la nhar zwin",
+    "context_da": "Sa7btek katsewlek 3la akhir nhar zwin dertti. Jawbi f lmadi.",
+    "turns": [
+     {
+      "bot_en": "Qu'est-ce que tu as fait dimanche ?",
+      "bot_da": "Chno dertti nhar l7ed?",
+      "expect_keywords": [
+       "je suis allée",
+       "j'ai",
+       "nous sommes",
+       "je suis restée"
+      ],
+      "sample_en": "Je suis allée à la plage avec ma famille."
+     },
+     {
+      "bot_en": "Vous êtes partis à quelle heure ?",
+      "bot_da": "Fo9ach khrejtou?",
+      "expect_keywords": [
+       "nous sommes partis",
+       "heures",
+       "le matin"
+      ],
+      "sample_en": "Nous sommes partis à neuf heures."
+     },
+     {
+      "bot_en": "Et qu'est-ce que vous avez mangé ?",
+      "bot_da": "W chno klitou?",
+      "expect_keywords": [
+       "nous avons mangé",
+       "on a mangé",
+       "j'ai mangé",
+       "poisson",
+       "tajine"
+      ],
+      "sample_en": "Nous avons mangé du poisson."
+     },
+     {
+      "bot_en": "Vous êtes rentrés tard ?",
+      "bot_da": "Rje3tou m3ettlin?",
+      "expect_keywords": [
+       "oui",
+       "non",
+       "nous sommes rentrés",
+       "rentrés"
+      ],
+      "sample_en": "Oui, nous sommes rentrés à dix heures du soir."
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "9issa men lmadi",
+   "prompt_da": "7ki 3la wa7ed nhar mezyan (ssafar, 3ers, nzaha). Sta3mli `d'abord`, `ensuite`, `enfin` w l'af3al m3a `être` w `avoir`.",
+   "helper_en": [
+    "D'abord, je suis allée …",
+    "Ensuite, j'ai pris …",
+    "Nous avons vu …",
+    "Tout à coup, …",
+    "Enfin, nous sommes rentrés …"
+   ],
+   "min_words": 40,
+   "keywords": [
+    "d'abord",
+    "ensuite",
+    "enfin",
+    "je suis"
+   ],
+   "model_en": "L'été dernier, je suis allée à Agadir avec mes amies. D'abord, nous avons pris le bus à huit heures. Nous sommes arrivées à midi. Ensuite, nous avons mangé du poisson et nous avons fait une promenade sur la plage. Le soir, nous avons vu un beau coucher de soleil. Enfin, nous sommes rentrées à l'hôtel, très fatiguées."
+  }
+ }
+]

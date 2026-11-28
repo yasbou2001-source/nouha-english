@@ -1,0 +1,1390 @@
+[
+ {
+  "id": "l11",
+  "order": 11,
+  "level": "A1.2",
+  "emoji": "📅",
+  "title_en": "Les jours, les mois, la date et la météo",
+  "title_da": "L'iyam, chhour, ttarikh w ljow",
+  "goals_da": [
+   "Ghadi t3erfi l'iyam w chhour",
+   "Ghadi t9edri t9oli ttarikh: `le 3 mai`",
+   "Ghadi t9edri tsewwli w tjawbi 3la ljow"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "L'iyam w chhour",
+    "body_da": "**L'iyam:** `lundi` (letnin), `mardi` (tlat), `mercredi` (larb3), `jeudi` (lkhmis), `vendredi` (jjem3a), `samedi` (ssebt), `dimanche` (l7ed).\n\n**Chhour:** `janvier`, `février`, `mars`, `avril`, `mai`, `juin`, `juillet`, `août`, `septembre`, `octobre`, `novembre`, `décembre`. Bzzaf d lmghariba kay3erfouhom deja!\n\nF lfransawiya l'iyam w chhour kayktbo b 7erf sghir: `lundi`, `mai` (machi Lundi, Mai).\n\n- `lundi` = had letnin\n- `le lundi` = kol letnin",
+    "examples": [
+     {
+      "en": "Aujourd'hui, c'est lundi.",
+      "da": "Lyouma letnin.",
+      "pron": "o-jour-dwi, sè lan-di"
+     },
+     {
+      "en": "Le samedi, je vais au marché.",
+      "da": "Kol sebt kanmchi l ssou9.",
+      "pron": "le sam-di, je vè o mar-ché"
+     },
+     {
+      "en": "Mon anniversaire est en mars.",
+      "da": "3id milad dyali f mars.",
+      "pron": "mon na-ni-vèr-sèr è tan mars"
+     },
+     {
+      "en": "En août, il fait très chaud.",
+      "da": "F ghocht kaykoun ss7 bzzaf.",
+      "pron": "an nout, il fè trè cho"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Ttarikh",
+    "body_da": "- `Quelle est la date aujourd'hui ?` / `On est le combien ?` = Ch7al f chhar lyouma?\n- `C'est le 15 mai.` = Lyouma 15 mai.\n\nF lfransawiya kanst3mlo l'ar9am l3adiyin: `le 3 mai`, `le 20 juin`. Ghir nhar lewwel: `le premier janvier` (1er).\n\nM3a chhour: `en` (`en juillet`). M3a l3am: `en 2026`. M3a nhar: `le` (`le 5 octobre`).",
+    "examples": [
+     {
+      "en": "On est le combien aujourd'hui ?",
+      "da": "Ch7al f chhar lyouma?",
+      "pron": "on nè le kom-byan o-jour-dwi"
+     },
+     {
+      "en": "C'est le premier janvier.",
+      "da": "Lyouma wa7ed yanayer.",
+      "pron": "sè le pre-myé jan-vyé"
+     },
+     {
+      "en": "Je suis née le 12 avril.",
+      "da": "Tzadt f 12 abril.",
+      "pron": "je swi né le douz a-vril"
+     },
+     {
+      "en": "En juillet, nous allons à la plage.",
+      "da": "F youlyouz kanmchiw l lb7er.",
+      "pron": "an jwi-yè, nou za-lon a la plaj"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Ljow: quel temps fait-il?",
+    "body_da": "- `Quel temps fait-il ?` = Kifach ljow?\n\nF lfransawiya kansta3mlo `il fait` m3a bzzaf d lwesf:\n- `Il fait beau.` = Ljow zwin.\n- `Il fait chaud.` = Ss7 / l7ar.\n- `Il fait froid.` = Lberd.\n\nW chi 7wayj b fi3l khas:\n- `Il pleut.` = Katchta.\n- `Il neige.` = Kaytse99 / kaytaye7 ttelj.\n- `Il y a du vent.` = Kayn rri7.\n- `Il y a du soleil.` = Kayna chems.\n\nLfousoul: `le printemps` (rrbi3), `l'été` (ssif), `l'automne` (lkhrif), `l'hiver` (chta).",
+    "examples": [
+     {
+      "en": "Quel temps fait-il ?",
+      "da": "Kifach ljow?",
+      "pron": "kèl tan fè-til"
+     },
+     {
+      "en": "Il fait beau et chaud.",
+      "da": "Ljow zwin w skhoun.",
+      "pron": "il fè bo é cho"
+     },
+     {
+      "en": "Il pleut à Tanger.",
+      "da": "Katchta f Tanja.",
+      "pron": "il pleu a tan-jé"
+     },
+     {
+      "en": "En hiver, il fait froid à Ifrane.",
+      "da": "F chta, kaykoun lberd f Ifrane.",
+      "pron": "an ni-vèr, il fè frwa a i-fran"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "lundi",
+      "da": "letnin",
+      "emoji": "1️⃣",
+      "pron": "lan-di",
+      "example_en": "Lundi, je travaille.",
+      "example_da": "Letnin kankhdem."
+     },
+     {
+      "en": "vendredi",
+      "da": "jjem3a",
+      "emoji": "🕌",
+      "pron": "van-dre-di",
+      "example_en": "Le vendredi, on mange le couscous.",
+      "example_da": "Nhar jjem3a kanakklo lkesksou."
+     },
+     {
+      "en": "dimanche",
+      "da": "l7ed",
+      "emoji": "😴",
+      "pron": "di-manch",
+      "example_en": "Dimanche, je me repose.",
+      "example_da": "L7ed kanrta7."
+     },
+     {
+      "en": "la semaine",
+      "da": "ssimana / jjem3a",
+      "emoji": "📅",
+      "pron": "la se-mèn",
+      "example_en": "Une semaine a sept jours.",
+      "example_da": "Ssimana fiha seb3 iyam."
+     },
+     {
+      "en": "le mois",
+      "da": "chhar",
+      "emoji": "🗓️",
+      "pron": "le mwa",
+      "example_en": "Le mois de mai.",
+      "example_da": "Chhar mai."
+     },
+     {
+      "en": "l'anniversaire",
+      "da": "3id lmilad",
+      "emoji": "🎂",
+      "pron": "la-ni-vèr-sèr",
+      "example_en": "Joyeux anniversaire !",
+      "example_da": "3id milad sa3id!"
+     },
+     {
+      "en": "aujourd'hui",
+      "da": "lyouma",
+      "emoji": "📍",
+      "pron": "o-jour-dwi",
+      "example_en": "Aujourd'hui, il fait beau.",
+      "example_da": "Lyouma ljow zwin."
+     },
+     {
+      "en": "demain",
+      "da": "ghedda",
+      "emoji": "➡️",
+      "pron": "de-man",
+      "example_en": "À demain !",
+      "example_da": "Nchoufouk ghedda!"
+     },
+     {
+      "en": "il fait chaud",
+      "da": "ss7 / l7ar",
+      "emoji": "🥵",
+      "pron": "il fè cho",
+      "example_en": "Il fait chaud à Marrakech.",
+      "example_da": "L7ar f Marrakech."
+     },
+     {
+      "en": "il fait froid",
+      "da": "lberd",
+      "emoji": "🥶",
+      "pron": "il fè frwa",
+      "example_en": "Il fait froid ce matin.",
+      "example_da": "Lberd had sbah."
+     },
+     {
+      "en": "il pleut",
+      "da": "katchta",
+      "emoji": "🌧️",
+      "pron": "il pleu",
+      "example_en": "Prends un parapluie, il pleut.",
+      "example_da": "Khodi mdell, katchta."
+     },
+     {
+      "en": "le soleil",
+      "da": "chems",
+      "emoji": "☀️",
+      "pron": "le so-lèy",
+      "example_en": "Il y a du soleil.",
+      "example_da": "Kayna chems."
+     },
+     {
+      "en": "le vent",
+      "da": "rri7",
+      "emoji": "🌬️",
+      "pron": "le van",
+      "example_en": "Il y a beaucoup de vent à Essaouira.",
+      "example_da": "Kayn bzzaf d rri7 f Sswira."
+     },
+     {
+      "en": "l'été",
+      "da": "ssif",
+      "emoji": "🏖️",
+      "pron": "lé-té",
+      "example_en": "En été, je vais à la plage.",
+      "example_da": "F ssif kanmchi l lb7er."
+     },
+     {
+      "en": "l'hiver",
+      "da": "chta",
+      "emoji": "❄️",
+      "pron": "li-vèr",
+      "example_en": "L'hiver est froid.",
+      "example_da": "Chta bared."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "F ttilifoun m3a Claire",
+    "context_da": "Claire f Paris katsewwel Nouha 3la ljow f Kaza.",
+    "lines": [
+     {
+      "speaker": "Claire",
+      "en": "Allô, Nouha ! Quel temps fait-il à Casablanca ?",
+      "da": "Allo, Nouha! Kifach ljow f Kaza?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Il fait beau ! Il y a du soleil et il fait vingt-cinq degrés.",
+      "da": "Ljow zwin! Kayna chems w 25 daraja."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Vingt-cinq ? À Paris, il pleut et il fait froid.",
+      "da": "25? F Paris katchta w lberd."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Tu viens quand au Maroc ?",
+      "da": "Fo9ach jaya l lMeghrib?"
+     },
+     {
+      "speaker": "Claire",
+      "en": "Le quinze décembre. C'est un vendredi.",
+      "da": "F 15 dujanbir. Nhar jjem3a."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Super ! En décembre, il fait un peu froid le soir.",
+      "da": "Mzyan! F dujanbir, kaykoun chwiya d lberd f l3chiya."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Pas de problème. Je prends un pull !",
+      "da": "Machi mochkil. Ghadi nchedd pull!"
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "Bzzaf d chhour f darija homa nefshom b lfransawiya (`mars`, `avril`, `mai`, `juin`, `septembre`…). Walakin rd lbal l nnot9: `août` kat9ra \"out\" wla \"ou\". W `il fait` = \"il fè\"."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "\"Letnin\" b lfransawiya?",
+    "options": [
+     "lundi",
+     "mardi",
+     "mercredi",
+     "dimanche"
+    ],
+    "answer": 0,
+    "explain_da": "`lundi` = letnin."
+   },
+   {
+    "type": "mcq",
+    "question_da": "Katchta. Kifach t9ouli?",
+    "options": [
+     "Il pleut.",
+     "Il fait beau.",
+     "Il fait chaud.",
+     "Il y a du soleil."
+    ],
+    "answer": 0,
+    "explain_da": "`il pleut` = katchta."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "C'est le vingt mai.",
+    "question_da": "Sem3i: chno ttarikh?",
+    "options": [
+     "20 mai",
+     "2 mai",
+     "12 mai",
+     "20 mars"
+    ],
+    "answer": 0,
+    "explain_da": "`le vingt mai` = 20 mai."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Il fait froid et il y a du vent.",
+    "question_da": "Sem3i: kifach ljow?",
+    "options": [
+     "Lberd w rri7",
+     "Ss7 w chems",
+     "Katchta",
+     "Ljow zwin"
+    ],
+    "answer": 0,
+    "explain_da": "`froid` = lberd, `vent` = rri7."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli lkelma m3a lma3na",
+    "pairs": [
+     {
+      "en": "il pleut",
+      "da": "katchta",
+      "emoji": "🌧️"
+     },
+     {
+      "en": "le soleil",
+      "da": "chems",
+      "emoji": "☀️"
+     },
+     {
+      "en": "l'hiver",
+      "da": "chta",
+      "emoji": "❄️"
+     },
+     {
+      "en": "l'été",
+      "da": "ssif",
+      "emoji": "🏖️"
+     },
+     {
+      "en": "demain",
+      "da": "ghedda",
+      "emoji": "➡️"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Il ___ chaud en été.",
+    "options": [
+     "fait",
+     "est",
+     "a"
+    ],
+    "answer": "fait",
+    "hint_da": "Ljow: il …",
+    "explain_da": "`il fait chaud`."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Mon anniversaire est ___ juin.",
+    "options": [
+     "en",
+     "le",
+     "à"
+    ],
+    "answer": "en",
+    "hint_da": "M3a chhar…",
+    "explain_da": "M3a chhar → `en`."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "En français, on écrit « Lundi » avec une majuscule.",
+    "statement_da": "Kanktbo `Lundi` b 7erf kbir.",
+    "answer": false,
+    "explain_da": "La, `lundi` b 7erf sghir."
+   },
+   {
+    "type": "order",
+    "words": [
+     "temps",
+     "Quel",
+     "fait-il",
+     "?"
+    ],
+    "answer": "Quel temps fait-il ?",
+    "da": "Kifach ljow?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "le",
+     "C'est",
+     "mai.",
+     "premier"
+    ],
+    "answer": "C'est le premier mai.",
+    "da": "Lyouma wa7ed mai."
+   },
+   {
+    "type": "translate",
+    "da": "Lyouma ljow zwin.",
+    "answers": [
+     "Aujourd'hui, il fait beau.",
+     "Il fait beau aujourd'hui."
+    ],
+    "hint_en": "Aujourd'hui, il fait …",
+    "explain_da": "`il fait beau` = ljow zwin."
+   },
+   {
+    "type": "translate",
+    "da": "F chta kaykoun lberd.",
+    "answers": [
+     "En hiver, il fait froid.",
+     "Il fait froid en hiver."
+    ],
+    "hint_en": "En hiver, …",
+    "explain_da": "`en hiver` = f chta."
+   },
+   {
+    "type": "dictation",
+    "say_en": "Demain, il va pleuvoir.",
+    "da": "Ghedda ghadi tchta.",
+    "explain_da": "`pleuvoir` = chta (lfi3l)."
+   },
+   {
+    "type": "speak",
+    "target_en": "Aujourd'hui, c'est vendredi. Il fait beau !",
+    "da": "Lyouma jjem3a. Ljow zwin!",
+    "pron": "o-jour-dwi, sè van-dre-di. il fè bo"
+   }
+  ],
+  "reading": {
+   "title_en": "Les saisons au Maroc",
+   "title_da": "Lfousoul f lMeghrib",
+   "emoji": "📖",
+   "text_en": "Au Maroc, il y a quatre saisons. Au printemps, en avril et en mai, il fait doux et il y a beaucoup de fleurs. En été, il fait très chaud, surtout à Marrakech et à Fès : parfois quarante-cinq degrés ! Beaucoup de familles vont à la plage, à Agadir ou à Tanger. En automne, il fait bon et il pleut un peu. En hiver, il fait froid, surtout le soir. À Ifrane, dans les montagnes, il neige souvent. Ma saison préférée, c'est le printemps !",
+   "text_da": "F lMeghrib kaynin rb3 fousoul. F rrbi3, f abril w mai, ljow mo3tadil w kayn bzzaf d lwerd. F ssif, kaykoun l7ar bzzaf, khassatan f Marrakech w Fas: chi merrat 45 daraja! Bzzaf d l3a2ilat kaymchiw l lb7er, l Agadir wla Tanja. F lkhrif, ljow mzyan w katchta chwiya. F chta, kaykoun lberd, khassatan f l3chiya. F Ifrane, f jbal, bzzaf d lmerrat kaytaye7 ttelj. Lfasl li kanbghi kter howa rrbi3!",
+   "glossary": [
+    {
+     "en": "les saisons",
+     "da": "lfousoul"
+    },
+    {
+     "en": "il fait doux",
+     "da": "ljow mo3tadil"
+    },
+    {
+     "en": "surtout",
+     "da": "khassatan"
+    },
+    {
+     "en": "degrés",
+     "da": "daraja"
+    },
+    {
+     "en": "la plage",
+     "da": "lb7er / ccht"
+    },
+    {
+     "en": "les montagnes",
+     "da": "jbal"
+    },
+    {
+     "en": "il neige",
+     "da": "kaytaye7 ttelj"
+    },
+    {
+     "en": "préférée",
+     "da": "li kanbghi kter"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Fin kaytaye7 ttelj bzzaf?",
+     "options": [
+      "Ifrane",
+      "Agadir",
+      "Marrakech",
+      "Tanja"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "En été, il fait froid à Marrakech.",
+     "statement_da": "F ssif kaykoun lberd f Marrakech.",
+     "answer": false,
+     "explain_da": "La, l7ar bzzaf (45 daraja)."
+    },
+    {
+     "type": "mcq",
+     "question_da": "Achmen fasl katbghi Nouha?",
+     "options": [
+      "Rrbi3",
+      "Ssif",
+      "Lkhrif",
+      "Chta"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Au printemps, il y a beaucoup de fleurs.",
+     "statement_da": "F rrbi3 kayn bzzaf d lwerd.",
+     "answer": true
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "Nnachra dyal ljow",
+   "emoji": "🎧",
+   "pre_da": "Sem3i nnachra dyal ljow l ghedda. Rakkzi 3la Tanja w Marrakech.",
+   "lines": [
+    {
+     "speaker": "La présentatrice",
+     "en": "Bonsoir ! Voici la météo pour demain, samedi.",
+     "da": "Msa lkhir! Ha ljow dyal ghedda, ssebt."
+    },
+    {
+     "speaker": "La présentatrice",
+     "en": "Dans le nord, à Tanger, il va pleuvoir toute la journée.",
+     "da": "F chamal, f Tanja, ghadi tchta nhar kamel."
+    },
+    {
+     "speaker": "La présentatrice",
+     "en": "À Casablanca, il y a des nuages et un peu de vent.",
+     "da": "F Kaza, kayn ss7ab w chwiya d rri7."
+    },
+    {
+     "speaker": "La présentatrice",
+     "en": "À Marrakech, il fait beau et chaud : trente degrés.",
+     "da": "F Marrakech, ljow zwin w skhoun: 30 daraja."
+    },
+    {
+     "speaker": "La présentatrice",
+     "en": "Et à Ifrane, il fait froid : deux degrés seulement.",
+     "da": "W f Ifrane, lberd: jouj darajat ghir."
+    },
+    {
+     "speaker": "La présentatrice",
+     "en": "Bonne soirée à tous !",
+     "da": "Layla sa3ida l ljami3!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Kifach ljow f Tanja ghedda?",
+     "options": [
+      "Ghadi tchta",
+      "Chems",
+      "Ttelj",
+      "L7ar"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "Trente degrés.",
+     "question_da": "Sem3i: ch7al men daraja f Marrakech?",
+     "options": [
+      "30",
+      "13",
+      "20",
+      "40"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Demain, c'est dimanche.",
+     "statement_da": "Ghedda l7ed.",
+     "answer": false,
+     "explain_da": "La, `samedi` = ssebt."
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Il fait froid à Ifrane.",
+     "statement_da": "Lberd f Ifrane.",
+     "answer": true
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "Quel temps fait-il ?",
+     "da": "Kifach ljow?",
+     "pron": "kèl tan fè-til"
+    },
+    {
+     "target_en": "Il fait beau et chaud.",
+     "da": "Ljow zwin w skhoun.",
+     "pron": "il fè bo é cho"
+    },
+    {
+     "target_en": "On est le combien aujourd'hui ?",
+     "da": "Ch7al f chhar lyouma?",
+     "pron": "on nè le kom-byan o-jour-dwi"
+    },
+    {
+     "target_en": "Mon anniversaire, c'est le douze avril.",
+     "da": "3id milad dyali f 12 abril.",
+     "pron": "mon na-ni-vèr-sèr, sè le douz a-vril"
+    },
+    {
+     "target_en": "En hiver, il pleut souvent.",
+     "da": "F chta bzzaf d lmerrat katchta.",
+     "pron": "an ni-vèr, il pleu sou-van"
+    }
+   ],
+   "roleplay": {
+    "title_da": "Ljow w ttarikh",
+    "context_da": "Sa7btek men Fransa kattsel bik. Jawbiha 3la ljow w ttarikh.",
+    "turns": [
+     {
+      "bot_en": "Salut ! Quel temps fait-il chez toi ?",
+      "bot_da": "Ahlan! Kifach ljow 3ndek?",
+      "expect_keywords": [
+       "il fait",
+       "il pleut",
+       "soleil",
+       "beau",
+       "chaud",
+       "froid"
+      ],
+      "sample_en": "Il fait beau et chaud."
+     },
+     {
+      "bot_en": "On est le combien aujourd'hui ?",
+      "bot_da": "Ch7al f chhar lyouma?",
+      "expect_keywords": [
+       "c'est le",
+       "on est le"
+      ],
+      "sample_en": "C'est le vingt novembre."
+     },
+     {
+      "bot_en": "C'est quand, ton anniversaire ?",
+      "bot_da": "Fo9ach 3id milad dyalek?",
+      "expect_keywords": [
+       "c'est le",
+       "mon anniversaire"
+      ],
+      "sample_en": "Mon anniversaire, c'est le douze avril."
+     },
+     {
+      "bot_en": "Et ta saison préférée ?",
+      "bot_da": "W lfasl li katbghi kter?",
+      "expect_keywords": [
+       "printemps",
+       "été",
+       "automne",
+       "hiver",
+       "j'aime",
+       "c'est"
+      ],
+      "sample_en": "C'est le printemps. Il fait doux."
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "Ljow f mdintek",
+   "prompt_da": "Ktbi 3la ljow f lmdina dyalek f kol fasl, w 9oli achmen fasl katbghi w 3lach.",
+   "helper_en": [
+    "En été, il fait …",
+    "En hiver, il …",
+    "Au printemps, …",
+    "Ma saison préférée, c'est …"
+   ],
+   "min_words": 25,
+   "keywords": [
+    "il fait",
+    "été",
+    "hiver"
+   ],
+   "model_en": "J'habite à Casablanca. En été, il fait chaud mais il y a du vent. En hiver, il pleut et il fait un peu froid le soir. Au printemps, il fait doux. Ma saison préférée, c'est l'été parce que j'adore la plage."
+  }
+ },
+ {
+  "id": "l12",
+  "order": 12,
+  "level": "A1.2",
+  "emoji": "🛍️",
+  "title_en": "Faire les courses et les vêtements",
+  "title_da": "Tte9ssira w l7wayj",
+  "goals_da": [
+   "Ghadi t3erfi smiyat l7wayj",
+   "Ghadi t9edri tchri f lmagasin: `je cherche`, `je peux essayer ?`",
+   "Ghadi tsta3mli `le`, `la`, `les` bach ma t3awdich smiya"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "F lmagasin",
+    "body_da": "Lbiya3a kat9oul: `Je peux vous aider ?` (n9der n3awnek?)\n\nNti t9ouli:\n- `Je cherche une robe.` = Kan9elleb 3la keswa.\n- `Vous avez la taille M ?` = 3ndkom l9ed M?\n- `Je peux essayer ?` = N9der njerrbha?\n- `C'est trop grand / trop petit.` = Kbir / sghir bzzaf.\n- `Je le prends.` = Ghadi nakhdou.\n\nW `ça me va` = jani mzyan / ji3ni.",
+    "examples": [
+     {
+      "en": "Je cherche un pantalon noir.",
+      "da": "Kan9elleb 3la serwal k7el.",
+      "pron": "je chèrch an pan-ta-lon nwar"
+     },
+     {
+      "en": "Je peux essayer, s'il vous plaît ?",
+      "da": "N9der njerrbou, 3afak?",
+      "pron": "je peu é-sè-yé, sil vou plè"
+     },
+     {
+      "en": "C'est trop petit.",
+      "da": "Sghir bzzaf.",
+      "pron": "sè tro pe-ti"
+     },
+     {
+      "en": "Ça me va bien !",
+      "da": "Jani mzyan!",
+      "pron": "sa me va byan"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Le, la, les (bla ma t3awdi smiya)",
+    "body_da": "Bach ma t3awdich smiya, kansta3mlo `le` / `la` / `les` **9bel lfi3l** (bhal \"-ou\", \"-ha\", \"-hom\" f darija):\n\n- `Tu aimes cette robe ?` — `Oui, je l'aime.` (kanbghiha)\n- `Je prends le pull.` → `Je le prends.` (ghadi nakhdou)\n- `J'essaie la jupe.` → `Je l'essaie.`\n- `Je prends les chaussures.` → `Je les prends.` (ghadi nakhdhom)\n\n9bel 7erf sawti `le` / `la` kaywelliw `l'`.",
+    "examples": [
+     {
+      "en": "Je le prends.",
+      "da": "Ghadi nakhdou.",
+      "pron": "je le pran"
+     },
+     {
+      "en": "Je la cherche.",
+      "da": "Kan9elleb 3liha.",
+      "pron": "je la chèrch"
+     },
+     {
+      "en": "Je les aime beaucoup.",
+      "da": "Kanbghihom bzzaf.",
+      "pron": "je lé zèm bo-kou"
+     },
+     {
+      "en": "Tu l'essaies ?",
+      "da": "Ghadi tjerrbih?",
+      "pron": "tu lé-sè"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Ce, cette, ces + taman",
+    "body_da": "Bach twerri chi 7aja f lmagasin: `ce pull` (had pull), `cette robe` (had lkeswa), `ces chaussures` (had sbabet).\n\nTaman:\n- `Combien coûte cette veste ?` = Ch7al taman had lvista?\n- `Combien coûtent ces chaussures ?` (jam3 → `coûtent`)\n- `Je paie par carte / en espèces.` = Ghadi nkhelles b lcarte / b lflous (cash).\n\n`les soldes` = ttakhfidat (soldes).",
+    "examples": [
+     {
+      "en": "Combien coûte cette veste ?",
+      "da": "Ch7al taman had lvista?",
+      "pron": "kom-byan kout sèt vèst"
+     },
+     {
+      "en": "Ces chaussures coûtent cent dirhams.",
+      "da": "Had sbabet b miya derham.",
+      "pron": "sé cho-sur kout san dir-am"
+     },
+     {
+      "en": "Je paie par carte.",
+      "da": "Ghadi nkhelles b lcarte.",
+      "pron": "je pè par kart"
+     },
+     {
+      "en": "C'est en solde ?",
+      "da": "Fih takhfid?",
+      "pron": "sè tan sold"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "les vêtements",
+      "da": "l7wayj (lebsa)",
+      "emoji": "👚",
+      "pron": "lé vèt-man",
+      "example_en": "J'achète des vêtements.",
+      "example_da": "Kanchri l7wayj."
+     },
+     {
+      "en": "une robe",
+      "da": "keswa / roba",
+      "emoji": "👗",
+      "pron": "un rob",
+      "example_en": "Une robe bleue.",
+      "example_da": "Keswa zer9a."
+     },
+     {
+      "en": "une jupe",
+      "da": "jip / tannoura",
+      "emoji": "👘",
+      "pron": "un jup",
+      "example_en": "Cette jupe est longue.",
+      "example_da": "Had jjip twila."
+     },
+     {
+      "en": "un pantalon",
+      "da": "serwal",
+      "emoji": "👖",
+      "pron": "an pan-ta-lon",
+      "example_en": "Un pantalon noir.",
+      "example_da": "Serwal k7el."
+     },
+     {
+      "en": "une chemise",
+      "da": "9amija",
+      "emoji": "👔",
+      "pron": "un che-miz",
+      "example_en": "Une chemise blanche.",
+      "example_da": "9amija bida."
+     },
+     {
+      "en": "un pull",
+      "da": "triko / pull",
+      "emoji": "🧶",
+      "pron": "an pul",
+      "example_en": "Un pull chaud.",
+      "example_da": "Triko skhoun."
+     },
+     {
+      "en": "une veste",
+      "da": "vista / jakit",
+      "emoji": "🧥",
+      "pron": "un vèst",
+      "example_en": "Je cherche une veste.",
+      "example_da": "Kan9elleb 3la vista."
+     },
+     {
+      "en": "les chaussures",
+      "da": "sbabet",
+      "emoji": "👠",
+      "pron": "lé cho-sur",
+      "example_en": "Des chaussures confortables.",
+      "example_da": "Sbabet mriy7in."
+     },
+     {
+      "en": "un foulard",
+      "da": "foulard / zif",
+      "emoji": "🧣",
+      "pron": "an fou-lar",
+      "example_en": "Un joli foulard.",
+      "example_da": "Foulard zwin."
+     },
+     {
+      "en": "la taille",
+      "da": "l9ed (taille)",
+      "emoji": "📏",
+      "pron": "la tay",
+      "example_en": "Quelle taille ?",
+      "example_da": "Achmen 9ed?"
+     },
+     {
+      "en": "essayer",
+      "da": "jerreb",
+      "emoji": "🪞",
+      "pron": "é-sè-yé",
+      "example_en": "Je peux essayer ?",
+      "example_da": "N9der njerreb?"
+     },
+     {
+      "en": "chercher",
+      "da": "9elleb 3la",
+      "emoji": "🔍",
+      "pron": "chèr-ché",
+      "example_en": "Je cherche mon sac.",
+      "example_da": "Kan9elleb 3la sac dyali."
+     },
+     {
+      "en": "acheter",
+      "da": "chra",
+      "emoji": "🛒",
+      "pron": "ach-té",
+      "example_en": "Elle achète une robe.",
+      "example_da": "Katchri keswa."
+     },
+     {
+      "en": "payer",
+      "da": "khelles",
+      "emoji": "💳",
+      "pron": "pè-yé",
+      "example_en": "Je paie en espèces.",
+      "example_da": "Kankhelles b lflous."
+     },
+     {
+      "en": "trop grand",
+      "da": "kbir bzzaf",
+      "emoji": "🔺",
+      "pron": "tro gran",
+      "example_en": "Le pull est trop grand.",
+      "example_da": "Ttriko kbir bzzaf."
+     },
+     {
+      "en": "la cabine d'essayage",
+      "da": "lbit dyal ttajriba",
+      "emoji": "🚪",
+      "pron": "la ka-bin dé-sè-yaj",
+      "example_en": "La cabine d'essayage est là.",
+      "example_da": "Lbit dyal ttajriba hna."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "F lmagasin dyal l7wayj",
+    "context_da": "Nouha f wa7ed lmagasin f Maarif. Kat9elleb 3la keswa l 3ers.",
+    "lines": [
+     {
+      "speaker": "La vendeuse",
+      "en": "Bonjour, madame. Je peux vous aider ?",
+      "da": "Salam a lalla. N9der n3awnek?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Oui, je cherche une robe pour un mariage.",
+      "da": "Iyeh, kan9elleb 3la keswa l 3ers."
+     },
+     {
+      "speaker": "La vendeuse",
+      "en": "Quelle taille faites-vous ?",
+      "da": "Ch7al l9ed dyalek?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Je fais du trente-huit.",
+      "da": "38."
+     },
+     {
+      "speaker": "La vendeuse",
+      "en": "Regardez cette robe verte. Elle est très belle.",
+      "da": "Choufi had lkeswa lkhedra. Zwina bzzaf."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Oui, je l'aime ! Je peux l'essayer ?",
+      "da": "Iyeh, 3jbatni! N9der njerrbha?"
+     },
+     {
+      "speaker": "La vendeuse",
+      "en": "Bien sûr. La cabine est à droite.",
+      "da": "Akid. Lbit dyal ttajriba 3la limen."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Elle me va très bien. Elle coûte combien ?",
+      "da": "Jatni mzyan bzzaf. Ch7al taman?"
+     },
+     {
+      "speaker": "La vendeuse",
+      "en": "Quatre cents dirhams, mais elle est en solde : trois cents.",
+      "da": "Rb3 miya derham, walakin fiha takhfid: tlat miya."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Parfait, je la prends !",
+      "da": "Mzyan, ghadi nakhodha!"
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "F lMeghrib bzzaf d lkelmat dyal l7wayj jaw men lfransawiya: `pull`, `veste` (vista), `jupe` (jip), `chemise` (9amija)... Ya3ni nti deja kat3rfi bzzaf! Ghir rd lbal l `un` / `une` w nnot9."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "\"Serwal\" b lfransawiya?",
+    "options": [
+     "un pantalon",
+     "une jupe",
+     "une chemise",
+     "un pull"
+    ],
+    "answer": 0,
+    "explain_da": "`un pantalon` = serwal."
+   },
+   {
+    "type": "mcq",
+    "question_da": "Tu aimes ce pull ? — Oui, je ___ aime.",
+    "options": [
+     "l'",
+     "la",
+     "les",
+     "le"
+    ],
+    "answer": 0,
+    "explain_da": "9bel `aime` (7erf sawti) → `l'`."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Je cherche des chaussures noires.",
+    "question_da": "Sem3i: 3la chno kat9elleb?",
+    "options": [
+     "Sbabet k7el",
+     "Keswa k7la",
+     "Serwal k7el",
+     "Sac k7el"
+    ],
+    "answer": 0,
+    "explain_da": "`chaussures` = sbabet."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "C'est trop petit.",
+    "question_da": "Sem3i: chno lmochkil?",
+    "options": [
+     "Sghir bzzaf",
+     "Kbir bzzaf",
+     "Ghali bzzaf",
+     "Twil bzzaf"
+    ],
+    "answer": 0,
+    "explain_da": "`trop petit` = sghir bzzaf."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli l7aja m3a lma3na",
+    "pairs": [
+     {
+      "en": "une robe",
+      "da": "keswa",
+      "emoji": "👗"
+     },
+     {
+      "en": "une chemise",
+      "da": "9amija",
+      "emoji": "👔"
+     },
+     {
+      "en": "une veste",
+      "da": "vista",
+      "emoji": "🧥"
+     },
+     {
+      "en": "les chaussures",
+      "da": "sbabet",
+      "emoji": "👠"
+     },
+     {
+      "en": "un foulard",
+      "da": "foulard / zif",
+      "emoji": "🧣"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Je peux ___ cette jupe ?",
+    "options": [
+     "essayer",
+     "essaie",
+     "essayez"
+    ],
+    "answer": "essayer",
+    "hint_da": "Men ba3d `je peux`…",
+    "explain_da": "Men ba3d `je peux` lfi3l kayb9a b `-er`."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Combien coûtent ___ chaussures ?",
+    "options": [
+     "ces",
+     "cette",
+     "ce"
+    ],
+    "answer": "ces",
+    "hint_da": "Jam3…",
+    "explain_da": "Jam3 → `ces`."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "« Je le prends » veut dire « ghadi nakhdou ».",
+    "statement_da": "`Je le prends` = ghadi nakhdou.",
+    "answer": true
+   },
+   {
+    "type": "order",
+    "words": [
+     "une",
+     "Je",
+     "robe.",
+     "cherche"
+    ],
+    "answer": "Je cherche une robe.",
+    "da": "Kan9elleb 3la keswa."
+   },
+   {
+    "type": "order",
+    "words": [
+     "essayer",
+     "Je",
+     "peux",
+     "?"
+    ],
+    "answer": "Je peux essayer ?",
+    "da": "N9der njerreb?"
+   },
+   {
+    "type": "translate",
+    "da": "Kbir bzzaf.",
+    "answers": [
+     "C'est trop grand.",
+     "Il est trop grand.",
+     "Trop grand."
+    ],
+    "hint_en": "C'est trop …",
+    "explain_da": "`trop` = bzzaf (ktar men lla2e9)."
+   },
+   {
+    "type": "translate",
+    "da": "Ghadi nakhodha (lkeswa).",
+    "answers": [
+     "Je la prends.",
+     "Je la prends"
+    ],
+    "hint_en": "Je la …",
+    "explain_da": "`la robe` → `la` 9bel lfi3l."
+   },
+   {
+    "type": "dictation",
+    "say_en": "Je paie par carte.",
+    "da": "Ghadi nkhelles b lcarte.",
+    "explain_da": "`paie` kat9ra \"pè\"."
+   },
+   {
+    "type": "speak",
+    "target_en": "Bonjour, je cherche une veste. Je peux essayer ?",
+    "da": "Salam, kan9elleb 3la vista. N9der njerreb?",
+    "pron": "bon-jour, je chèrch un vèst. je peu é-sè-yé"
+   }
+  ],
+  "reading": {
+   "title_en": "Les soldes",
+   "title_da": "Ttakhfidat",
+   "emoji": "📖",
+   "text_en": "C'est la période des soldes ! Samedi, Nouha et sa sœur Salma vont au Morocco Mall. Il y a beaucoup de monde. Salma cherche des chaussures pour le travail. Elle trouve des chaussures noires à deux cents dirhams. Elle les essaie, mais elles sont trop petites. Elle prend la taille au-dessus. Nouha achète un pull gris et un foulard rouge pour sa mère. Elle paie par carte. Le soir, elles sont fatiguées mais contentes.",
+   "text_da": "Hada wa9t ttakhfidat! Nhar ssebt, Nouha w khtha Salma kaymchiw l Morocco Mall. Kayn bzzaf d nnas. Salma kat9elleb 3la sbabet l lkhedma. Katl9a sbabet k7el b miyatayn derham. Katjerrbhom, walakin sghar bzzaf. Katakhod l9ed li fo9hom. Nouha katchri triko rmadi w foulard 7mer l mmha. Katkhelles b lcarte. F l3chiya, homa 3eyyanin walakin fer7anin.",
+   "glossary": [
+    {
+     "en": "beaucoup de monde",
+     "da": "bzzaf d nnas"
+    },
+    {
+     "en": "elle trouve",
+     "da": "katl9a"
+    },
+    {
+     "en": "la taille au-dessus",
+     "da": "l9ed li fo9"
+    },
+    {
+     "en": "gris",
+     "da": "rmadi"
+    },
+    {
+     "en": "fatiguées",
+     "da": "3eyyanin"
+    },
+    {
+     "en": "contentes",
+     "da": "fer7anin"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "3la chno kat9elleb Salma?",
+     "options": [
+      "Sbabet",
+      "Keswa",
+      "Foulard",
+      "Triko"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Les chaussures sont trop grandes.",
+     "statement_da": "Sbabet kbar bzzaf.",
+     "answer": false,
+     "explain_da": "La, `trop petites` = sghar bzzaf."
+    },
+    {
+     "type": "mcq",
+     "question_da": "Chno chrat Nouha l mmha?",
+     "options": [
+      "Foulard 7mer",
+      "Triko rmadi",
+      "Sbabet",
+      "Keswa"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Nouha paie en espèces.",
+     "statement_da": "Nouha khellsat b lflous (cash).",
+     "answer": false,
+     "explain_da": "La, `par carte`."
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "F lmagasin dyal sbabet",
+   "emoji": "🎧",
+   "pre_da": "Omar kaychri sbabet. Sem3i: ch7al l9ed dyalo w ch7al khelles?",
+   "lines": [
+    {
+     "speaker": "Le vendeur",
+     "en": "Bonjour ! Vous cherchez quelque chose ?",
+     "da": "Salam! Kat9elleb 3la chi 7aja?"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Oui, des baskets blanches, en quarante-deux.",
+     "da": "Iyeh, sbabet d rriyada byed, 42."
+    },
+    {
+     "speaker": "Le vendeur",
+     "en": "Voilà. Vous voulez les essayer ?",
+     "da": "Tfeddel. Bghiti tjerrbhom?"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Oui… Elles sont un peu grandes. Vous avez le quarante et un ?",
+     "da": "Iyeh… Kbar chwiya. 3ndkom 41?"
+    },
+    {
+     "speaker": "Le vendeur",
+     "en": "Oui, tenez. Elles coûtent quatre cent cinquante dirhams.",
+     "da": "Iyeh, tfeddel. Taman rb3 miya w khamsin derham."
+    },
+    {
+     "speaker": "Omar",
+     "en": "Parfait, je les prends.",
+     "da": "Mzyan, ghadi nakhodhom."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Achmen lon dyal sbabet?",
+     "options": [
+      "Byed",
+      "K7el",
+      "Zre9",
+      "7mer"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "Vous avez le quarante et un ?",
+     "question_da": "Sem3i: achmen 9ed bgha?",
+     "options": [
+      "41",
+      "42",
+      "40",
+      "31"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Les premières chaussures sont trop petites.",
+     "statement_da": "Sbabet lewlin sghar.",
+     "answer": false,
+     "explain_da": "La, `un peu grandes`."
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Omar achète les chaussures.",
+     "statement_da": "Omar chra sbabet.",
+     "answer": true
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "Je cherche une robe.",
+     "da": "Kan9elleb 3la keswa.",
+     "pron": "je chèrch un rob"
+    },
+    {
+     "target_en": "Je peux essayer ?",
+     "da": "N9der njerreb?",
+     "pron": "je peu é-sè-yé"
+    },
+    {
+     "target_en": "C'est trop grand.",
+     "da": "Kbir bzzaf.",
+     "pron": "sè tro gran"
+    },
+    {
+     "target_en": "Combien coûte cette veste ?",
+     "da": "Ch7al taman had lvista?",
+     "pron": "kom-byan kout sèt vèst"
+    },
+    {
+     "target_en": "Je la prends.",
+     "da": "Ghadi nakhodha.",
+     "pron": "je la pran"
+    }
+   ],
+   "roleplay": {
+    "title_da": "Chri chi 7aja f lmagasin",
+    "context_da": "Nti f lmagasin. Bghiti tchri pull. Tkellmi m3a lbiya3a.",
+    "turns": [
+     {
+      "bot_en": "Bonjour ! Je peux vous aider ?",
+      "bot_da": "Salam! N9der n3awnek?",
+      "expect_keywords": [
+       "je cherche",
+       "pull",
+       "oui"
+      ],
+      "sample_en": "Oui, je cherche un pull."
+     },
+     {
+      "bot_en": "Quelle taille faites-vous ?",
+      "bot_da": "Ch7al l9ed dyalek?",
+      "expect_keywords": [
+       "taille",
+       "je fais",
+       "trente",
+       "quarante"
+      ],
+      "sample_en": "Je fais du M."
+     },
+     {
+      "bot_en": "Voilà. Vous voulez l'essayer ?",
+      "bot_da": "Tfeddli. Bghiti tjerrbih?",
+      "expect_keywords": [
+       "oui",
+       "je peux",
+       "essayer"
+      ],
+      "sample_en": "Oui, je peux l'essayer ?"
+     },
+     {
+      "bot_en": "Il vous va bien ?",
+      "bot_da": "Jak mzyan?",
+      "expect_keywords": [
+       "oui",
+       "je le prends",
+       "trop",
+       "combien",
+       "il me va"
+      ],
+      "sample_en": "Oui, il me va bien. Je le prends !"
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "Tte9ssira dyali",
+   "prompt_da": "7ki 3la akhir merra chriti l7wayj: chno chriti, achmen lon, ch7al taman.",
+   "helper_en": [
+    "Je cherche …",
+    "J'achète …",
+    "Il / Elle coûte …",
+    "C'est trop …",
+    "Je le / la prends."
+   ],
+   "min_words": 25,
+   "keywords": [
+    "j'achète",
+    "coûte",
+    "robe"
+   ],
+   "model_en": "Samedi, je vais au magasin avec ma sœur. Je cherche une robe pour un mariage. J'essaie une robe bleue, mais elle est trop grande. Ensuite, j'essaie une robe verte. Elle coûte trois cents dirhams. Je la prends !"
+  }
+ }
+]

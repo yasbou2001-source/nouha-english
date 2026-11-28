@@ -1,0 +1,1379 @@
+[
+ {
+  "id": "l07",
+  "order": 7,
+  "level": "A1.2",
+  "emoji": "⏰",
+  "title_en": "Ma journée : les verbes en -er et l'heure",
+  "title_da": "Nhari: l'af3al b -er w ssa3a",
+  "goals_da": [
+   "Ghadi tsrrfi l'af3al li kaysaliw b `-er` (parler, manger…)",
+   "Ghadi t9edri t7ki 3la nharek",
+   "Ghadi t9edri tsewwli 3la ssa3a w t9oliha"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "L'af3al b -er",
+    "body_da": "Aktar l'af3al f lfransawiya kaysaliw b `-er`: `parler` (hder), `manger` (kla), `travailler` (khdem), `habiter` (sken). Bach tsrrfih f l7adir, 7iydi `-er` w zidi:\n\n- `je parle` (ana kanhder)\n- `tu parles`\n- `il / elle parle`\n- `nous parlons`\n- `vous parlez`\n- `ils / elles parlent`\n\n**Lkhbar zwin:** `parle`, `parles`, `parlent` kaytnet9o b nefs tari9a: \"parl\"! Ghir `nous` (\"-on\") w `vous` (\"-é\") li kaytbeddlo.\n\n9bel 7erf sawti `je` katwelli `j'`: `j'habite`, `j'aime`.",
+    "examples": [
+     {
+      "en": "Je travaille à Casablanca.",
+      "da": "Kankhdem f Kaza.",
+      "pron": "je tra-vay a ka-za-blan-ka"
+     },
+     {
+      "en": "Nous mangeons à midi.",
+      "da": "Kanakklo f tnach.",
+      "pron": "nou man-jon a mi-di"
+     },
+     {
+      "en": "Vous parlez arabe ?",
+      "da": "Kathdro l3arbiya?",
+      "pron": "vou par-lé a-rab"
+     },
+     {
+      "en": "Ils regardent la télé.",
+      "da": "Kaytferjo f ttilfaza.",
+      "pron": "il re-gard la té-lé"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Ch7al ssa3a?",
+    "body_da": "- `Quelle heure est-il ?` = Ch7al ssa3a?\n- `Il est sept heures.` = Ssab3a.\n- `Il est sept heures et quart.` = Ssab3a w rbe3.\n- `Il est sept heures et demie.` = Ssab3a w ness.\n- `Il est huit heures moins le quart.` = Ttmenya 9ell rbe3.\n- `Il est midi.` = Tnach dyal nhar. `Il est minuit.` = Tnach dyal lil.\n\nBach t9oli fo9ach katdiri chi 7aja: `à` + ssa3a: `Je mange à une heure.` (kanakol f lwe7da).",
+    "examples": [
+     {
+      "en": "Quelle heure est-il ?",
+      "da": "Ch7al ssa3a?",
+      "pron": "kèl eur è-til"
+     },
+     {
+      "en": "Il est neuf heures et demie.",
+      "da": "Ttes3ud w ness.",
+      "pron": "il è neu veur é de-mi"
+     },
+     {
+      "en": "Je me lève à sept heures.",
+      "da": "Kannod f ssab3a.",
+      "pron": "je me lèv a sè teur"
+     },
+     {
+      "en": "Le bus arrive à midi.",
+      "da": "Ttobis kayousel f tnach.",
+      "pron": "le bus a-riv a mi-di"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Nhari: l'af3al dyal kol nhar",
+    "body_da": "Chi af3al fihom `me` / `se` (bhal \"kanfi9 rassi\"):\n- `je me lève` = kannod men nn3as\n- `je me douche` = kandouch\n- `je m'habille` = kanlbes\n\nW af3al khrin:\n- `je prends le petit-déjeuner` = kanftar\n- `je vais au travail` = kanmchi l lkhedma\n- `je rentre à la maison` = kanrje3 l ddar\n- `je me couche` = kann3es\n\nKelmat mzyanin: `tous les jours` (kol nhar), `le matin` (f sbah), `le soir` (f l3chiya), `d'abord` (lewwel), `puis` / `ensuite` (men ba3d).",
+    "examples": [
+     {
+      "en": "Le matin, je me lève à six heures.",
+      "da": "F sbah, kannod f ssetta.",
+      "pron": "le ma-tan, je me lèv a si zeur"
+     },
+     {
+      "en": "D'abord, je me douche.",
+      "da": "Lewwel, kandouch.",
+      "pron": "da-bor, je me douch"
+     },
+     {
+      "en": "Ensuite, je prends le petit-déjeuner.",
+      "da": "Men ba3d, kanftar.",
+      "pron": "an-swit, je pran le pe-ti dé-jeu-né"
+     },
+     {
+      "en": "Le soir, je me couche à onze heures.",
+      "da": "F l3chiya, kann3es f l7dach.",
+      "pron": "le swar, je me kouch a on-zeur"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "parler",
+      "da": "hder",
+      "emoji": "💬",
+      "pron": "par-lé",
+      "example_en": "Je parle avec ma mère.",
+      "example_da": "Kanhder m3a mmi."
+     },
+     {
+      "en": "manger",
+      "da": "kla",
+      "emoji": "🍽️",
+      "pron": "man-jé",
+      "example_en": "Nous mangeons ensemble.",
+      "example_da": "Kanakklo m3a ba3d."
+     },
+     {
+      "en": "travailler",
+      "da": "khdem",
+      "emoji": "💼",
+      "pron": "tra-va-yé",
+      "example_en": "Tu travailles où ?",
+      "example_da": "Fin katkhdmi?"
+     },
+     {
+      "en": "regarder",
+      "da": "chaf / tferrej",
+      "emoji": "📺",
+      "pron": "re-gar-dé",
+      "example_en": "Je regarde la télé.",
+      "example_da": "Kantferrej f ttilfaza."
+     },
+     {
+      "en": "écouter",
+      "da": "sme3",
+      "emoji": "🎧",
+      "pron": "é-kou-té",
+      "example_en": "J'écoute de la musique.",
+      "example_da": "Kansme3 lmousi9a."
+     },
+     {
+      "en": "se lever",
+      "da": "nad (men nn3as)",
+      "emoji": "⏰",
+      "pron": "se le-vé",
+      "example_en": "Je me lève tôt.",
+      "example_da": "Kannod bekri."
+     },
+     {
+      "en": "se coucher",
+      "da": "n3es",
+      "emoji": "🛏️",
+      "pron": "se kou-ché",
+      "example_en": "Je me couche à minuit.",
+      "example_da": "Kann3es f tnach d lil."
+     },
+     {
+      "en": "le petit-déjeuner",
+      "da": "lftour",
+      "emoji": "🥐",
+      "pron": "le pe-ti dé-jeu-né",
+      "example_en": "Le petit-déjeuner est prêt.",
+      "example_da": "Lftour wajed."
+     },
+     {
+      "en": "le déjeuner",
+      "da": "lghda",
+      "emoji": "🍲",
+      "pron": "le dé-jeu-né",
+      "example_en": "Le déjeuner est à une heure.",
+      "example_da": "Lghda f lwe7da."
+     },
+     {
+      "en": "le dîner",
+      "da": "l3cha",
+      "emoji": "🌙",
+      "pron": "le di-né",
+      "example_en": "On prépare le dîner.",
+      "example_da": "Kanwejjdo l3cha."
+     },
+     {
+      "en": "l'heure",
+      "da": "ssa3a / lwa9t",
+      "emoji": "🕐",
+      "pron": "leur",
+      "example_en": "Quelle heure est-il ?",
+      "example_da": "Ch7al ssa3a?"
+     },
+     {
+      "en": "et demie",
+      "da": "w ness",
+      "emoji": "🕢",
+      "pron": "é de-mi",
+      "example_en": "Il est deux heures et demie.",
+      "example_da": "Jouj w ness."
+     },
+     {
+      "en": "et quart",
+      "da": "w rbe3",
+      "emoji": "🕒",
+      "pron": "é kar",
+      "example_en": "Il est trois heures et quart.",
+      "example_da": "Tlata w rbe3."
+     },
+     {
+      "en": "le matin",
+      "da": "sbah",
+      "emoji": "🌅",
+      "pron": "le ma-tan",
+      "example_en": "Je travaille le matin.",
+      "example_da": "Kankhdem f sbah."
+     },
+     {
+      "en": "le soir",
+      "da": "l3chiya",
+      "emoji": "🌆",
+      "pron": "le swar",
+      "example_en": "Le soir, je lis.",
+      "example_da": "F l3chiya kan9ra."
+     },
+     {
+      "en": "tous les jours",
+      "da": "kol nhar",
+      "emoji": "📆",
+      "pron": "tou lé jour",
+      "example_en": "Je marche tous les jours.",
+      "example_da": "Kantmecha kol nhar."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "Nhar 3adi",
+    "context_da": "Claire katsewwel Nouha 3la nharha.",
+    "lines": [
+     {
+      "speaker": "Claire",
+      "en": "Tu te lèves à quelle heure ?",
+      "da": "Fo9ach katnodi?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Je me lève à six heures et demie.",
+      "da": "Kannod f ssetta w ness."
+     },
+     {
+      "speaker": "Claire",
+      "en": "C'est tôt ! Tu travailles le matin ?",
+      "da": "Bekri! Katkhdmi f sbah?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Oui, je travaille de huit heures à quatre heures.",
+      "da": "Iyeh, kankhdem men ttmenya l rrb3a."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Et tu manges où à midi ?",
+      "da": "W fin katakli f tnach?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Je mange au bureau avec mes collègues.",
+      "da": "Kanakol f lbiro m3a ss7abi f lkhedma."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Et le soir ?",
+      "da": "W f l3chiya?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Le soir, je prépare le dîner et j'étudie le français !",
+      "da": "F l3chiya, kanwejjed l3cha w kanraje3 lfransawiya!"
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "F lfransawiya l7adir (`je parle`) kay3ni jouj 7wayj: \"kanhder\" (dima) w \"kanhder daba\". Ma kaynch \"ing\" bhal lingliziya. Sahla! W 7fdi: `-e`, `-es`, `-ent` kaytnet9o kif kif."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "Khtari: Nous ___ français.",
+    "options": [
+     "parlons",
+     "parle",
+     "parlez",
+     "parlent"
+    ],
+    "answer": 0,
+    "explain_da": "M3a `nous` → `-ons`."
+   },
+   {
+    "type": "mcq",
+    "question_da": "\"Ttmenya w ness\" b lfransawiya?",
+    "options": [
+     "Il est huit heures et demie.",
+     "Il est huit heures et quart.",
+     "Il est huit heures moins le quart.",
+     "Il est demi huit."
+    ],
+    "answer": 0,
+    "explain_da": "`et demie` = w ness."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Il est sept heures et quart.",
+    "question_da": "Sem3i: ch7al ssa3a?",
+    "options": [
+     "7:15",
+     "7:30",
+     "6:45",
+     "7:00"
+    ],
+    "answer": 0,
+    "explain_da": "`et quart` = w rbe3."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Je me couche à onze heures.",
+    "question_da": "Sem3i: chno katdir f l7dach?",
+    "options": [
+     "Kat n3es",
+     "Katnod",
+     "Katftar",
+     "Katmchi l lkhedma"
+    ],
+    "answer": 0,
+    "explain_da": "`je me couche` = kann3es."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli lfi3l m3a lma3na",
+    "pairs": [
+     {
+      "en": "manger",
+      "da": "kla",
+      "emoji": "🍽️"
+     },
+     {
+      "en": "travailler",
+      "da": "khdem",
+      "emoji": "💼"
+     },
+     {
+      "en": "écouter",
+      "da": "sme3",
+      "emoji": "🎧"
+     },
+     {
+      "en": "regarder",
+      "da": "tferrej",
+      "emoji": "📺"
+     },
+     {
+      "en": "se lever",
+      "da": "nad",
+      "emoji": "⏰"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Vous ___ où ?",
+    "options": [
+     "habitez",
+     "habitons",
+     "habite"
+    ],
+    "answer": "habitez",
+    "hint_da": "M3a vous…",
+    "explain_da": "`vous` → `-ez`."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Je mange ___ une heure.",
+    "options": [
+     "à",
+     "en",
+     "de"
+    ],
+    "answer": "à",
+    "hint_da": "F ssa3a…",
+    "explain_da": "`à` + ssa3a."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "« Ils parlent » se prononce comme « il parle ».",
+    "statement_da": "`ils parlent` kat9ra bhal `il parle`.",
+    "answer": true,
+    "explain_da": "Iyeh! `-ent` ma kaytnet9ch."
+   },
+   {
+    "type": "order",
+    "words": [
+     "heure",
+     "Quelle",
+     "est-il",
+     "?"
+    ],
+    "answer": "Quelle heure est-il ?",
+    "da": "Ch7al ssa3a?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "lève",
+     "Je",
+     "six",
+     "à",
+     "me",
+     "heures."
+    ],
+    "answer": "Je me lève à six heures.",
+    "da": "Kannod f ssetta."
+   },
+   {
+    "type": "translate",
+    "da": "Kankhdem kol nhar.",
+    "answers": [
+     "Je travaille tous les jours.",
+     "Tous les jours, je travaille."
+    ],
+    "hint_en": "Je travaille …",
+    "explain_da": "`tous les jours` = kol nhar."
+   },
+   {
+    "type": "translate",
+    "da": "Ch7al ssa3a?",
+    "answers": [
+     "Quelle heure est-il ?",
+     "Il est quelle heure ?"
+    ],
+    "hint_en": "Quelle heure …",
+    "explain_da": "Hadi so2al dyal kol nhar!"
+   },
+   {
+    "type": "dictation",
+    "say_en": "Nous mangeons à midi.",
+    "da": "Kanakklo f tnach.",
+    "explain_da": "`mangeons` b `e` bach `g` yb9a \"j\"."
+   },
+   {
+    "type": "speak",
+    "target_en": "Le matin, je me lève à sept heures.",
+    "da": "F sbah kannod f ssab3a.",
+    "pron": "le ma-tan, je me lèv a sè teur"
+   }
+  ],
+  "reading": {
+   "title_en": "La journée de Nouha",
+   "title_da": "Nhar Nouha",
+   "emoji": "📖",
+   "text_en": "Je me lève tous les jours à six heures et demie. D'abord, je me douche et je m'habille. Ensuite, je prends le petit-déjeuner avec ma mère : du pain, de l'huile d'olive et du thé. À sept heures et quart, je prends le bus. Je travaille dans un bureau de huit heures à quatre heures. À midi, je mange avec mes collègues. Le soir, je prépare le dîner, je regarde la télé et j'étudie le français. Je me couche à onze heures.",
+   "text_da": "Kannod kol nhar f ssetta w ness. Lewwel, kandouch w kanlbes. Men ba3d, kanftar m3a mmi: lkhobz, zzit lbeldiya w atay. F ssab3a w rbe3, kanchedd ttobis. Kankhdem f wa7ed lbiro men ttmenya l rrb3a. F tnach, kanakol m3a ss7abi f lkhedma. F l3chiya, kanwejjed l3cha, kantferrej f ttilfaza w kanraje3 lfransawiya. Kann3es f l7dach.",
+   "glossary": [
+    {
+     "en": "je m'habille",
+     "da": "kanlbes"
+    },
+    {
+     "en": "du pain",
+     "da": "lkhobz"
+    },
+    {
+     "en": "l'huile d'olive",
+     "da": "zzit lbeldiya"
+    },
+    {
+     "en": "je prends le bus",
+     "da": "kanchedd ttobis"
+    },
+    {
+     "en": "un bureau",
+     "da": "biro"
+    },
+    {
+     "en": "mes collègues",
+     "da": "ss7abi f lkhedma"
+    },
+    {
+     "en": "j'étudie",
+     "da": "kanraje3 / kan9ra"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Fo9ach katnod Nouha?",
+     "options": [
+      "6:30",
+      "7:15",
+      "6:00",
+      "8:00"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Nouha prend le petit-déjeuner avec sa mère.",
+     "statement_da": "Nouha katftar m3a mmha.",
+     "answer": true
+    },
+    {
+     "type": "mcq",
+     "question_da": "Fo9ach katchedd ttobis?",
+     "options": [
+      "7:15",
+      "6:30",
+      "8:00",
+      "7:45"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Nouha travaille l'après-midi seulement.",
+     "statement_da": "Nouha katkhdem ghir f la3chiya.",
+     "answer": false,
+     "explain_da": "La, men 8 l 4."
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "Rendez-vous",
+   "emoji": "🎧",
+   "pre_da": "Omar w Leïla kayt9ado bach ytla9aw. Rakkzi 3la ssa3a.",
+   "lines": [
+    {
+     "speaker": "Omar",
+     "en": "Leïla, tu travailles demain ?",
+     "da": "Leïla, katkhdmi ghedda?"
+    },
+    {
+     "speaker": "Leïla",
+     "en": "Oui, je travaille jusqu'à cinq heures.",
+     "da": "Iyeh, kankhdem 7ta l lkhamsa."
+    },
+    {
+     "speaker": "Omar",
+     "en": "On mange ensemble le soir ?",
+     "da": "Nakklo m3a ba3d f l3chiya?"
+    },
+    {
+     "speaker": "Leïla",
+     "en": "D'accord ! À quelle heure ?",
+     "da": "Wakha! Fo9ach?"
+    },
+    {
+     "speaker": "Omar",
+     "en": "À sept heures et demie, au café de la gare.",
+     "da": "F ssab3a w ness, f l9ahwa dyal lgar."
+    },
+    {
+     "speaker": "Leïla",
+     "en": "Parfait. À demain !",
+     "da": "Mzyan. Nchoufouk ghedda!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "7ta fo9ach katkhdem Leïla?",
+     "options": [
+      "5:00",
+      "7:30",
+      "4:00",
+      "6:00"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "À sept heures et demie.",
+     "question_da": "Sem3i: fo9ach ytla9aw?",
+     "options": [
+      "7:30",
+      "7:15",
+      "6:30",
+      "7:45"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Ils se retrouvent au café de la gare.",
+     "statement_da": "Ghadi ytla9aw f l9ahwa dyal lgar.",
+     "answer": true
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Ils mangent ensemble le matin.",
+     "statement_da": "Ghadi yakklo f sbah.",
+     "answer": false,
+     "explain_da": "La, `le soir` = f l3chiya."
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "Quelle heure est-il ?",
+     "da": "Ch7al ssa3a?",
+     "pron": "kèl eur è-til"
+    },
+    {
+     "target_en": "Il est huit heures et demie.",
+     "da": "Ttmenya w ness.",
+     "pron": "il è ui teur é de-mi"
+    },
+    {
+     "target_en": "Je travaille tous les jours.",
+     "da": "Kankhdem kol nhar.",
+     "pron": "je tra-vay tou lé jour"
+    },
+    {
+     "target_en": "Nous mangeons à midi.",
+     "da": "Kanakklo f tnach.",
+     "pron": "nou man-jon a mi-di"
+    },
+    {
+     "target_en": "Le soir, je regarde la télé.",
+     "da": "F l3chiya kantferrej f ttilfaza.",
+     "pron": "le swar, je re-gard la té-lé"
+    }
+   ],
+   "roleplay": {
+    "title_da": "7ki 3la nharek",
+    "context_da": "Sa7btek katsewlek 3la nharek. Jawbi b ssa3at dyalek.",
+    "turns": [
+     {
+      "bot_en": "Tu te lèves à quelle heure ?",
+      "bot_da": "Fo9ach katnodi?",
+      "expect_keywords": [
+       "je me lève",
+       "heures",
+       "heure"
+      ],
+      "sample_en": "Je me lève à sept heures."
+     },
+     {
+      "bot_en": "Tu travailles ?",
+      "bot_da": "Katkhdmi?",
+      "expect_keywords": [
+       "oui",
+       "non",
+       "je travaille",
+       "travaille"
+      ],
+      "sample_en": "Oui, je travaille de huit heures à quatre heures."
+     },
+     {
+      "bot_en": "Qu'est-ce que tu fais le soir ?",
+      "bot_da": "Chno katdiri f l3chiya?",
+      "expect_keywords": [
+       "je regarde",
+       "je prépare",
+       "je mange",
+       "j'étudie",
+       "j'écoute",
+       "le soir"
+      ],
+      "sample_en": "Le soir, je prépare le dîner et je regarde la télé."
+     },
+     {
+      "bot_en": "Et tu te couches à quelle heure ?",
+      "bot_da": "W fo9ach katn3si?",
+      "expect_keywords": [
+       "je me couche",
+       "heures",
+       "minuit"
+      ],
+      "sample_en": "Je me couche à onze heures."
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "Nhari",
+   "prompt_da": "Ktbi 5-6 jomal 3la nhar 3adi dyalek m3a ssa3at. Sta3mli `d'abord`, `ensuite`, `le soir`.",
+   "helper_en": [
+    "Je me lève à …",
+    "D'abord, je …",
+    "Ensuite, je …",
+    "À midi, je mange …",
+    "Le soir, je …"
+   ],
+   "min_words": 30,
+   "keywords": [
+    "je me lève",
+    "heures",
+    "le soir"
+   ],
+   "model_en": "Je me lève à six heures et demie. D'abord, je me douche. Ensuite, je prends le petit-déjeuner avec ma famille. Je travaille de huit heures à quatre heures. À midi, je mange au bureau. Le soir, je regarde la télé et je me couche à onze heures."
+  }
+ },
+ {
+  "id": "l08",
+  "order": 8,
+  "level": "A1.2",
+  "emoji": "👩‍💼",
+  "title_en": "Il travaille, elle étudie : la négation",
+  "title_da": "Howa kaykhdem, hiya kat9ra: nnafy",
+  "goals_da": [
+   "Ghadi t9edri tnfi b `ne… pas`",
+   "Ghadi t7ki 3la l3adat dyal nnas",
+   "Ghadi tsta3mli `toujours`, `souvent`, `parfois`, `jamais`"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "Nnafy: ne… pas",
+    "body_da": "Bach tnfi f lfransawiya, kandiro jouj kelmat **dayrin b lfi3l**: `ne` 9bel w `pas` men ba3d. Bhal darija: \"**ma**-kankhdem-**ch**\"!\n\n- `Je travaille.` → `Je ne travaille pas.` (makankhdemch)\n- `Elle mange.` → `Elle ne mange pas.`\n\n9bel 7erf sawti `ne` katwelli `n'`: `Je n'aime pas` (makanbghich), `Il n'habite pas ici`.\n\nF lhadra dyal kol nhar, les Français ghaliban kaymes7o `ne`: `Je travaille pas.` Walakin f lktaba khass `ne`.",
+    "examples": [
+     {
+      "en": "Je ne travaille pas le dimanche.",
+      "da": "Makankhdemch nhar l7ed.",
+      "pron": "je ne tra-vay pa le di-manch"
+     },
+     {
+      "en": "Elle ne parle pas anglais.",
+      "da": "Matathderch lingliziya.",
+      "pron": "èl ne parl pa zan-glè"
+     },
+     {
+      "en": "Nous n'habitons pas à Rabat.",
+      "da": "Ma saaknin ch f Rbat.",
+      "pron": "nou na-bi-ton pa a ra-ba"
+     },
+     {
+      "en": "Je n'aime pas le café.",
+      "da": "Makanbghich lka7wa.",
+      "pron": "je nèm pa le ka-fé"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Ch7al men merra? toujours, souvent…",
+    "body_da": "Had lkelmat katbyen ch7al men merra katdiri chi 7aja. Katji **men ba3d lfi3l**:\n\n- `toujours` = dima (100%)\n- `souvent` = bzzaf d lmerrat\n- `parfois` = chi merrat\n- `rarement` = 9lil\n- `ne… jamais` = 3emmer (0%) — `Je ne mange jamais de viande.` (3emmerni kanakol lle7m)\n\nSo2al: `Tu vas souvent au hammam ?` (katmchi bzzaf l 7mmam?). Jawab: `Une fois par semaine.` (merra f ssimana).",
+    "examples": [
+     {
+      "en": "Je bois toujours du thé le matin.",
+      "da": "Dima kanchrob atay f sbah.",
+      "pron": "je bwa tou-jour du té le ma-tan"
+     },
+     {
+      "en": "Il va souvent au café.",
+      "da": "Bzzaf d lmerrat kaymchi l l9ahwa.",
+      "pron": "il va sou-van o ka-fé"
+     },
+     {
+      "en": "Parfois, je cuisine.",
+      "da": "Chi merrat kanteyyeb.",
+      "pron": "par-fwa, je kwi-zin"
+     },
+     {
+      "en": "Elle ne fume jamais.",
+      "da": "3emmerha ma katkmi.",
+      "pron": "èl ne fum ja-mè"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Il / elle / ils: l'af3al m3a nnas",
+    "body_da": "M3a `il` / `elle` lfi3l b `-er` kayslal b `-e`: `il travaille`, `elle étudie`. M3a `ils` / `elles` b `-ent`: `ils travaillent` (walakin kat9ra bhal \"il travaill\").\n\nChi af3al mohimmin machi b `-er`:\n- `faire` (dar): `je fais`, `il fait`, `ils font`\n- `aller` (mcha): `je vais`, `il va`, `ils vont`\n- `boire` (chrob): `je bois`, `il boit`\n\nSo2al 3la lkhedma: `Qu'est-ce que tu fais dans la vie ?` (chno katkhdmi?).",
+    "examples": [
+     {
+      "en": "Mon frère travaille dans une banque.",
+      "da": "Khouya kaykhdem f banka.",
+      "pron": "mon frèr tra-vay dan zun bank"
+     },
+     {
+      "en": "Ma sœur étudie à l'université.",
+      "da": "Khti kat9ra f ljami3a.",
+      "pron": "ma seur é-tu-di a lu-ni-vèr-si-té"
+     },
+     {
+      "en": "Ils font du sport le samedi.",
+      "da": "Kaydiro rriyada nhar ssebt.",
+      "pron": "il fon du spor le sam-di"
+     },
+     {
+      "en": "Qu'est-ce que tu fais dans la vie ?",
+      "da": "Chno katkhdmi?",
+      "pron": "kès-ke tu fè dan la vi"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "toujours",
+      "da": "dima",
+      "emoji": "💯",
+      "pron": "tou-jour",
+      "example_en": "Il est toujours en retard.",
+      "example_da": "Dima m3ettel."
+     },
+     {
+      "en": "souvent",
+      "da": "bzzaf d lmerrat",
+      "emoji": "🔁",
+      "pron": "sou-van",
+      "example_en": "Je vais souvent chez ma tante.",
+      "example_da": "Bzzaf d lmerrat kanmchi 3nd khalti."
+     },
+     {
+      "en": "parfois",
+      "da": "chi merrat",
+      "emoji": "🎲",
+      "pron": "par-fwa",
+      "example_en": "Parfois, il pleut.",
+      "example_da": "Chi merrat katchta."
+     },
+     {
+      "en": "jamais",
+      "da": "3emmer / walou",
+      "emoji": "🚫",
+      "pron": "ja-mè",
+      "example_en": "Je ne fume jamais.",
+      "example_da": "3emmerni ma kankmi."
+     },
+     {
+      "en": "étudier",
+      "da": "9ra / raje3",
+      "emoji": "📚",
+      "pron": "é-tu-dyé",
+      "example_en": "Elle étudie la médecine.",
+      "example_da": "Kat9ra ttib."
+     },
+     {
+      "en": "cuisiner",
+      "da": "teyyeb",
+      "emoji": "🍳",
+      "pron": "kwi-zi-né",
+      "example_en": "Ma mère cuisine très bien.",
+      "example_da": "Mmi katteyyeb mzyan bzzaf."
+     },
+     {
+      "en": "faire",
+      "da": "dar",
+      "emoji": "🛠️",
+      "pron": "fèr",
+      "example_en": "Qu'est-ce que tu fais ?",
+      "example_da": "Chno katdiri?"
+     },
+     {
+      "en": "aller",
+      "da": "mcha",
+      "emoji": "🚶‍♀️",
+      "pron": "a-lé",
+      "example_en": "Je vais au travail.",
+      "example_da": "Kanmchi l lkhedma."
+     },
+     {
+      "en": "boire",
+      "da": "chrob",
+      "emoji": "🥤",
+      "pron": "bwar",
+      "example_en": "Il boit de l'eau.",
+      "example_da": "Kaychrob lma."
+     },
+     {
+      "en": "un médecin",
+      "da": "tbib",
+      "emoji": "🩺",
+      "pron": "an mé-de-san",
+      "example_en": "Mon oncle est médecin.",
+      "example_da": "3emmi tbib."
+     },
+     {
+      "en": "un infirmier / une infirmière",
+      "da": "fermli / fermliya",
+      "emoji": "💉",
+      "pron": "an-fir-myé / an-fir-myèr",
+      "example_en": "Elle est infirmière.",
+      "example_da": "Hiya fermliya."
+     },
+     {
+      "en": "un vendeur / une vendeuse",
+      "da": "biya3 / biya3a",
+      "emoji": "🛒",
+      "pron": "van-deur / van-deuz",
+      "example_en": "Il est vendeur au souk.",
+      "example_da": "Howa biya3 f ssou9."
+     },
+     {
+      "en": "un étudiant / une étudiante",
+      "da": "talib / taliba",
+      "emoji": "🎓",
+      "pron": "é-tu-dyan / é-tu-dyant",
+      "example_en": "Je suis étudiante.",
+      "example_da": "Ana taliba."
+     },
+     {
+      "en": "une fois par semaine",
+      "da": "merra f ssimana",
+      "emoji": "📅",
+      "pron": "un fwa par se-mèn",
+      "example_en": "Je vais au hammam une fois par semaine.",
+      "example_da": "Kanmchi l 7mmam merra f ssimana."
+     },
+     {
+      "en": "le week-end",
+      "da": "lwikand / akhir ssimana",
+      "emoji": "🏖️",
+      "pron": "le wi-kènd",
+      "example_en": "Le week-end, je ne travaille pas.",
+      "example_da": "F lwikand makankhdemch."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "L3a2ila dyal Claire",
+    "context_da": "Nouha katsewwel Claire 3la khedmat l3a2ila dyalha.",
+    "lines": [
+     {
+      "speaker": "Nouha",
+      "en": "Qu'est-ce qu'il fait, ton frère ?",
+      "da": "Chno kaykhdem khouk?"
+     },
+     {
+      "speaker": "Claire",
+      "en": "Il est infirmier. Il travaille la nuit.",
+      "da": "Howa fermli. Kaykhdem f lil."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Il dort le jour, alors ?",
+      "da": "Kayn3es f nhar, ya3ni?"
+     },
+     {
+      "speaker": "Claire",
+      "en": "Oui, et il ne sort jamais le matin !",
+      "da": "Iyeh, w 3emmro ma kaykhrej f sbah!"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Et ta sœur ?",
+      "da": "W khtek?"
+     },
+     {
+      "speaker": "Claire",
+      "en": "Elle est étudiante. Elle étudie l'informatique.",
+      "da": "Hiya taliba. Kat9ra l'informatique."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Elle travaille aussi ?",
+      "da": "Katkhdem 7ta hiya?"
+     },
+     {
+      "speaker": "Claire",
+      "en": "Non, elle ne travaille pas. Mais parfois, elle donne des cours d'anglais.",
+      "da": "La, matatkhdemch. Walakin chi merrat kat3ti drous dyal lingliziya."
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "3a9li 3la \"ma…ch\" f darija: `ne… pas` khdma bnefs tari9a, kaydouro b lfi3l. W m3a `jamais` ma kanzidouch `pas`: `Je ne mange jamais de poisson.` (machi \"ne pas jamais\")."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "Achmen jomla s7i7a?",
+    "options": [
+     "Je ne travaille pas.",
+     "Je travaille ne pas.",
+     "Je pas travaille.",
+     "Ne je travaille pas."
+    ],
+    "answer": 0,
+    "explain_da": "`ne` + lfi3l + `pas`."
+   },
+   {
+    "type": "mcq",
+    "question_da": "\"Chi merrat\" b lfransawiya?",
+    "options": [
+     "parfois",
+     "toujours",
+     "jamais",
+     "souvent"
+    ],
+    "answer": 0,
+    "explain_da": "`parfois` = chi merrat."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Elle ne boit jamais de café.",
+    "question_da": "Sem3i: wach katchrob lka7wa?",
+    "options": [
+     "3emmerha",
+     "Dima",
+     "Chi merrat",
+     "Bzzaf"
+    ],
+    "answer": 0,
+    "explain_da": "`ne… jamais` = 3emmer."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Mon frère travaille dans une banque.",
+    "question_da": "Sem3i: fin kaykhdem khouha?",
+    "options": [
+     "F lbanka",
+     "F sbitar",
+     "F lmedrasa",
+     "F ssou9"
+    ],
+    "answer": 0,
+    "explain_da": "`une banque` = banka."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli lkelma m3a lma3na",
+    "pairs": [
+     {
+      "en": "toujours",
+      "da": "dima"
+     },
+     {
+      "en": "souvent",
+      "da": "bzzaf d lmerrat"
+     },
+     {
+      "en": "parfois",
+      "da": "chi merrat"
+     },
+     {
+      "en": "jamais",
+      "da": "3emmer"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Ils ___ au marché le samedi.",
+    "options": [
+     "vont",
+     "va",
+     "vais"
+    ],
+    "answer": "vont",
+    "hint_da": "Houma kaymchiw…",
+    "explain_da": "`ils vont` = houma kaymchiw."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Je n'aime ___ le poisson.",
+    "options": [
+     "pas",
+     "ne",
+     "jamais pas"
+    ],
+    "answer": "pas",
+    "hint_da": "ma…ch",
+    "explain_da": "`n'aime pas` = makanbghich."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "On dit « Je ne mange pas jamais ».",
+    "statement_da": "Kan9oulo `je ne mange pas jamais`.",
+    "answer": false,
+    "explain_da": "La! `Je ne mange jamais` bla `pas`."
+   },
+   {
+    "type": "order",
+    "words": [
+     "pas.",
+     "ne",
+     "Elle",
+     "travaille"
+    ],
+    "answer": "Elle ne travaille pas.",
+    "da": "Matatkhdemch."
+   },
+   {
+    "type": "order",
+    "words": [
+     "au",
+     "souvent",
+     "Il",
+     "café.",
+     "va"
+    ],
+    "answer": "Il va souvent au café.",
+    "da": "Bzzaf d lmerrat kaymchi l l9ahwa."
+   },
+   {
+    "type": "translate",
+    "da": "Makanbghich lka7wa.",
+    "answers": [
+     "Je n'aime pas le café.",
+     "J'aime pas le café."
+    ],
+    "hint_en": "Je n'aime pas …",
+    "explain_da": "9bel `aime` → `n'`."
+   },
+   {
+    "type": "translate",
+    "da": "Khti taliba.",
+    "answers": [
+     "Ma sœur est étudiante.",
+     "Ma soeur est étudiante."
+    ],
+    "hint_en": "Ma sœur est …",
+    "explain_da": "Mra → `étudiante`."
+   },
+   {
+    "type": "dictation",
+    "say_en": "Je ne travaille pas le dimanche.",
+    "da": "Makankhdemch nhar l7ed.",
+    "explain_da": "`dimanche` = l7ed."
+   },
+   {
+    "type": "speak",
+    "target_en": "Je vais souvent chez ma mère.",
+    "da": "Bzzaf d lmerrat kanmchi 3nd mmi.",
+    "pron": "je vè sou-van ché ma mèr"
+   }
+  ],
+  "reading": {
+   "title_en": "La famille Alaoui",
+   "title_da": "L3a2ila Alaoui",
+   "emoji": "📖",
+   "text_en": "Le père de Nouha est chauffeur de taxi. Il travaille beaucoup, du lundi au samedi. Il ne travaille jamais le dimanche. La mère de Nouha ne travaille pas, mais elle cuisine toujours pour toute la famille. Youssef, le frère de Nouha, est étudiant à l'université de Casablanca. Il étudie l'économie. Le soir, il joue souvent au football avec ses amis. Kenza, la petite sœur, va au lycée. Elle n'aime pas les maths, mais elle adore le français !",
+   "text_da": "Bba Nouha chifour d taxi. Kaykhdem bzzaf, men letnin l ssebt. 3emmro ma kaykhdem nhar l7ed. Mmha matatkhdemch, walakin dima katteyyeb l l3a2ila kamla. Youssef, khou Nouha, talib f ljami3a dyal Kaza. Kay9ra l'économie. F l3chiya, bzzaf d lmerrat kayl3eb lkoura m3a s7abo. Kenza, lokht sghira, katmchi l lycée. Matatbghich lmaths, walakin katmout 3la lfransawiya!",
+   "glossary": [
+    {
+     "en": "chauffeur de taxi",
+     "da": "chifour d taxi"
+    },
+    {
+     "en": "du lundi au samedi",
+     "da": "men letnin l ssebt"
+    },
+    {
+     "en": "il joue au football",
+     "da": "kayl3eb lkoura"
+    },
+    {
+     "en": "ses amis",
+     "da": "s7abo"
+    },
+    {
+     "en": "le lycée",
+     "da": "ttanawi"
+    },
+    {
+     "en": "elle adore",
+     "da": "katmout 3la / katbghi bzzaf"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Chno kaykhdem bba Nouha?",
+     "options": [
+      "Chifour d taxi",
+      "Tbib",
+      "Oustad",
+      "Biya3"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Le père travaille le dimanche.",
+     "statement_da": "Lab kaykhdem nhar l7ed.",
+     "answer": false,
+     "explain_da": "La, `jamais le dimanche`."
+    },
+    {
+     "type": "mcq",
+     "question_da": "Chno kay9ra Youssef?",
+     "options": [
+      "L'économie",
+      "Ttib",
+      "Lfransawiya",
+      "Lmaths"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Kenza adore le français.",
+     "statement_da": "Kenza katbghi lfransawiya bzzaf.",
+     "answer": true
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "Chno katkhdem?",
+   "emoji": "🎧",
+   "pre_da": "Nouha katla9a Karim f 3ers. Sem3i: chno kaykhdem, w wach kaykhdem f lwikand?",
+   "lines": [
+    {
+     "speaker": "Nouha",
+     "en": "Qu'est-ce que tu fais dans la vie, Karim ?",
+     "da": "Chno katkhdem, Karim?"
+    },
+    {
+     "speaker": "Karim",
+     "en": "Je suis cuisinier dans un hôtel à Agadir.",
+     "da": "Ana tabbakh f lotil f Agadir."
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Tu travailles le week-end ?",
+     "da": "Katkhdem f lwikand?"
+    },
+    {
+     "speaker": "Karim",
+     "en": "Oui, toujours. Mais je ne travaille pas le lundi.",
+     "da": "Iyeh, dima. Walakin makankhdemch nhar letnin."
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Et tu cuisines à la maison aussi ?",
+     "da": "W katteyyeb 7ta f ddar?"
+    },
+    {
+     "speaker": "Karim",
+     "en": "Non, jamais ! À la maison, c'est ma femme qui cuisine.",
+     "da": "La, 3emmer! F ddar, mrati hiya li katteyyeb."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Chno kaykhdem Karim?",
+     "options": [
+      "Tabbakh",
+      "Tbib",
+      "Chifour",
+      "Fermli"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Karim travaille à Agadir.",
+     "statement_da": "Karim kaykhdem f Agadir.",
+     "answer": true
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "Je ne travaille pas le lundi.",
+     "question_da": "Sem3i: achmen nhar ma kaykhdemch?",
+     "options": [
+      "Letnin",
+      "L7ed",
+      "Ssebt",
+      "Jem3a"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Karim cuisine souvent à la maison.",
+     "statement_da": "Karim bzzaf d lmerrat kayteyyeb f ddar.",
+     "answer": false,
+     "explain_da": "La, `jamais`!"
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "Je ne travaille pas le dimanche.",
+     "da": "Makankhdemch nhar l7ed.",
+     "pron": "je ne tra-vay pa le di-manch"
+    },
+    {
+     "target_en": "Elle étudie à l'université.",
+     "da": "Kat9ra f ljami3a.",
+     "pron": "èl é-tu-di a lu-ni-vèr-si-té"
+    },
+    {
+     "target_en": "Je bois toujours du thé.",
+     "da": "Dima kanchrob atay.",
+     "pron": "je bwa tou-jour du té"
+    },
+    {
+     "target_en": "Il ne fume jamais.",
+     "da": "3emmro ma kaykmi.",
+     "pron": "il ne fum ja-mè"
+    },
+    {
+     "target_en": "Qu'est-ce que tu fais dans la vie ?",
+     "da": "Chno katkhdmi?",
+     "pron": "kès-ke tu fè dan la vi"
+    }
+   ],
+   "roleplay": {
+    "title_da": "L3adat dyalek",
+    "context_da": "Wa7ed s7afi kaysewlek 3la l3adat dyalek. Jawbi b `toujours`, `souvent`, `parfois`, `jamais`.",
+    "turns": [
+     {
+      "bot_en": "Qu'est-ce que vous faites dans la vie ?",
+      "bot_da": "Chno katkhdmi?",
+      "expect_keywords": [
+       "je suis",
+       "je travaille",
+       "je ne travaille pas",
+       "étudiante"
+      ],
+      "sample_en": "Je travaille dans un bureau."
+     },
+     {
+      "bot_en": "Vous buvez souvent du café ?",
+      "bot_da": "Bzzaf d lmerrat katchrbi lka7wa?",
+      "expect_keywords": [
+       "souvent",
+       "jamais",
+       "parfois",
+       "toujours",
+       "je bois",
+       "je ne bois"
+      ],
+      "sample_en": "Non, je ne bois jamais de café. Je bois du thé."
+     },
+     {
+      "bot_en": "Vous travaillez le dimanche ?",
+      "bot_da": "Katkhdmi nhar l7ed?",
+      "expect_keywords": [
+       "non",
+       "oui",
+       "ne travaille pas",
+       "je travaille"
+      ],
+      "sample_en": "Non, je ne travaille pas le dimanche."
+     },
+     {
+      "bot_en": "Vous cuisinez à la maison ?",
+      "bot_da": "Katteyybi f ddar?",
+      "expect_keywords": [
+       "oui",
+       "parfois",
+       "souvent",
+       "toujours",
+       "je cuisine"
+      ],
+      "sample_en": "Oui, je cuisine souvent le soir."
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "L3a2ila w lkhedma",
+   "prompt_da": "Ktbi 3la jouj wla tlata dyal nnas f l3a2ila dyalek: chno kaykhdmo, w chno kaydiro / ma kaydirouch.",
+   "helper_en": [
+    "Mon père est …",
+    "Il travaille …",
+    "Ma sœur ne travaille pas.",
+    "Elle va souvent …",
+    "Il ne … jamais …"
+   ],
+   "min_words": 25,
+   "keywords": [
+    "travaille",
+    "ne",
+    "pas"
+   ],
+   "model_en": "Mon père est chauffeur de taxi. Il travaille beaucoup, mais il ne travaille pas le dimanche. Ma sœur est étudiante. Elle étudie le droit. Elle va souvent à la bibliothèque. Ma mère ne travaille pas, mais elle cuisine toujours très bien."
+  }
+ }
+]

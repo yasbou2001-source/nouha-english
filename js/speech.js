@@ -4,12 +4,12 @@ const Speech = (() => {
   const synth = window.speechSynthesis || null;
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
   let voices = [], chosen = null, speakId = 0;
-  const PREF = [/Google US English/i, /Microsoft (Aria|Jenny|Michelle|Emma|Ava|Ana)/i, /Microsoft Zira/i, /Google UK English Female/i, /Samantha/i, /Microsoft (Libby|Sonia|Hazel)/i];
+  const PREF = COURSE.id === 'fr' ? [/Google fran/i, /Microsoft (Denise|Vivienne|Eloise|Julie|Hortense|Brigitte)/i, /Amelie|Thomas|Audrey/i] : [/Google US English/i, /Microsoft (Aria|Jenny|Michelle|Emma|Ava|Ana)/i, /Microsoft Zira/i, /Google UK English Female/i, /Samantha/i, /Microsoft (Libby|Sonia|Hazel)/i];
 
   function loadVoices() {
     if (!synth) return;
     const all = synth.getVoices();
-    voices = all.filter(v => /^en[-_]/i.test(v.lang) || /^en$/i.test(v.lang));
+    const lg = new RegExp(`^${COURSE.id}([-_]|$)`, 'i'); voices = all.filter(v => lg.test(v.lang));
     if (!voices.length) voices = all;
     pickVoice();
   }
@@ -19,11 +19,11 @@ const Speech = (() => {
     if (!chosen) {
       for (const re of PREF) { const v = voices.find(v => re.test(v.name)); if (v) { chosen = v; break; } }
     }
-    if (!chosen) chosen = voices.find(v => /en-US/i.test(v.lang)) || voices.find(v => /en-GB/i.test(v.lang)) || voices[0] || null;
+    if (!chosen) chosen = voices.find(v => v.lang.replace('_', '-').toLowerCase() === COURSE.bcp.toLowerCase()) || voices[0] || null;
   }
   function altVoice() {
     const others = voices.filter(v => v !== chosen);
-    return others.find(v => /David|Guy|Mark|George|Ryan|Christopher|Eric|Brian|Daniel|Thomas|Male/i.test(v.name)) || others.find(v => /Google UK English Male/i.test(v.name)) || others[0] || chosen;
+    return others.find(v => /David|Guy|Mark|George|Ryan|Christopher|Eric|Brian|Daniel|Thomas|Henri|Paul|Claude|Remy|Male/i.test(v.name)) || others.find(v => /Google UK English Male/i.test(v.name)) || others[0] || chosen;
   }
   function ttsText(text) {
     // "N-O-U-H-A" → "N, O, U, H, A" so voices spell the letters instead of guessing a word
@@ -44,7 +44,7 @@ const Speech = (() => {
           if (id !== speakId) return resolve(false);
           if (i >= parts.length) return resolve(true);
           const u = new SpeechSynthesisUtterance(parts[i++]);
-          u.lang = (voice && voice.lang) || 'en-US'; if (voice) u.voice = voice;
+          u.lang = (voice && voice.lang) || COURSE.bcp; if (voice) u.voice = voice;
           u.rate = rate; u.pitch = 1;
           u.onend = () => setTimeout(next, 80);
           u.onerror = (e) => { if (e.error === 'interrupted' || e.error === 'canceled') return resolve(false); next(); };
@@ -74,7 +74,7 @@ const Speech = (() => {
     if (!SR) { h.onError && h.onError('unsupported'); return null; }
     stop();
     const rec = new SR();
-    rec.lang = h.lang || 'en-US'; rec.interimResults = true; rec.maxAlternatives = 5; rec.continuous = false;
+    rec.lang = h.lang || COURSE.bcp; rec.interimResults = true; rec.maxAlternatives = 5; rec.continuous = false;
     let gotFinal = false;
     rec.onresult = (e) => {
       let interim = '';

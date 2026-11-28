@@ -1,0 +1,1392 @@
+[
+ {
+  "id": "l05",
+  "order": 5,
+  "level": "A1.1",
+  "emoji": "🔢",
+  "title_en": "Les nombres 20–100, l'âge et les prix",
+  "title_da": "L'ar9am 20–100, l3mer w taman",
+  "goals_da": [
+   "Ghadi t3erfi l'ar9am men 20 l 100",
+   "Ghadi t9edri t9oli ch7al f 3emrek",
+   "Ghadi t9edri tsewwli 3la taman w tfhmi ljawab",
+   "Ghadi t9edri t9oli nnemra dyal ttilifoun"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "L'ar9am 20–69",
+    "body_da": "L3echrat:\n- 20 `vingt`, 30 `trente`, 40 `quarante`, 50 `cinquante`, 60 `soixante`\n\nMen ba3d kanzido ra9m b `-`: `vingt-deux` (22), `trente-cinq` (35).\nM3a 1 kan9oulo `et un`: `vingt et un` (21), `trente et un` (31).\n\nSahla bhal darija: \"3echrin w wa7ed\" = `vingt et un`!",
+    "examples": [
+     {
+      "en": "Vingt et un.",
+      "da": "Wa7ed w 3echrin (21).",
+      "pron": "van té an"
+     },
+     {
+      "en": "Trente-cinq.",
+      "da": "Khamsa w tlatin (35).",
+      "pron": "trant-sank"
+     },
+     {
+      "en": "Quarante-huit.",
+      "da": "Tmenya w rb3in (48).",
+      "pron": "ka-rant-uit"
+     },
+     {
+      "en": "Soixante-deux.",
+      "da": "Jouj w settin (62).",
+      "pron": "swa-sant-deu"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "L'ar9am 70–100 (chwiya ghrib!)",
+    "body_da": "Hna lfransawiya kat7seb b tari9a ghriba:\n\n- 70 = `soixante-dix` (60 + 10)\n- 75 = `soixante-quinze` (60 + 15)\n- 80 = `quatre-vingts` (4 × 20)\n- 85 = `quatre-vingt-cinq` (4 × 20 + 5)\n- 90 = `quatre-vingt-dix` (4 × 20 + 10)\n- 99 = `quatre-vingt-dix-neuf`\n- 100 = `cent`\n\nMa tkhafich: 7sbi bhal l7sab. F Beljika w Swisra kay9oulo `septante` (70) w `nonante` (90) — sahlin kter!",
+    "examples": [
+     {
+      "en": "Soixante-dix.",
+      "da": "Sb3in (70).",
+      "pron": "swa-sant-dis"
+     },
+     {
+      "en": "Quatre-vingts.",
+      "da": "Tmanin (80).",
+      "pron": "ka-tre-van"
+     },
+     {
+      "en": "Quatre-vingt-dix.",
+      "da": "Ts3in (90).",
+      "pron": "ka-tre-van-dis"
+     },
+     {
+      "en": "Cent dirhams.",
+      "da": "Miya derham.",
+      "pron": "san dir-am"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "L3mer w taman",
+    "body_da": "**L3mer:** f lfransawiya kansta3mlo `avoir` (3nd), machi `être`!\n- `Tu as quel âge ?` = Ch7al f 3emrek?\n- `J'ai trente ans.` = 3ndi tlatin 3am. (7arfiyan: 3ndi 30 3am)\n\n**Taman:**\n- `C'est combien ?` / `Ça coûte combien ?` = Ch7al taman?\n- `Ça coûte quarante dirhams.` = Taman rb3in derham.\n\nTtilifoun kaytgal jouj b jouj: `06 12 45 78 90` = `zéro six, douze, quarante-cinq, soixante-dix-huit, quatre-vingt-dix`.",
+    "examples": [
+     {
+      "en": "Tu as quel âge ?",
+      "da": "Ch7al f 3emrek?",
+      "pron": "tu a kèl aj"
+     },
+     {
+      "en": "J'ai trente-deux ans.",
+      "da": "3ndi tnin w tlatin 3am.",
+      "pron": "jé trant-deu zan"
+     },
+     {
+      "en": "C'est combien ?",
+      "da": "Ch7al?",
+      "pron": "sè kom-byan"
+     },
+     {
+      "en": "Ça coûte cinquante dirhams.",
+      "da": "Taman khamsin derham.",
+      "pron": "sa kout san-kant dir-am"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "trente",
+      "da": "tlatin",
+      "emoji": "3️⃣",
+      "pron": "trant",
+      "example_en": "J'ai trente ans.",
+      "example_da": "3ndi tlatin 3am."
+     },
+     {
+      "en": "quarante",
+      "da": "rb3in",
+      "emoji": "4️⃣",
+      "pron": "ka-rant",
+      "example_en": "Quarante dirhams.",
+      "example_da": "Rb3in derham."
+     },
+     {
+      "en": "cinquante",
+      "da": "khamsin",
+      "emoji": "5️⃣",
+      "pron": "san-kant",
+      "example_en": "Mon père a cinquante ans.",
+      "example_da": "Bba 3ndo khamsin 3am."
+     },
+     {
+      "en": "soixante",
+      "da": "settin",
+      "emoji": "6️⃣",
+      "pron": "swa-sant",
+      "example_en": "Une heure, c'est soixante minutes.",
+      "example_da": "Sa3a hiya settin d9i9a."
+     },
+     {
+      "en": "soixante-dix",
+      "da": "sb3in",
+      "emoji": "7️⃣",
+      "pron": "swa-sant-dis",
+      "example_en": "Ma grand-mère a soixante-dix ans.",
+      "example_da": "Jeddati 3ndha sb3in 3am."
+     },
+     {
+      "en": "quatre-vingts",
+      "da": "tmanin",
+      "emoji": "8️⃣",
+      "pron": "ka-tre-van",
+      "example_en": "Quatre-vingts euros.",
+      "example_da": "Tmanin euro."
+     },
+     {
+      "en": "quatre-vingt-dix",
+      "da": "ts3in",
+      "emoji": "9️⃣",
+      "pron": "ka-tre-van-dis",
+      "example_en": "Page quatre-vingt-dix.",
+      "example_da": "Ssaf7a ts3in."
+     },
+     {
+      "en": "cent",
+      "da": "miya",
+      "emoji": "💯",
+      "pron": "san",
+      "example_en": "Cent dirhams, s'il vous plaît.",
+      "example_da": "Miya derham, 3afak."
+     },
+     {
+      "en": "l'âge",
+      "da": "l3mer",
+      "emoji": "🎂",
+      "pron": "laj",
+      "example_en": "Quel âge a ton fils ?",
+      "example_da": "Ch7al f 3mer weldek?"
+     },
+     {
+      "en": "un an",
+      "da": "3am / sana",
+      "emoji": "📅",
+      "pron": "an nan",
+      "example_en": "Il a un an.",
+      "example_da": "3ndo 3am."
+     },
+     {
+      "en": "le prix",
+      "da": "taman",
+      "emoji": "🏷️",
+      "pron": "le pri",
+      "example_en": "Quel est le prix ?",
+      "example_da": "Chno howa taman?"
+     },
+     {
+      "en": "coûter",
+      "da": "swa / taman dyalo",
+      "emoji": "💰",
+      "pron": "kou-té",
+      "example_en": "Ça coûte combien ?",
+      "example_da": "Ch7al taman?"
+     },
+     {
+      "en": "le dirham",
+      "da": "derham",
+      "emoji": "🪙",
+      "pron": "le dir-am",
+      "example_en": "Dix dirhams.",
+      "example_da": "3echra derham."
+     },
+     {
+      "en": "cher",
+      "da": "ghali",
+      "emoji": "💸",
+      "pron": "chèr",
+      "example_en": "C'est trop cher !",
+      "example_da": "Ghali bzzaf!"
+     },
+     {
+      "en": "pas cher",
+      "da": "rkhis",
+      "emoji": "🙂",
+      "pron": "pa chèr",
+      "example_en": "C'est pas cher.",
+      "example_da": "Rkhis."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "F ssou9",
+    "context_da": "Nouha f ssou9 dyal Marrakech. Katsewwel 3la taman dyal wa7ed sac.",
+    "lines": [
+     {
+      "speaker": "Nouha",
+      "en": "Bonjour, monsieur. Ce sac, c'est combien ?",
+      "da": "Salam a sidi. Had sac, ch7al?"
+     },
+     {
+      "speaker": "Le vendeur",
+      "en": "Ce sac ? Quatre-vingt-dix dirhams.",
+      "da": "Had sac? Ts3in derham."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Quatre-vingt-dix ? C'est cher !",
+      "da": "Ts3in? Ghali!"
+     },
+     {
+      "speaker": "Le vendeur",
+      "en": "Pour vous, soixante-quinze dirhams.",
+      "da": "3lik nti, khamsa w sb3in derham."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Soixante, d'accord ?",
+      "da": "Settin, wakha?"
+     },
+     {
+      "speaker": "Le vendeur",
+      "en": "Soixante-dix, c'est mon dernier prix.",
+      "da": "Sb3in, hada akhir taman."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "D'accord. Voilà soixante-dix dirhams.",
+      "da": "Wakha. Ha sb3in derham."
+     },
+     {
+      "speaker": "Le vendeur",
+      "en": "Merci, madame. Bonne journée !",
+      "da": "Choukran a lalla. Nhar mabrouk!"
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "Bach tfekri f 70, 80, 90: `soixante-dix` = 60+10, `quatre-vingts` = 4×20, `quatre-vingt-dix` = 4×20+10. Kteb l'ar9am f lwer9a w 9rahom b sot 3ali kol nhar. W 3a9li: l3mer b `avoir`: `J'ai 30 ans`, machi \"je suis 30 ans\"!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "Ch7al howa `quatre-vingts`?",
+    "options": [
+     "80",
+     "24",
+     "40",
+     "90"
+    ],
+    "answer": 0,
+    "explain_da": "4 × 20 = 80."
+   },
+   {
+    "type": "mcq",
+    "question_da": "Kifach t9ouli \"3ndi 25 3am\"?",
+    "options": [
+     "J'ai vingt-cinq ans.",
+     "Je suis vingt-cinq ans.",
+     "J'ai vingt-cinq.",
+     "Je vingt-cinq ans."
+    ],
+    "answer": 0,
+    "explain_da": "L3mer b `avoir` w `ans`."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Soixante-quinze.",
+    "question_da": "Sem3i: achmen ra9m?",
+    "options": [
+     "75",
+     "65",
+     "60",
+     "95"
+    ],
+    "answer": 0,
+    "explain_da": "60 + 15 = 75."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Ça coûte quarante dirhams.",
+    "question_da": "Sem3i: ch7al taman?",
+    "options": [
+     "40 derham",
+     "14 derham",
+     "4 derham",
+     "400 derham"
+    ],
+    "answer": 0,
+    "explain_da": "`quarante` = 40."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli ra9m m3a lkelma dyalo",
+    "pairs": [
+     {
+      "en": "trente",
+      "da": "30"
+     },
+     {
+      "en": "cinquante",
+      "da": "50"
+     },
+     {
+      "en": "soixante-dix",
+      "da": "70"
+     },
+     {
+      "en": "quatre-vingt-dix",
+      "da": "90"
+     },
+     {
+      "en": "cent",
+      "da": "100"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Ma mère ___ soixante ans.",
+    "options": [
+     "a",
+     "est",
+     "as"
+    ],
+    "answer": "a",
+    "hint_da": "3ndha…",
+    "explain_da": "`elle a` = 3ndha."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Ça coûte ___ ? — Vingt dirhams.",
+    "options": [
+     "combien",
+     "comment",
+     "quel"
+    ],
+    "answer": "combien",
+    "hint_da": "Ch7al…",
+    "explain_da": "`combien` = ch7al."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "Vingt et un = 21.",
+    "statement_da": "`vingt et un` = 21.",
+    "answer": true,
+    "explain_da": "Iyeh, m3a 1 kan9oulo `et un`."
+   },
+   {
+    "type": "order",
+    "words": [
+     "ans.",
+     "trente",
+     "J'ai"
+    ],
+    "answer": "J'ai trente ans.",
+    "da": "3ndi tlatin 3am."
+   },
+   {
+    "type": "order",
+    "words": [
+     "coûte",
+     "combien",
+     "Ça",
+     "?"
+    ],
+    "answer": "Ça coûte combien ?",
+    "da": "Ch7al taman?"
+   },
+   {
+    "type": "translate",
+    "da": "Ch7al f 3emrek? (m3a sa7ba)",
+    "answers": [
+     "Tu as quel âge ?",
+     "Quel âge as-tu ?",
+     "Quel âge tu as ?"
+    ],
+    "hint_en": "Tu as quel …",
+    "explain_da": "L3mer b `avoir`."
+   },
+   {
+    "type": "translate",
+    "da": "Ghali bzzaf!",
+    "answers": [
+     "C'est trop cher !",
+     "C'est très cher !",
+     "Trop cher !"
+    ],
+    "hint_en": "C'est trop …",
+    "explain_da": "`trop cher` = ghali bzzaf."
+   },
+   {
+    "type": "dictation",
+    "say_en": "J'ai quarante-deux ans.",
+    "da": "3ndi tnin w rb3in 3am.",
+    "explain_da": "`quarante-deux` b `-`."
+   },
+   {
+    "type": "speak",
+    "target_en": "Bonjour, c'est combien, s'il vous plaît ?",
+    "da": "Salam, ch7al taman, 3afak?",
+    "pron": "bon-jour, sè kom-byan, sil vou plè"
+   }
+  ],
+  "reading": {
+   "title_en": "Au marché",
+   "title_da": "F ssou9",
+   "emoji": "📖",
+   "text_en": "Samedi, Nouha va au marché avec sa sœur Kenza. Kenza a vingt-deux ans et Nouha a trente ans. Au marché, elles achètent des légumes et des fruits. Un kilo de tomates coûte huit dirhams. Un kilo d'oranges coûte douze dirhams. Ensuite, Nouha voit une belle robe. Le vendeur dit : « Cent cinquante dirhams. » Nouha dit : « C'est trop cher ! » Finalement, elle paie cent vingt dirhams. Elle est contente !",
+   "text_da": "Nhar ssebt, Nouha katmchi l ssou9 m3a khtha Kenza. Kenza 3ndha tnin w 3echrin 3am w Nouha 3ndha tlatin 3am. F ssou9, kaycheriw l5odra w lfakiya. Kilo dyal ma3tich b tmenya derham. Kilo dyal llimoun b tna3ch derham. Men ba3d, Nouha katchouf wa7d lkeswa zwina. Lbiya3 kay9oul: \"Miya w khamsin derham.\" Nouha kat9oul: \"Ghalya bzzaf!\" F lekher, katkhelles miya w 3echrin derham. Hiya fer7ana!",
+   "glossary": [
+    {
+     "en": "samedi",
+     "da": "nhar ssebt"
+    },
+    {
+     "en": "les légumes",
+     "da": "l5odra"
+    },
+    {
+     "en": "les fruits",
+     "da": "lfakiya"
+    },
+    {
+     "en": "ensuite",
+     "da": "men ba3d"
+    },
+    {
+     "en": "une robe",
+     "da": "keswa / roba"
+    },
+    {
+     "en": "finalement",
+     "da": "f lekher"
+    },
+    {
+     "en": "elle paie",
+     "da": "katkhelles"
+    },
+    {
+     "en": "contente",
+     "da": "fer7ana"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Ch7al f 3mer Kenza?",
+     "options": [
+      "22",
+      "30",
+      "12",
+      "32"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mcq",
+     "question_da": "Ch7al taman kilo dyal llimoun?",
+     "options": [
+      "12 derham",
+      "8 derham",
+      "20 derham",
+      "2 derham"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Nouha paie cent cinquante dirhams pour la robe.",
+     "statement_da": "Nouha khellsat 150 derham 3la lkeswa.",
+     "answer": false,
+     "explain_da": "La, khellsat 120."
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Nouha est contente.",
+     "statement_da": "Nouha fer7ana.",
+     "answer": true
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "Nnemra dyal ttbib",
+   "emoji": "🎧",
+   "pre_da": "Nouha kattsel b l'accueil dyal ttbib. Sem3i nnemra w taman dyal lkachf.",
+   "lines": [
+    {
+     "speaker": "La secrétaire",
+     "en": "Cabinet du docteur Bennani, bonjour !",
+     "da": "3iyadat ttbib Bennani, salam!"
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Bonjour. La consultation, c'est combien ?",
+     "da": "Salam. Lkachf, ch7al?"
+    },
+    {
+     "speaker": "La secrétaire",
+     "en": "C'est deux cents dirhams.",
+     "da": "Miyatayn derham."
+    },
+    {
+     "speaker": "Nouha",
+     "en": "D'accord. Et votre numéro de portable ?",
+     "da": "Wakha. W nnemra dyal lportable dyalkom?"
+    },
+    {
+     "speaker": "La secrétaire",
+     "en": "C'est le zéro six, trente et un, quarante-quatre, quatre-vingts, quinze.",
+     "da": "Zero setta, wa7ed w tlatin, rb3a w rb3in, tmanin, khmasta3ch."
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Merci beaucoup !",
+     "da": "Choukran bzzaf!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Ch7al taman lkachf?",
+     "options": [
+      "200 derham",
+      "100 derham",
+      "120 derham",
+      "20 derham"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "Trente et un.",
+     "question_da": "Sem3i: achmen ra9m?",
+     "options": [
+      "31",
+      "21",
+      "13",
+      "30"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Le numéro commence par zéro six.",
+     "statement_da": "Nnemra katbda b 06.",
+     "answer": true
+    },
+    {
+     "type": "mcq",
+     "question_da": "Achmen ra9m kayn f nnemra?",
+     "options": [
+      "80",
+      "90",
+      "70",
+      "60"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "J'ai trente ans.",
+     "da": "3ndi tlatin 3am.",
+     "pron": "jé trant an"
+    },
+    {
+     "target_en": "Ça coûte combien ?",
+     "da": "Ch7al taman?",
+     "pron": "sa kout kom-byan"
+    },
+    {
+     "target_en": "C'est trop cher !",
+     "da": "Ghali bzzaf!",
+     "pron": "sè tro chèr"
+    },
+    {
+     "target_en": "Soixante-dix, quatre-vingts, quatre-vingt-dix.",
+     "da": "Sb3in, tmanin, ts3in.",
+     "pron": "swa-sant-dis, ka-tre-van, ka-tre-van-dis"
+    },
+    {
+     "target_en": "Cent dirhams, s'il vous plaît.",
+     "da": "Miya derham, 3afak.",
+     "pron": "san dir-am, sil vou plè"
+    }
+   ],
+   "roleplay": {
+    "title_da": "Tchri f ssou9",
+    "context_da": "Nti f ssou9. Bghiti tchri wa7ed lfoulard. Tkellmi m3a lbiya3.",
+    "turns": [
+     {
+      "bot_en": "Bonjour, madame ! Je peux vous aider ?",
+      "bot_da": "Salam a lalla! N9der n3awnek?",
+      "expect_keywords": [
+       "combien",
+       "c'est combien",
+       "prix",
+       "bonjour"
+      ],
+      "sample_en": "Bonjour. Ce foulard, c'est combien ?"
+     },
+     {
+      "bot_en": "Quatre-vingts dirhams.",
+      "bot_da": "Tmanin derham.",
+      "expect_keywords": [
+       "cher",
+       "trop cher",
+       "soixante",
+       "cinquante"
+      ],
+      "sample_en": "C'est trop cher ! Cinquante dirhams ?"
+     },
+     {
+      "bot_en": "Soixante-cinq, c'est un bon prix.",
+      "bot_da": "Khamsa w settin, taman mzyan.",
+      "expect_keywords": [
+       "d'accord",
+       "oui",
+       "voilà"
+      ],
+      "sample_en": "D'accord, voilà soixante-cinq dirhams."
+     },
+     {
+      "bot_en": "Merci ! Au revoir !",
+      "bot_da": "Choukran! Bslama!",
+      "expect_keywords": [
+       "merci",
+       "au revoir",
+       "bonne journée"
+      ],
+      "sample_en": "Merci, au revoir !"
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "L'ar9am dyali",
+   "prompt_da": "Ktbi ch7al f 3emrek, ch7al f 3mer chi wa7ed men l3a2ila, w taman dyal chi 7aja chritiha had liyam.",
+   "helper_en": [
+    "J'ai … ans.",
+    "Ma sœur a … ans.",
+    "J'achète …",
+    "Ça coûte … dirhams."
+   ],
+   "min_words": 18,
+   "keywords": [
+    "ans",
+    "coûte",
+    "dirhams"
+   ],
+   "model_en": "J'ai trente ans. Ma mère a cinquante-huit ans et mon frère a vingt ans. Aujourd'hui, j'achète un sac au marché. Ça coûte soixante-dix dirhams. Ce n'est pas cher !"
+  }
+ },
+ {
+  "id": "l06",
+  "order": 6,
+  "level": "A1.1",
+  "emoji": "🎨",
+  "title_en": "Les objets, les couleurs et les adjectifs",
+  "title_da": "L7wayj, l'alwan w ssifat",
+  "goals_da": [
+   "Ghadi tfer9i bin `un` / `une` w `le` / `la`",
+   "Ghadi t3erfi lmodakkar w lmo2annath f lfransawiya",
+   "Ghadi t3erfi l'alwan",
+   "Ghadi twesfi chi 7aja: `une petite voiture rouge`"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "Un / une, le / la / les",
+    "body_da": "F lfransawiya kol smiya imma modakkar imma mo2annath (bhal darija: \"ktab\" modakkar, \"tabla\" mo2annath — walakin machi dima nefs l7aja!).\n\n- `un` = wa7ed (modakkar): `un livre` (ktab)\n- `une` = wa7da (mo2annath): `une table` (tabla)\n- `des` = jam3: `des livres` (ktouba)\n\nW \"l-\" dyal darija:\n- `le` (modakkar): `le livre`\n- `la` (mo2annath): `la table`\n- `l'` 9bel 7erf sawti: `l'école`, `l'ami`\n- `les` (jam3): `les livres`\n\n**Nasi7a:** 7fdi dima lkelma m3a `un` wla `une`!",
+    "examples": [
+     {
+      "en": "Un livre et une table.",
+      "da": "Ktab w tabla.",
+      "pron": "an livr é un tabl"
+     },
+     {
+      "en": "Le téléphone est sur la table.",
+      "da": "Ttilifoun fo9 ttabla.",
+      "pron": "le té-lé-fon è sur la tabl"
+     },
+     {
+      "en": "Des stylos.",
+      "da": "Stylo-yat (bzzaf).",
+      "pron": "dé sti-lo"
+     },
+     {
+      "en": "L'école est grande.",
+      "da": "Lmedrasa kbira.",
+      "pron": "lé-kol è grand"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "L'alwan w ssifat",
+    "body_da": "F lfransawiya ssifa (adjectif) ghaliban katji **men ba3d** smiya, bhal darija: `une voiture rouge` = tomobil 7amra.\n\nW ssifa katbeddel m3a smiya:\n- mo2annath → kanzido `e`: `vert` → `verte`, `grand` → `grande`\n- jam3 → kanzido `s`: `des voitures rouges`\n\nChi sifat 9sira katji **9bel** smiya: `petit`, `grand`, `beau`, `bon`, `nouveau`: `une petite maison` (ddar sghira), `un grand sac`.",
+    "examples": [
+     {
+      "en": "Une voiture rouge.",
+      "da": "Tomobil 7amra.",
+      "pron": "un vwa-tur rouj"
+     },
+     {
+      "en": "Un sac vert, une robe verte.",
+      "da": "Sac khder, keswa khedra.",
+      "pron": "an sak vèr, un rob vèrt"
+     },
+     {
+      "en": "Une petite maison.",
+      "da": "Dar sghira.",
+      "pron": "un pe-tit mè-zon"
+     },
+     {
+      "en": "Des chaussures noires.",
+      "da": "Sbabet k7el.",
+      "pron": "dé cho-sur nwar"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Qu'est-ce que c'est? / Hada… / Dak…",
+    "body_da": "- `Qu'est-ce que c'est ?` = Chno hada?\n- `C'est un stylo.` = Hada stylo.\n- `Ce sont des clés.` = Hadou sarout.\n\nBach twerri: `ce` / `cet` / `cette` / `ces` = had:\n- `ce livre` (modakkar), `cet ordinateur` (modakkar 9bel 7erf sawti)\n- `cette clé` (mo2annath), `ces clés` (jam3)",
+    "examples": [
+     {
+      "en": "Qu'est-ce que c'est ?",
+      "da": "Chno hada?",
+      "pron": "kès-ke sè"
+     },
+     {
+      "en": "C'est un ordinateur.",
+      "da": "Hada pc.",
+      "pron": "sè ta-nor-di-na-teur"
+     },
+     {
+      "en": "Cette clé est à moi.",
+      "da": "Had ssarout dyali.",
+      "pron": "sèt klé è ta mwa"
+     },
+     {
+      "en": "Ces livres sont nouveaux.",
+      "da": "Had lktouba jdad.",
+      "pron": "sé livr son nou-vo"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "un livre",
+      "da": "ktab",
+      "emoji": "📕",
+      "pron": "an livr",
+      "example_en": "C'est un bon livre.",
+      "example_da": "Hada ktab mzyan."
+     },
+     {
+      "en": "un stylo",
+      "da": "stylo / 9alam",
+      "emoji": "🖊️",
+      "pron": "an sti-lo",
+      "example_en": "Tu as un stylo ?",
+      "example_da": "3ndek stylo?"
+     },
+     {
+      "en": "une clé",
+      "da": "sarout",
+      "emoji": "🔑",
+      "pron": "un klé",
+      "example_en": "Où est la clé ?",
+      "example_da": "Fin ssarout?"
+     },
+     {
+      "en": "un sac",
+      "da": "sac / chkara",
+      "emoji": "👜",
+      "pron": "an sak",
+      "example_en": "Mon sac est noir.",
+      "example_da": "Sac dyali k7el."
+     },
+     {
+      "en": "une voiture",
+      "da": "tomobil",
+      "emoji": "🚗",
+      "pron": "un vwa-tur",
+      "example_en": "Une voiture blanche.",
+      "example_da": "Tomobil bida."
+     },
+     {
+      "en": "un téléphone",
+      "da": "tilifoun",
+      "emoji": "📱",
+      "pron": "an té-lé-fon",
+      "example_en": "Mon téléphone est nouveau.",
+      "example_da": "Ttilifoun dyali jdid."
+     },
+     {
+      "en": "rouge",
+      "da": "7mer",
+      "emoji": "🔴",
+      "pron": "rouj",
+      "example_en": "Une pomme rouge.",
+      "example_da": "Teffa7a 7amra."
+     },
+     {
+      "en": "bleu",
+      "da": "zre9",
+      "emoji": "🔵",
+      "pron": "bleu",
+      "example_en": "Le ciel est bleu.",
+      "example_da": "Ssma zer9a."
+     },
+     {
+      "en": "vert",
+      "da": "khder",
+      "emoji": "🟢",
+      "pron": "vèr",
+      "example_en": "Le thé vert.",
+      "example_da": "Atay lkhder."
+     },
+     {
+      "en": "noir",
+      "da": "k7el",
+      "emoji": "⚫",
+      "pron": "nwar",
+      "example_en": "Un chat noir.",
+      "example_da": "Mech k7el."
+     },
+     {
+      "en": "blanc",
+      "da": "byed",
+      "emoji": "⚪",
+      "pron": "blan",
+      "example_en": "Une maison blanche.",
+      "example_da": "Dar bida."
+     },
+     {
+      "en": "jaune",
+      "da": "sfer",
+      "emoji": "🟡",
+      "pron": "jon",
+      "example_en": "Le taxi est jaune ?",
+      "example_da": "Ttaxi sfer?"
+     },
+     {
+      "en": "grand",
+      "da": "kbir",
+      "emoji": "🐘",
+      "pron": "gran",
+      "example_en": "Un grand sac.",
+      "example_da": "Sac kbir."
+     },
+     {
+      "en": "petit",
+      "da": "sghir",
+      "emoji": "🐭",
+      "pron": "pe-ti",
+      "example_en": "Une petite clé.",
+      "example_da": "Sarout sghir."
+     },
+     {
+      "en": "nouveau",
+      "da": "jdid",
+      "emoji": "✨",
+      "pron": "nou-vo",
+      "example_en": "Un nouveau téléphone.",
+      "example_da": "Tilifoun jdid."
+     },
+     {
+      "en": "vieux",
+      "da": "9dim",
+      "emoji": "🕰️",
+      "pron": "vyeu",
+      "example_en": "Une vieille voiture.",
+      "example_da": "Tomobil 9dima."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "Ssac li daye3",
+    "context_da": "Nouha nsat ssac dyalha f l'école. Katsewwel l'employée.",
+    "lines": [
+     {
+      "speaker": "Nouha",
+      "en": "Bonjour, madame. J'ai perdu mon sac.",
+      "da": "Salam a lalla. Wedda3t sac dyali."
+     },
+     {
+      "speaker": "L'employée",
+      "en": "Il est comment, votre sac ?",
+      "da": "Kifach howa sac dyalek?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "C'est un petit sac noir.",
+      "da": "Sac sghir k7el."
+     },
+     {
+      "speaker": "L'employée",
+      "en": "Qu'est-ce qu'il y a dans le sac ?",
+      "da": "Chno kayn f sac?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Il y a un téléphone, des clés et un livre rouge.",
+      "da": "Kayn tilifoun, sarout w ktab 7mer."
+     },
+     {
+      "speaker": "L'employée",
+      "en": "C'est ce sac ?",
+      "da": "Hada howa sac?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Oui, c'est mon sac ! Merci beaucoup !",
+      "da": "Iyeh, hada sac dyali! Choukran bzzaf!"
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "Ssifat li katbeddel bzzaf: `blanc` → `blanche`, `vieux` → `vieille`, `nouveau` → `nouvelle`, `beau` → `belle`. Ma tkhafich ila ghlti — les Français ghadi yfhmouk. Lmohimm: 7fdi `un` / `une` m3a kol kelma jdida."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "Khtari: ___ voiture.",
+    "options": [
+     "une",
+     "un",
+     "le",
+     "des"
+    ],
+    "answer": 0,
+    "explain_da": "`voiture` mo2annath → `une`."
+   },
+   {
+    "type": "mcq",
+    "question_da": "Kifach t9ouli \"tomobil 7amra\"?",
+    "options": [
+     "une voiture rouge",
+     "une rouge voiture",
+     "un voiture rouge",
+     "la rouge voiture"
+    ],
+    "answer": 0,
+    "explain_da": "L'alwan katji men ba3d smiya."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "C'est une clé.",
+    "question_da": "Sem3i: chno hada?",
+    "options": [
+     "🔑",
+     "📕",
+     "🚗",
+     "👜"
+    ],
+    "answer": 0,
+    "explain_da": "`une clé` = sarout."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Le sac est bleu.",
+    "question_da": "Sem3i: achmen lon?",
+    "options": [
+     "Zre9",
+     "Khder",
+     "7mer",
+     "K7el"
+    ],
+    "answer": 0,
+    "explain_da": "`bleu` = zre9."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli lon m3a lma3na",
+    "pairs": [
+     {
+      "en": "rouge",
+      "da": "7mer",
+      "emoji": "🔴"
+     },
+     {
+      "en": "vert",
+      "da": "khder",
+      "emoji": "🟢"
+     },
+     {
+      "en": "noir",
+      "da": "k7el",
+      "emoji": "⚫"
+     },
+     {
+      "en": "blanc",
+      "da": "byed",
+      "emoji": "⚪"
+     },
+     {
+      "en": "jaune",
+      "da": "sfer",
+      "emoji": "🟡"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Une maison ___.",
+    "options": [
+     "verte",
+     "vert",
+     "verts"
+    ],
+    "answer": "verte",
+    "hint_da": "Mo2annath → +e",
+    "explain_da": "`maison` mo2annath → `verte`."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "___ livres sont sur la table.",
+    "options": [
+     "Les",
+     "Le",
+     "La"
+    ],
+    "answer": "Les",
+    "hint_da": "Jam3…",
+    "explain_da": "Jam3 → `les`."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "On dit « une petite voiture ».",
+    "statement_da": "Kan9oulo `une petite voiture`.",
+    "answer": true,
+    "explain_da": "Iyeh, `petit` katji 9bel smiya, w katwelli `petite`."
+   },
+   {
+    "type": "order",
+    "words": [
+     "que",
+     "Qu'est-ce",
+     "c'est",
+     "?"
+    ],
+    "answer": "Qu'est-ce que c'est ?",
+    "da": "Chno hada?"
+   },
+   {
+    "type": "order",
+    "words": [
+     "un",
+     "C'est",
+     "noir.",
+     "sac",
+     "petit"
+    ],
+    "answer": "C'est un petit sac noir.",
+    "da": "Hada sac sghir k7el."
+   },
+   {
+    "type": "translate",
+    "da": "Hada ktab.",
+    "answers": [
+     "C'est un livre.",
+     "C'est un livre"
+    ],
+    "hint_en": "C'est un …",
+    "explain_da": "`livre` modakkar → `un`."
+   },
+   {
+    "type": "translate",
+    "da": "Tomobil dyali bida.",
+    "answers": [
+     "Ma voiture est blanche.",
+     "Ma voiture est blanche"
+    ],
+    "hint_en": "Ma voiture est …",
+    "explain_da": "`blanc` → `blanche` m3a mo2annath."
+   },
+   {
+    "type": "dictation",
+    "say_en": "Une voiture rouge.",
+    "da": "Tomobil 7amra.",
+    "explain_da": "`rouge` ma katbeddelch (fiha `e` deja)."
+   },
+   {
+    "type": "speak",
+    "target_en": "C'est un petit sac noir.",
+    "da": "Hada sac sghir k7el.",
+    "pron": "sè tan pe-ti sak nwar"
+   }
+  ],
+  "reading": {
+   "title_en": "La chambre de Nouha",
+   "title_da": "Lbit dyal Nouha",
+   "emoji": "📖",
+   "text_en": "Voici ma chambre. Elle est petite mais jolie. Les murs sont blancs et la porte est bleue. Sur la table, il y a un ordinateur noir, des livres et un stylo rouge. J'ai aussi une vieille lampe jaune. C'est un cadeau de ma grand-mère. À côté du lit, il y a mon sac vert et mes clés. J'aime ma chambre parce qu'elle est calme.",
+   "text_da": "Ha howa lbit dyali. Sghir walakin zwin. L7youta bida w lbab zer9a. Fo9 ttabla, kayn pc k7el, ktouba w stylo 7mer. 3ndi 7ta wa7d lamba 9dima safra. Hadi hdiya men jeddati. 7da nnamousiya, kayn sac dyali lkhder w ssarout dyali. Kanbghi lbit dyali 7it hani.",
+   "glossary": [
+    {
+     "en": "voici",
+     "da": "ha / hahowa"
+    },
+    {
+     "en": "la chambre",
+     "da": "lbit (dyal nn3as)"
+    },
+    {
+     "en": "jolie",
+     "da": "zwina"
+    },
+    {
+     "en": "les murs",
+     "da": "l7youta"
+    },
+    {
+     "en": "la porte",
+     "da": "lbab"
+    },
+    {
+     "en": "un cadeau",
+     "da": "hdiya"
+    },
+    {
+     "en": "à côté du lit",
+     "da": "7da nnamousiya"
+    },
+    {
+     "en": "calme",
+     "da": "hani / hadi"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Achmen lon dyal lbab?",
+     "options": [
+      "Zre9",
+      "Byed",
+      "Sfer",
+      "Khder"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "La chambre est grande.",
+     "statement_da": "Lbit kbir.",
+     "answer": false,
+     "explain_da": "La, `petite` = sghir."
+    },
+    {
+     "type": "mcq",
+     "question_da": "Chkoun 3tat llamba?",
+     "options": [
+      "Jeddatha",
+      "Mmha",
+      "Khtha",
+      "Sa7btha"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "L'ordinateur est noir.",
+     "statement_da": "Lpc k7el.",
+     "answer": true
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "Hdiya l Kenza",
+   "emoji": "🎧",
+   "pre_da": "Nouha w Omar kay9elbo 3la hdiya l Kenza f lmagasin. Rakkzi: chno chraw w achmen lon?",
+   "lines": [
+    {
+     "speaker": "Omar",
+     "en": "Qu'est-ce que c'est ?",
+     "da": "Chno hada?"
+    },
+    {
+     "speaker": "Nouha",
+     "en": "C'est un foulard. Il est joli, non ?",
+     "da": "Hada foulard. Zwin, yak?"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Oui, mais il est jaune. Kenza aime le bleu.",
+     "da": "Iyeh, walakin sfer. Kenza katbghi zre9."
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Regarde ce sac bleu !",
+     "da": "Chouf had sac zre9!"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Il est trop grand. Et ce petit sac ?",
+     "da": "Kbir bzzaf. W had sac sghir?"
+    },
+    {
+     "speaker": "Nouha",
+     "en": "Parfait ! Un petit sac bleu pour Kenza.",
+     "da": "Mzyan bzzaf! Sac sghir zre9 l Kenza."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Achmen lon katbghi Kenza?",
+     "options": [
+      "Zre9",
+      "Sfer",
+      "7mer",
+      "K7el"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Ils achètent le foulard jaune.",
+     "statement_da": "Chraw lfoulard sfer.",
+     "answer": false,
+     "explain_da": "La, chraw sac sghir zre9."
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "Il est trop grand.",
+     "question_da": "Sem3i: chno lmochkil?",
+     "options": [
+      "Kbir bzzaf",
+      "Ghali bzzaf",
+      "Sghir bzzaf",
+      "9dim bzzaf"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Le cadeau est pour Kenza.",
+     "statement_da": "Lhdiya l Kenza.",
+     "answer": true
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "Qu'est-ce que c'est ?",
+     "da": "Chno hada?",
+     "pron": "kès-ke sè"
+    },
+    {
+     "target_en": "C'est une voiture rouge.",
+     "da": "Hadi tomobil 7amra.",
+     "pron": "sè tun vwa-tur rouj"
+    },
+    {
+     "target_en": "Un livre, une clé, des stylos.",
+     "da": "Ktab, sarout, stylo-yat.",
+     "pron": "an livr, un klé, dé sti-lo"
+    },
+    {
+     "target_en": "Le sac est petit et noir.",
+     "da": "Ssac sghir w k7el.",
+     "pron": "le sak è pe-ti é nwar"
+    },
+    {
+     "target_en": "Ma maison est blanche.",
+     "da": "Ddar dyali bida.",
+     "pron": "ma mè-zon è blanch"
+    }
+   ],
+   "roleplay": {
+    "title_da": "Wesfi 7wayjek",
+    "context_da": "Sa7btek katsewlek 3la 7wayjek. Jawbi b sotek.",
+    "turns": [
+     {
+      "bot_en": "Qu'est-ce que c'est ?",
+      "bot_da": "Chno hada?",
+      "expect_keywords": [
+       "c'est un",
+       "c'est une",
+       "téléphone",
+       "sac",
+       "livre"
+      ],
+      "sample_en": "C'est mon téléphone."
+     },
+     {
+      "bot_en": "Il est de quelle couleur, ton sac ?",
+      "bot_da": "Achmen lon sac dyalek?",
+      "expect_keywords": [
+       "noir",
+       "rouge",
+       "bleu",
+       "vert",
+       "blanc",
+       "jaune",
+       "il est"
+      ],
+      "sample_en": "Mon sac est noir."
+     },
+     {
+      "bot_en": "Ta voiture est grande ou petite ?",
+      "bot_da": "Tomobil dyalek kbira wla sghira?",
+      "expect_keywords": [
+       "petite",
+       "grande",
+       "pas de voiture",
+       "elle est"
+      ],
+      "sample_en": "Elle est petite."
+     },
+     {
+      "bot_en": "C'est un nouveau téléphone ?",
+      "bot_da": "Tilifoun jdid?",
+      "expect_keywords": [
+       "oui",
+       "non",
+       "nouveau",
+       "vieux"
+      ],
+      "sample_en": "Oui, c'est un nouveau téléphone."
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "Chno kayn f sac dyalek?",
+   "prompt_da": "Ktbi chno kayn f sac dyalek (wla f lbit dyalek). Sta3mli `un` / `une` / `des` w l'alwan.",
+   "helper_en": [
+    "Dans mon sac, il y a …",
+    "un téléphone noir",
+    "une clé",
+    "des stylos bleus"
+   ],
+   "min_words": 15,
+   "keywords": [
+    "un",
+    "une",
+    "il y a"
+   ],
+   "model_en": "Dans mon sac, il y a un téléphone noir, une petite clé, des stylos bleus et un livre rouge. Mon sac est grand et vert."
+  }
+ }
+]

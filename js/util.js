@@ -81,10 +81,16 @@ function numWordsToDigits(s) {
 }
 function normalizeEn(s) {
   s = String(s || '').toLowerCase().replace(/[’‘`´]/g, "'").replace(/[“”]/g, '"');
+  if (COURSE.id === 'fr') return normalizeFr(s);
   s = s.replace(/\s+/g, ' ').trim();
   for (const [re, rep] of CONTRACTIONS) s = s.replace(re, rep);
   s = s.replace(/[^a-z0-9' ]+/g, ' ').replace(/'/g, '').replace(/\s+/g, ' ').trim();
   return numWordsToDigits(s);
+}
+/* French: accents optional (é = e), apostrophes and hyphens ignored (j'ai = jai, est-ce = est ce) */
+function normalizeFr(s) {
+  s = s.replace(/œ/g, 'oe').replace(/æ/g, 'ae').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  return s.replace(/'/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 }
 function levenshtein(a, b) {
   if (a === b) return 0; if (!a.length) return b.length; if (!b.length) return a.length;
@@ -98,7 +104,8 @@ function levenshtein(a, b) {
 }
 function similarity(a, b) { a = normalizeEn(a); b = normalizeEn(b); if (!a && !b) return 1; return 1 - levenshtein(a, b) / Math.max(a.length, b.length, 1); }
 const HOMOPHONES = [['to', 'too', 'two', '2'], ['there', 'their', 'theyre'], ['your', 'youre'], ['its'], ['i', 'eye'], ['for', 'four', '4'], ['know', 'no'], ['right', 'write'], ['see', 'sea'], ['one', 'won', '1'], ['hi', 'high'], ['by', 'buy', 'bye'], ['meet', 'meat'], ['our', 'hour'], ['hear', 'here'], ['wear', 'where'], ['week', 'weak'], ['son', 'sun'], ['be', 'bee'], ['ate', 'eight', '8'], ['read', 'red'], ['new', 'knew'], ['sarah', 'sara'], ['nouha', 'noha', 'nuha'], ['mr', 'mister'], ['ok', 'okay']];
-const HOMO_MAP = {}; HOMOPHONES.forEach((g, i) => g.forEach(w => { HOMO_MAP[w] = i; }));
+const HOMOPHONES_FR = [['nouha', 'noha', 'nuha'], ['et', 'est', 'ai', 'es'], ['ces', 'ses', 'cest', 'sest'], ['a', 'as'], ['ou'], ['vingt', 'vin', 'vins', '20'], ['cent', 'sans', '100'], ['cinq', '5'], ['deux', 'de', '2'], ['trois', '3'], ['quatre', '4'], ['six', '6'], ['sept', 'cette', '7'], ['huit', '8'], ['neuf', '9'], ['dix', '10'], ['un', 'une', '1'], ['mon', 'mont'], ['son', 'sont'], ['ma', 'mas'], ['leur', 'leurs'], ['parle', 'parles', 'parlent'], ['mange', 'manges', 'mangent'], ['madame', 'mme'], ['monsieur', 'm']];
+const HOMO_MAP = {}; (COURSE.id === 'fr' ? HOMOPHONES_FR : HOMOPHONES).forEach((g, i) => g.forEach(w => { HOMO_MAP[w] = i; }));
 function wordsAlike(x, y) {
   if (x === y) return true;
   if (HOMO_MAP[x] != null && HOMO_MAP[x] === HOMO_MAP[y]) return true;

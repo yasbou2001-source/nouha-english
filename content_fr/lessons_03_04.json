@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "l03",
+  "order": 3,
+  "level": "A1.1",
+  "emoji": "🌍",
+  "title_en": "Tu viens d'où ? Le verbe « être »",
+  "title_da": "Mnin nti? Lfi3l \"être\"",
+  "goals_da": [
+   "Ghadi t3erfi lfi3l `être` (kan) m3a ga3 dama2ir",
+   "Ghadi t9edri t9oli mnin nti w fin saknin",
+   "Ghadi t3erfi ljinsiyat b lmodakkar w lmo2annath"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "Ddama2ir: je, tu, il, elle…",
+    "body_da": "Ddama2ir (pronoms) homa lkelmat li kat3wed smiya:\n\n- `je` = ana\n- `tu` = nti / nta\n- `il` = howa, `elle` = hiya\n- `nous` = 7na\n- `vous` = ntouma (wla nti b l7tiram)\n- `ils` = houma (rjal wla mkhalltin), `elles` = houma (ghir 3yalat)\n\nChofi: `ils` w `elles` bjouj = houma. Ila kaynin 10 3yalat w rajel wa7ed, kan9oulo `ils`!",
+    "examples": [
+     {
+      "en": "Je suis Nouha.",
+      "da": "Ana Nouha.",
+      "pron": "je swi nou-a"
+     },
+     {
+      "en": "Elle est professeure.",
+      "da": "Hiya oustada.",
+      "pron": "èl è pro-fè-seur"
+     },
+     {
+      "en": "Nous sommes au Maroc.",
+      "da": "7na f lMeghrib.",
+      "pron": "nou som o ma-rok"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Lfi3l être (kan)",
+    "body_da": "`être` howa lfi3l lmohimm bzzaf. F darija ma kansta3mloch: kan9oulo \"ana mghribiya\", walakin f lfransawiya khass lfi3l: `je suis marocaine`.\n\n- `je suis` = ana\n- `tu es` = nti\n- `il est` / `elle est` = howa / hiya\n- `nous sommes` = 7na\n- `vous êtes` = ntouma\n- `ils sont` / `elles sont` = houma\n\nNnafy: `ne` + lfi3l + `pas`: `Je ne suis pas française.` (ana machi fransawiya). Bach tsewwli: `Tu es marocaine ?` (b sot tal3 f lekher).",
+    "examples": [
+     {
+      "en": "Je suis marocaine.",
+      "da": "Ana mghribiya.",
+      "pron": "je swi ma-ro-kèn"
+     },
+     {
+      "en": "Tu es de Rabat ?",
+      "da": "Nti men Rbat?",
+      "pron": "tu è de ra-ba"
+     },
+     {
+      "en": "Ils sont à Paris.",
+      "da": "Houma f Paris.",
+      "pron": "il son a pa-ri"
+     },
+     {
+      "en": "Je ne suis pas française.",
+      "da": "Ana machi fransawiya.",
+      "pron": "je ne swi pa fran-sèz"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Mnin nti? Ljinsiya",
+    "body_da": "- `Tu viens d'où ?` = Mnin nti? (m3a s7ab)\n- `Vous venez d'où ?` = Mnin nti? (b l7tiram)\n- `Je viens du Maroc.` = Ana jaya men lMeghrib.\n- `J'habite à Casablanca.` = Saakna f Kaza.\n\nLjinsiya katbeddel m3a rajel w mra: f lmo2annath kanzido `e`.\n- `marocain` (rajel) → `marocaine` (mra)\n- `français` → `française`\n- `espagnol` → `espagnole`\n\n**Nti mra**, donc dima 9oli: `Je suis marocaine.` W m3a lmodon: `à` (`à Rabat`), m3a lbouldan: `au Maroc`, `en France`.",
+    "examples": [
+     {
+      "en": "Je viens du Maroc.",
+      "da": "Ana men lMeghrib.",
+      "pron": "je vyan du ma-rok"
+     },
+     {
+      "en": "J'habite à Casablanca.",
+      "da": "Saakna f Kaza.",
+      "pron": "ja-bit a ka-za-blan-ka"
+     },
+     {
+      "en": "Il est marocain, elle est marocaine.",
+      "da": "Howa mghribi, hiya mghribiya.",
+      "pron": "il è ma-ro-kan, èl è ma-ro-kèn"
+     },
+     {
+      "en": "Elle habite en France.",
+      "da": "Hiya saakna f Fransa.",
+      "pron": "èl a-bit an frans"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "le Maroc",
+      "da": "lMeghrib",
+      "emoji": "🇲🇦",
+      "pron": "le ma-rok",
+      "example_en": "J'habite au Maroc.",
+      "example_da": "Saakna f lMeghrib."
+     },
+     {
+      "en": "la France",
+      "da": "Fransa",
+      "emoji": "🇫🇷",
+      "pron": "la frans",
+      "example_en": "Paris est en France.",
+      "example_da": "Paris f Fransa."
+     },
+     {
+      "en": "l'Espagne",
+      "da": "Sbanya",
+      "emoji": "🇪🇸",
+      "pron": "lès-pagn",
+      "example_en": "Madrid est en Espagne.",
+      "example_da": "Madrid f Sbanya."
+     },
+     {
+      "en": "marocaine",
+      "da": "mghribiya",
+      "emoji": "👩",
+      "pron": "ma-ro-kèn",
+      "example_en": "Je suis marocaine.",
+      "example_da": "Ana mghribiya."
+     },
+     {
+      "en": "marocain",
+      "da": "mghribi",
+      "emoji": "👨",
+      "pron": "ma-ro-kan",
+      "example_en": "Omar est marocain.",
+      "example_da": "Omar mghribi."
+     },
+     {
+      "en": "française",
+      "da": "fransawiya",
+      "emoji": "👩",
+      "pron": "fran-sèz",
+      "example_en": "Claire est française.",
+      "example_da": "Claire fransawiya."
+     },
+     {
+      "en": "la ville",
+      "da": "lmdina",
+      "emoji": "🏙️",
+      "pron": "la vil",
+      "example_en": "Rabat est une belle ville.",
+      "example_da": "Rbat mdina zwina."
+     },
+     {
+      "en": "le pays",
+      "da": "lblad",
+      "emoji": "🗺️",
+      "pron": "le pé-i",
+      "example_en": "Le Maroc est un beau pays.",
+      "example_da": "lMeghrib blad zwina."
+     },
+     {
+      "en": "habiter",
+      "da": "sken",
+      "emoji": "🏠",
+      "pron": "a-bi-té",
+      "example_en": "J'habite à Fès.",
+      "example_da": "Saakna f Fas."
+     },
+     {
+      "en": "venir de",
+      "da": "ja men",
+      "emoji": "✈️",
+      "pron": "ve-nir de",
+      "example_en": "Je viens de Tanger.",
+      "example_da": "Ana men Tanja."
+     },
+     {
+      "en": "l'arabe",
+      "da": "l3arbiya",
+      "emoji": "🗣️",
+      "pron": "la-rab",
+      "example_en": "Je parle arabe.",
+      "example_da": "Kanhder l3arbiya."
+     },
+     {
+      "en": "le français",
+      "da": "lfransawiya",
+      "emoji": "📘",
+      "pron": "le fran-sè",
+      "example_en": "J'apprends le français.",
+      "example_da": "Kant3ellem lfransawiya."
+     },
+     {
+      "en": "l'anglais",
+      "da": "lingliziya",
+      "emoji": "📗",
+      "pron": "lan-glè",
+      "example_en": "Tu parles anglais ?",
+      "example_da": "Wach kathdri lingliziya?"
+     },
+     {
+      "en": "parler",
+      "da": "hder / tkellem",
+      "emoji": "💬",
+      "pron": "par-lé",
+      "example_en": "Je parle un peu français.",
+      "example_da": "Kanhder chwiya dyal lfransawiya."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "F ttran",
+    "context_da": "Nouha f ttran men Kaza l Rbat. Katlo9a wa7ed ssa2i7 fransawi, Pierre.",
+    "lines": [
+     {
+      "speaker": "Pierre",
+      "en": "Bonjour ! Vous êtes marocaine ?",
+      "da": "Salam! Nti mghribiya?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Oui, je suis marocaine. Et vous ?",
+      "da": "Iyeh, ana mghribiya. W nta?"
+     },
+     {
+      "speaker": "Pierre",
+      "en": "Je suis français. Je viens de Lyon.",
+      "da": "Ana fransawi. Ana men Lyon."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Vous habitez au Maroc ?",
+      "da": "Saaken f lMeghrib?"
+     },
+     {
+      "speaker": "Pierre",
+      "en": "Non, je suis en vacances. Et vous, vous habitez où ?",
+      "da": "La, ana f l3otla. W nti, fin saakna?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "J'habite à Casablanca, mais ma famille est à Rabat.",
+      "da": "Saakna f Kaza, walakin l3a2ila dyali f Rbat."
+     },
+     {
+      "speaker": "Pierre",
+      "en": "Vous parlez bien français !",
+      "da": "Kathdri lfransawiya mzyan!"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Merci, j'apprends !",
+      "da": "Choukran, kant3ellem!"
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "F lfransawiya `e` f lekher dyal ljinsiya kaybeddel nnot9: `marocain` (\"ma-ro-kan\", n men nif) → `marocaine` (\"ma-ro-kèn\", n katsem3). `français` (\"fran-sè\") → `française` (\"fran-sèz\"). Sem3i lfar9 🔊 w 3awdi."
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "Achmen fi3l s7i7: Nous ___ marocains.",
+    "options": [
+     "sommes",
+     "êtes",
+     "sont",
+     "suis"
+    ],
+    "answer": 0,
+    "explain_da": "`nous sommes` = 7na."
+   },
+   {
+    "type": "mcq",
+    "question_da": "Nouha (mra) kat9oul:",
+    "options": [
+     "Je suis marocaine.",
+     "Je suis marocain.",
+     "Je es marocaine.",
+     "Je sont marocaine."
+    ],
+    "answer": 0,
+    "explain_da": "Mra → `marocaine` b `e`. W `je suis`."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Je viens de Tanger.",
+    "question_da": "Sem3i: mnin hiya?",
+    "options": [
+     "Tanja",
+     "Rbat",
+     "Fas",
+     "Agadir"
+    ],
+    "answer": 0,
+    "explain_da": "`Je viens de Tanger` = ana men Tanja."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Elles sont françaises.",
+    "question_da": "Sem3i: chkoun?",
+    "options": [
+     "Houma (3yalat) fransawiyat.",
+     "Hiya fransawiya.",
+     "7na fransawiyin.",
+     "Howa fransawi."
+    ],
+    "answer": 0,
+    "explain_da": "`elles sont` = houma (3yalat)."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli ddamir m3a lfi3l",
+    "pairs": [
+     {
+      "en": "je",
+      "da": "suis"
+     },
+     {
+      "en": "tu",
+      "da": "es"
+     },
+     {
+      "en": "nous",
+      "da": "sommes"
+     },
+     {
+      "en": "vous",
+      "da": "êtes"
+     },
+     {
+      "en": "ils",
+      "da": "sont"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Il ___ de Marrakech.",
+    "options": [
+     "est",
+     "es",
+     "sont"
+    ],
+    "answer": "est",
+    "hint_da": "howa…",
+    "explain_da": "`il est` = howa."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "J'habite ___ Rabat.",
+    "options": [
+     "à",
+     "au",
+     "en"
+    ],
+    "answer": "à",
+    "hint_da": "M3a lmdina…",
+    "explain_da": "M3a lmodon kansta3mlo `à`: `à Rabat`."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "On dit « je suis du Maroc » et « j'habite au Maroc ».",
+    "statement_da": "Kan9oulo `au Maroc` m3a lMeghrib.",
+    "answer": true,
+    "explain_da": "Iyeh, `le Maroc` → `au Maroc`, `du Maroc`."
+   },
+   {
+    "type": "order",
+    "words": [
+     "suis",
+     "Je",
+     "marocaine."
+    ],
+    "answer": "Je suis marocaine.",
+    "da": "Ana mghribiya."
+   },
+   {
+    "type": "order",
+    "words": [
+     "à",
+     "J'habite",
+     "Casablanca."
+    ],
+    "answer": "J'habite à Casablanca.",
+    "da": "Saakna f Kaza."
+   },
+   {
+    "type": "translate",
+    "da": "Ana machi fransawiya.",
+    "answers": [
+     "Je ne suis pas française.",
+     "Je suis pas française."
+    ],
+    "hint_en": "Je ne … pas …",
+    "explain_da": "`ne` + `suis` + `pas`."
+   },
+   {
+    "type": "translate",
+    "da": "Mnin nti? (m3a sa7ba)",
+    "answers": [
+     "Tu viens d'où ?",
+     "D'où tu viens ?",
+     "D'où viens-tu ?",
+     "Tu es d'où ?"
+    ],
+    "hint_en": "Tu viens …",
+    "explain_da": "`Tu viens d'où ?` m3a s7ab."
+   },
+   {
+    "type": "dictation",
+    "say_en": "Nous sommes au Maroc.",
+    "da": "7na f lMeghrib.",
+    "explain_da": "`sommes` b jouj `m`."
+   },
+   {
+    "type": "speak",
+    "target_en": "Je suis marocaine. J'habite à Casablanca.",
+    "da": "Ana mghribiya. Saakna f Kaza.",
+    "pron": "je swi ma-ro-kèn. ja-bit a ka-za-blan-ka"
+   }
+  ],
+  "reading": {
+   "title_en": "Ma classe de français",
+   "title_da": "L9ism dyali dyal lfransawiya",
+   "emoji": "📖",
+   "text_en": "Dans ma classe de français, nous sommes huit. Je suis marocaine et j'habite à Casablanca. Amina est marocaine aussi, elle vient de Fès. Carlos est espagnol, il vient de Madrid, mais il habite à Tanger. Lisa et Emma sont anglaises. Elles parlent anglais et un peu français. Notre professeure, Madame Dubois, est française. Elle vient de Lyon. Elle parle français, anglais et un peu arabe !",
+   "text_da": "F l9ism dyali dyal lfransawiya, 7na tmenya. Ana mghribiya w saakna f Kaza. Amina mghribiya 7ta hiya, jaya men Fas. Carlos sbanyoli, jay men Madrid, walakin saaken f Tanja. Lisa w Emma ngliziyat. Kayhdro lingliziya w chwiya dyal lfransawiya. L'oustada dyalna, Madame Dubois, fransawiya. Jaya men Lyon. Kathder lfransawiya, lingliziya w chwiya dyal l3arbiya!",
+   "glossary": [
+    {
+     "en": "nous sommes huit",
+     "da": "7na tmenya"
+    },
+    {
+     "en": "aussi",
+     "da": "7ta / tani"
+    },
+    {
+     "en": "espagnol",
+     "da": "sbanyoli"
+    },
+    {
+     "en": "mais",
+     "da": "walakin"
+    },
+    {
+     "en": "anglaises",
+     "da": "ngliziyat"
+    },
+    {
+     "en": "un peu",
+     "da": "chwiya"
+    },
+    {
+     "en": "notre",
+     "da": "dyalna"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Mnin jaya Amina?",
+     "options": [
+      "Fas",
+      "Kaza",
+      "Tanja",
+      "Madrid"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Carlos habite à Madrid.",
+     "statement_da": "Carlos saaken f Madrid.",
+     "answer": false,
+     "explain_da": "La, jay men Madrid walakin saaken f Tanja."
+    },
+    {
+     "type": "mcq",
+     "question_da": "Ch7al men wa7ed f l9ism?",
+     "options": [
+      "8",
+      "6",
+      "18",
+      "4"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "La professeure parle un peu arabe.",
+     "statement_da": "L'oustada kathder chwiya dyal l3arbiya.",
+     "answer": true
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "F l'aéroport",
+   "emoji": "🎧",
+   "pre_da": "Sem3i Omar w wa7da mra f l'aéroport. Rakkzi: mnin hiya, w fin saakna?",
+   "lines": [
+    {
+     "speaker": "Omar",
+     "en": "Bonjour ! Vous êtes française ?",
+     "da": "Salam! Nti fransawiya?"
+    },
+    {
+     "speaker": "Julie",
+     "en": "Non, je suis belge. Je viens de Bruxelles.",
+     "da": "La, ana beljikiya. Ana men Bruxelles."
+    },
+    {
+     "speaker": "Omar",
+     "en": "Et vous habitez à Bruxelles ?",
+     "da": "W saakna f Bruxelles?"
+    },
+    {
+     "speaker": "Julie",
+     "en": "Non, j'habite à Marrakech. Je suis professeure.",
+     "da": "La, saakna f Marrakech. Ana oustada."
+    },
+    {
+     "speaker": "Omar",
+     "en": "Ah, super ! Moi, je suis de Marrakech !",
+     "da": "Ah, mzyan! Ana men Marrakech!"
+    },
+    {
+     "speaker": "Julie",
+     "en": "Vous parlez anglais ?",
+     "da": "Kathder lingliziya?"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Un peu. Je parle arabe et français.",
+     "da": "Chwiya. Kanhder l3arbiya w lfransawiya."
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Julie mnin?",
+     "options": [
+      "Beljika",
+      "Fransa",
+      "lMeghrib",
+      "Sbanya"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Julie habite à Marrakech.",
+     "statement_da": "Julie saakna f Marrakech.",
+     "answer": true
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "Je suis professeure.",
+     "question_da": "Sem3i: chno khedmtha?",
+     "options": [
+      "Oustada",
+      "Tbiba",
+      "Talba",
+      "Ssa2i7a"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Omar parle très bien anglais.",
+     "statement_da": "Omar kayhder lingliziya mzyan bzzaf.",
+     "answer": false,
+     "explain_da": "La, 9al `un peu` = chwiya."
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "Je suis marocaine.",
+     "da": "Ana mghribiya.",
+     "pron": "je swi ma-ro-kèn"
+    },
+    {
+     "target_en": "Tu viens d'où ?",
+     "da": "Mnin nti?",
+     "pron": "tu vyan dou"
+    },
+    {
+     "target_en": "J'habite à Rabat.",
+     "da": "Saakna f Rbat.",
+     "pron": "ja-bit a ra-ba"
+    },
+    {
+     "target_en": "Nous sommes au Maroc.",
+     "da": "7na f lMeghrib.",
+     "pron": "nou som o ma-rok"
+    },
+    {
+     "target_en": "Je parle arabe et un peu français.",
+     "da": "Kanhder l3arbiya w chwiya dyal lfransawiya.",
+     "pron": "je parl a-rab é an peu fran-sè"
+    }
+   ],
+   "roleplay": {
+    "title_da": "Tta3arof f ttran",
+    "context_da": "Nti f ttran. Wa7ed ssa2i7 kaysewlek. Jawbi 3la rassek.",
+    "turns": [
+     {
+      "bot_en": "Bonjour ! Vous êtes marocaine ?",
+      "bot_da": "Salam! Nti mghribiya?",
+      "expect_keywords": [
+       "oui",
+       "je suis marocaine",
+       "marocaine"
+      ],
+      "sample_en": "Oui, je suis marocaine."
+     },
+     {
+      "bot_en": "Vous habitez où ?",
+      "bot_da": "Fin saakna?",
+      "expect_keywords": [
+       "j'habite",
+       "habite"
+      ],
+      "sample_en": "J'habite à Casablanca."
+     },
+     {
+      "bot_en": "Vous parlez anglais ?",
+      "bot_da": "Kathdri lingliziya?",
+      "expect_keywords": [
+       "oui",
+       "non",
+       "un peu",
+       "je parle"
+      ],
+      "sample_en": "Un peu. Je parle arabe et un peu français."
+     },
+     {
+      "bot_en": "Moi, je suis français. Je viens de Paris.",
+      "bot_da": "Ana fransawi. Ana men Paris.",
+      "expect_keywords": [
+       "enchantée",
+       "super",
+       "bienvenue",
+       "merci"
+      ],
+      "sample_en": "Enchantée ! Bienvenue au Maroc !"
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "Chkoun nti w mnin?",
+   "prompt_da": "Ktbi 4-5 jomal 3la rassek: smiytek, ljinsiya, fin saakna, achmen lougha kathdri.",
+   "helper_en": [
+    "Je m'appelle …",
+    "Je suis marocaine.",
+    "J'habite à …",
+    "Je parle …",
+    "Je ne parle pas …"
+   ],
+   "min_words": 18,
+   "keywords": [
+    "suis",
+    "habite",
+    "parle"
+   ],
+   "model_en": "Bonjour ! Je m'appelle Nouha. Je suis marocaine. J'habite à Casablanca avec ma famille. Je parle arabe et un peu anglais. J'apprends le français."
+  }
+ },
+ {
+  "id": "l04",
+  "order": 4,
+  "level": "A1.1",
+  "emoji": "👨‍👩‍👧",
+  "title_en": "Ma famille",
+  "title_da": "L3a2ila dyali",
+  "goals_da": [
+   "Ghadi t3erfi smiyat l3a2ila",
+   "Ghadi tsta3mli `mon`, `ma`, `mes` (dyali)…",
+   "Ghadi t3erfi lfi3l `avoir` (3nd)",
+   "Ghadi t9edri t9eddmi l3a2ila dyalek"
+  ],
+  "sections": [
+   {
+    "type": "explain",
+    "title_da": "Lfi3l avoir (3nd)",
+    "body_da": "F darija kan9oulo \"3ndi\", \"3ndek\". F lfransawiya kansta3mlo lfi3l `avoir`:\n\n- `j'ai` = 3ndi\n- `tu as` = 3ndek\n- `il a` / `elle a` = 3ndo / 3ndha\n- `nous avons` = 3ndna\n- `vous avez` = 3ndkom\n- `ils ont` / `elles ont` = 3ndhom\n\nNnafy: `je n'ai pas de…` = ma3ndich. Mital: `Je n'ai pas de frère.` (ma3ndich khouya).",
+    "examples": [
+     {
+      "en": "J'ai deux frères.",
+      "da": "3ndi jouj khout.",
+      "pron": "jé deu frèr"
+     },
+     {
+      "en": "Elle a une fille.",
+      "da": "3ndha bent.",
+      "pron": "èl a un fiy"
+     },
+     {
+      "en": "Nous avons une grande famille.",
+      "da": "3ndna 3a2ila kbira.",
+      "pron": "nou za-von un grand fa-miy"
+     },
+     {
+      "en": "Je n'ai pas de sœur.",
+      "da": "Ma3ndich okht.",
+      "pron": "je né pa de seur"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "Dyali, dyalek: mon, ma, mes",
+    "body_da": "F lfransawiya \"dyali\" katbeddel 3la 7sab lkelma: modakkar, mo2annath wla jam3.\n\n- `mon` + modakkar: `mon père` (bba)\n- `ma` + mo2annath: `ma mère` (mmi)\n- `mes` + jam3: `mes parents` (lwalidin dyali)\n\nNefs l7aja l \"dyalek\": `ton`, `ta`, `tes`. W l \"dyalo / dyalha\": `son`, `sa`, `ses`.\n\n**Chofi:** `son` / `sa` kayt3el9o b lkelma, machi b chkoun 3ndo! `sa mère` = mmo WLA mmha.",
+    "examples": [
+     {
+      "en": "Mon père s'appelle Ahmed.",
+      "da": "Bba smiyto A7med.",
+      "pron": "mon pèr sa-pèl a-mèd"
+     },
+     {
+      "en": "Ma mère est professeure.",
+      "da": "Mmi oustada.",
+      "pron": "ma mèr è pro-fè-seur"
+     },
+     {
+      "en": "Mes sœurs habitent à Fès.",
+      "da": "Khwatati saaknin f Fas.",
+      "pron": "mé seur a-bit a fès"
+     },
+     {
+      "en": "Omar et sa femme.",
+      "da": "Omar w mratou.",
+      "pron": "o-mar é sa fam"
+     }
+    ]
+   },
+   {
+    "type": "explain",
+    "title_da": "C'est… / Ce sont…",
+    "body_da": "Bach t9eddmi chi wa7ed (b7al f tswira):\n\n- `C'est mon frère.` = Hada khouya. (wa7ed)\n- `Ce sont mes parents.` = Hadou lwalidin dyali. (bzzaf)\n- `Qui est-ce ?` = Chkoun hada / hadi?\n\nW bach tsewwli 3la l3adad: `Tu as combien de frères ?` = Ch7al 3ndek men khou?",
+    "examples": [
+     {
+      "en": "Qui est-ce ?",
+      "da": "Chkoun hada?",
+      "pron": "ki ès"
+     },
+     {
+      "en": "C'est ma grand-mère.",
+      "da": "Hadi jeddati.",
+      "pron": "sè ma gran-mèr"
+     },
+     {
+      "en": "Ce sont mes enfants.",
+      "da": "Hadou wlidati.",
+      "pron": "se son mé zan-fan"
+     },
+     {
+      "en": "Tu as combien de sœurs ?",
+      "da": "Ch7al 3ndek men okht?",
+      "pron": "tu a kom-byan de seur"
+     }
+    ]
+   },
+   {
+    "type": "vocab",
+    "title_da": "Lkelmat dyal dars",
+    "items": [
+     {
+      "en": "la famille",
+      "da": "l3a2ila",
+      "emoji": "👨‍👩‍👧‍👦",
+      "pron": "la fa-miy",
+      "example_en": "J'aime ma famille.",
+      "example_da": "Kanbghi l3a2ila dyali."
+     },
+     {
+      "en": "le père",
+      "da": "lab / bba",
+      "emoji": "👨",
+      "pron": "le pèr",
+      "example_en": "Mon père est gentil.",
+      "example_da": "Bba drif."
+     },
+     {
+      "en": "la mère",
+      "da": "lom / mmi",
+      "emoji": "👩",
+      "pron": "la mèr",
+      "example_en": "Ma mère cuisine bien.",
+      "example_da": "Mmi katteyyeb mzyan."
+     },
+     {
+      "en": "les parents",
+      "da": "lwalidin",
+      "emoji": "👫",
+      "pron": "lé pa-ran",
+      "example_en": "Mes parents habitent à Rabat.",
+      "example_da": "Lwalidin dyali saaknin f Rbat."
+     },
+     {
+      "en": "le frère",
+      "da": "lkhou",
+      "emoji": "👦",
+      "pron": "le frèr",
+      "example_en": "J'ai un frère.",
+      "example_da": "3ndi khou wa7ed."
+     },
+     {
+      "en": "la sœur",
+      "da": "lokht",
+      "emoji": "👧",
+      "pron": "la seur",
+      "example_en": "Ma sœur s'appelle Salma.",
+      "example_da": "Khti smiytha Salma."
+     },
+     {
+      "en": "le mari",
+      "da": "rrajel (zzawj)",
+      "emoji": "🤵",
+      "pron": "le ma-ri",
+      "example_en": "Son mari est médecin.",
+      "example_da": "Rajelha tbib."
+     },
+     {
+      "en": "la femme",
+      "da": "lmra / zzawja",
+      "emoji": "👰",
+      "pron": "la fam",
+      "example_en": "Sa femme est française.",
+      "example_da": "Mratou fransawiya."
+     },
+     {
+      "en": "le fils",
+      "da": "lweld",
+      "emoji": "👶",
+      "pron": "le fis",
+      "example_en": "Elle a un fils.",
+      "example_da": "3ndha weld."
+     },
+     {
+      "en": "la fille",
+      "da": "lbent",
+      "emoji": "👧",
+      "pron": "la fiy",
+      "example_en": "Leur fille a dix ans.",
+      "example_da": "Bnthom 3ndha 3echr snin."
+     },
+     {
+      "en": "les enfants",
+      "da": "ddrari / lwlad",
+      "emoji": "🧒",
+      "pron": "lé zan-fan",
+      "example_en": "Ils ont trois enfants.",
+      "example_da": "3ndhom tlata d drari."
+     },
+     {
+      "en": "la grand-mère",
+      "da": "jdda / lla",
+      "emoji": "👵",
+      "pron": "la gran-mèr",
+      "example_en": "Ma grand-mère est à Fès.",
+      "example_da": "Jeddati f Fas."
+     },
+     {
+      "en": "le grand-père",
+      "da": "jedd / bba sidi",
+      "emoji": "👴",
+      "pron": "le gran-pèr",
+      "example_en": "Mon grand-père a quatre-vingts ans.",
+      "example_da": "Jeddi 3ndo tmanin 3am."
+     },
+     {
+      "en": "l'oncle",
+      "da": "l3em / lkhal",
+      "emoji": "🧔",
+      "pron": "lonkl",
+      "example_en": "Mon oncle habite en France.",
+      "example_da": "3emmi saaken f Fransa."
+     },
+     {
+      "en": "la tante",
+      "da": "l3emma / lkhala",
+      "emoji": "👩‍🦱",
+      "pron": "la tant",
+      "example_en": "Ma tante a deux filles.",
+      "example_da": "Khalti 3ndha jouj bnat."
+     }
+    ]
+   },
+   {
+    "type": "dialogue",
+    "title_da": "Tswira dyal l3a2ila",
+    "context_da": "Nouha katwerri l sa7btha Claire tswira dyal l3a2ila dyalha f ttilifoun.",
+    "lines": [
+     {
+      "speaker": "Claire",
+      "en": "C'est ta famille ?",
+      "da": "Hadi l3a2ila dyalek?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Oui ! Ce sont mes parents.",
+      "da": "Iyeh! Hadou lwalidin dyali."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Et qui est-ce ?",
+      "da": "W chkoun hada?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "C'est mon frère Youssef. Il a vingt ans.",
+      "da": "Hada khouya Youssef. 3ndo 3echrin 3am."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Tu as combien de frères et sœurs ?",
+      "da": "Ch7al 3ndek men khou w okht?"
+     },
+     {
+      "speaker": "Nouha",
+      "en": "J'ai un frère et deux sœurs.",
+      "da": "3ndi khou wa7ed w jouj khwatat."
+     },
+     {
+      "speaker": "Claire",
+      "en": "Moi, je n'ai pas de frère. J'ai une sœur.",
+      "da": "Ana ma3ndich khou. 3ndi okht wa7da."
+     },
+     {
+      "speaker": "Nouha",
+      "en": "Elle s'appelle comment, ta sœur ?",
+      "da": "Chno smiytha, khtek?"
+     },
+     {
+      "speaker": "Claire",
+      "en": "Elle s'appelle Julie.",
+      "da": "Smiytha Julie."
+     }
+    ]
+   },
+   {
+    "type": "tip",
+    "title_da": "Nasi7a",
+    "body_da": "`la femme` kat3ni jouj 7wayj: \"lmra\" w \"zzawja\". `la fille` 7ta hiya: \"lbent\" (machi weld) w \"bent fulan\". Lcontexte kaybeyyen lma3na. W 3a9li: `j'ai` (3ndi) w `je suis` (ana) machi bhal bhal!"
+   }
+  ],
+  "exercises": [
+   {
+    "type": "mcq",
+    "question_da": "Khtari: ___ mère est gentille.",
+    "options": [
+     "Ma",
+     "Mon",
+     "Mes",
+     "Ta père"
+    ],
+    "answer": 0,
+    "explain_da": "`mère` mo2annath → `ma`."
+   },
+   {
+    "type": "mcq",
+    "question_da": "Achmen kelma kat3ni \"lkhou\"?",
+    "options": [
+     "le frère",
+     "la sœur",
+     "le père",
+     "le fils"
+    ],
+    "answer": 0,
+    "explain_da": "`le frère` = lkhou."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "J'ai deux sœurs et un frère.",
+    "question_da": "Sem3i: ch7al 3ndha men okht?",
+    "options": [
+     "2",
+     "1",
+     "3",
+     "0"
+    ],
+    "answer": 0,
+    "explain_da": "`deux sœurs` = jouj khwatat."
+   },
+   {
+    "type": "listen_mcq",
+    "say_en": "Ce sont mes grands-parents.",
+    "question_da": "Sem3i: chkoun hadou?",
+    "options": [
+     "Jedd w jdda dyalha",
+     "Lwalidin dyalha",
+     "Khout dyalha",
+     "Wlad dyalha"
+    ],
+    "answer": 0,
+    "explain_da": "`grands-parents` = jedd w jdda."
+   },
+   {
+    "type": "match",
+    "instruction_da": "Wessli lkelma m3a lma3na",
+    "pairs": [
+     {
+      "en": "le père",
+      "da": "lab",
+      "emoji": "👨"
+     },
+     {
+      "en": "la mère",
+      "da": "lom",
+      "emoji": "👩"
+     },
+     {
+      "en": "le fils",
+      "da": "lweld",
+      "emoji": "👶"
+     },
+     {
+      "en": "la fille",
+      "da": "lbent",
+      "emoji": "👧"
+     },
+     {
+      "en": "la tante",
+      "da": "l3emma / lkhala",
+      "emoji": "👩‍🦱"
+     }
+    ]
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Nous ___ trois enfants.",
+    "options": [
+     "avons",
+     "sommes",
+     "ont"
+    ],
+    "answer": "avons",
+    "hint_da": "3ndna…",
+    "explain_da": "`nous avons` = 3ndna."
+   },
+   {
+    "type": "fill",
+    "sentence_en": "Ce sont ___ parents.",
+    "options": [
+     "mes",
+     "mon",
+     "ma"
+    ],
+    "answer": "mes",
+    "hint_da": "Jam3…",
+    "explain_da": "`parents` jam3 → `mes`."
+   },
+   {
+    "type": "truefalse",
+    "statement_en": "« J'ai » veut dire « ana ».",
+    "statement_da": "`J'ai` kat3ni \"ana\".",
+    "answer": false,
+    "explain_da": "La! `j'ai` = 3ndi. `je suis` = ana."
+   },
+   {
+    "type": "order",
+    "words": [
+     "mon",
+     "C'est",
+     "frère."
+    ],
+    "answer": "C'est mon frère.",
+    "da": "Hada khouya."
+   },
+   {
+    "type": "order",
+    "words": [
+     "a",
+     "fille.",
+     "une",
+     "Elle"
+    ],
+    "answer": "Elle a une fille.",
+    "da": "3ndha bent."
+   },
+   {
+    "type": "translate",
+    "da": "Ma3ndich khou.",
+    "answers": [
+     "Je n'ai pas de frère.",
+     "J'ai pas de frère."
+    ],
+    "hint_en": "Je n'ai pas de …",
+    "explain_da": "Men ba3d nnafy kan9oulo `de`, machi `un`."
+   },
+   {
+    "type": "translate",
+    "da": "Mmi smiytha Fatima.",
+    "answers": [
+     "Ma mère s'appelle Fatima.",
+     "Ma mère, elle s'appelle Fatima."
+    ],
+    "hint_en": "Ma mère s'appelle …",
+    "explain_da": "`ma mère` = mmi."
+   },
+   {
+    "type": "dictation",
+    "say_en": "Mes parents habitent à Fès.",
+    "da": "Lwalidin dyali saaknin f Fas.",
+    "explain_da": "`habitent`: `ent` ma kaytsem3ch."
+   },
+   {
+    "type": "speak",
+    "target_en": "J'ai un frère et deux sœurs.",
+    "da": "3ndi khou wa7ed w jouj khwatat.",
+    "pron": "jé an frèr é deu seur"
+   }
+  ],
+  "reading": {
+   "title_en": "La famille de Nouha",
+   "title_da": "L3a2ila dyal Nouha",
+   "emoji": "📖",
+   "text_en": "Je m'appelle Nouha et j'ai une grande famille. Mon père s'appelle Ahmed. Il a cinquante ans. Ma mère s'appelle Fatima. Elle est très gentille. J'ai un frère, Youssef, et deux sœurs, Salma et Kenza. Salma est mariée. Son mari s'appelle Karim et ils ont un fils, Adam. Il a trois ans. Ma grand-mère habite avec nous à Casablanca. Le vendredi, toute la famille mange le couscous ensemble.",
+   "text_da": "Smiyti Nouha w 3ndi 3a2ila kbira. Bba smiyto A7med. 3ndo khamsin 3am. Mmi smiytha Fatima. Hiya drifa bzzaf. 3ndi khou wa7ed, Youssef, w jouj khwatat, Salma w Kenza. Salma mzewwja. Rajelha smiyto Karim w 3ndhom weld, Adam. 3ndo tlata snin. Jeddati saakna m3ana f Kaza. Nhar jem3a, l3a2ila kamla katakol lkesksou m3a ba3d.",
+   "glossary": [
+    {
+     "en": "grande",
+     "da": "kbira"
+    },
+    {
+     "en": "cinquante",
+     "da": "khamsin"
+    },
+    {
+     "en": "mariée",
+     "da": "mzewwja"
+    },
+    {
+     "en": "avec nous",
+     "da": "m3ana"
+    },
+    {
+     "en": "le vendredi",
+     "da": "nhar jem3a"
+    },
+    {
+     "en": "toute la famille",
+     "da": "l3a2ila kamla"
+    },
+    {
+     "en": "ensemble",
+     "da": "m3a ba3d"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Ch7al men okht 3nd Nouha?",
+     "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "mcq",
+     "question_da": "Chkoun Adam?",
+     "options": [
+      "Weld Salma",
+      "Khou Nouha",
+      "Bba Nouha",
+      "Rajel Salma"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "La grand-mère habite à Fès.",
+     "statement_da": "Jdda saakna f Fas.",
+     "answer": false,
+     "explain_da": "La, saakna m3ahom f Kaza."
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Le vendredi, ils mangent le couscous.",
+     "statement_da": "Nhar jem3a kayakklo lkesksou.",
+     "answer": true
+    }
+   ]
+  },
+  "listening": {
+   "title_da": "3a2ilt Omar",
+   "emoji": "🎧",
+   "pre_da": "Sem3i Omar kayhder 3la l3a2ila dyalo m3a Leïla. Rakkzi: ch7al 3ndo men weld?",
+   "lines": [
+    {
+     "speaker": "Leïla",
+     "en": "Omar, tu es marié ?",
+     "da": "Omar, nta mzewwej?"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Oui, ma femme s'appelle Hind.",
+     "da": "Iyeh, mrati smiytha Hind."
+    },
+    {
+     "speaker": "Leïla",
+     "en": "Vous avez des enfants ?",
+     "da": "3ndkom drari?"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Oui, nous avons deux enfants : un fils et une fille.",
+     "da": "Iyeh, 3ndna jouj drari: weld w bent."
+    },
+    {
+     "speaker": "Leïla",
+     "en": "Ils ont quel âge ?",
+     "da": "Ch7al f 3emrhom?"
+    },
+    {
+     "speaker": "Omar",
+     "en": "Mon fils a sept ans et ma fille a quatre ans.",
+     "da": "Weldi 3ndo sb3a snin w benti 3ndha rb3a snin."
+    },
+    {
+     "speaker": "Leïla",
+     "en": "C'est super !",
+     "da": "Zwin bzzaf!"
+    }
+   ],
+   "questions": [
+    {
+     "type": "mcq",
+     "question_da": "Chno smiyt mrat Omar?",
+     "options": [
+      "Hind",
+      "Leïla",
+      "Salma",
+      "Fatima"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Omar a trois enfants.",
+     "statement_da": "Omar 3ndo tlata d drari.",
+     "answer": false,
+     "explain_da": "La, 3ndo jouj: weld w bent."
+    },
+    {
+     "type": "listen_mcq",
+     "say_en": "Ma fille a quatre ans.",
+     "question_da": "Sem3i: ch7al f 3mer lbent?",
+     "options": [
+      "4",
+      "7",
+      "14",
+      "2"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "truefalse",
+     "statement_en": "Le fils a sept ans.",
+     "statement_da": "Lweld 3ndo sb3a snin.",
+     "answer": true
+    }
+   ]
+  },
+  "speaking": {
+   "pronunciation": [
+    {
+     "target_en": "C'est ma famille.",
+     "da": "Hadi l3a2ila dyali.",
+     "pron": "sè ma fa-miy"
+    },
+    {
+     "target_en": "Mon père et ma mère.",
+     "da": "Bba w mmi.",
+     "pron": "mon pèr é ma mèr"
+    },
+    {
+     "target_en": "J'ai deux sœurs.",
+     "da": "3ndi jouj khwatat.",
+     "pron": "jé deu seur"
+    },
+    {
+     "target_en": "Qui est-ce ?",
+     "da": "Chkoun hada?",
+     "pron": "ki ès"
+    },
+    {
+     "target_en": "Ce sont mes enfants.",
+     "da": "Hadou wladi.",
+     "pron": "se son mé zan-fan"
+    }
+   ],
+   "roleplay": {
+    "title_da": "Hdri 3la l3a2ila dyalek",
+    "context_da": "Sa7btek Claire kat sewlek 3la l3a2ila dyalek. Jawbi 3la rassek (wla stakhdmi lmital).",
+    "turns": [
+     {
+      "bot_en": "Tu as des frères et sœurs ?",
+      "bot_da": "3ndek khout?",
+      "expect_keywords": [
+       "j'ai",
+       "frère",
+       "sœur",
+       "soeur",
+       "je n'ai pas"
+      ],
+      "sample_en": "Oui, j'ai un frère et deux sœurs."
+     },
+     {
+      "bot_en": "Comment s'appelle ta mère ?",
+      "bot_da": "Chno smiyt mmok?",
+      "expect_keywords": [
+       "ma mère",
+       "s'appelle",
+       "elle s'appelle"
+      ],
+      "sample_en": "Ma mère s'appelle Fatima."
+     },
+     {
+      "bot_en": "Tes parents habitent où ?",
+      "bot_da": "Fin saaknin lwalidin dyalek?",
+      "expect_keywords": [
+       "habitent",
+       "ils habitent",
+       "mes parents"
+      ],
+      "sample_en": "Mes parents habitent à Casablanca."
+     },
+     {
+      "bot_en": "C'est une grande famille !",
+      "bot_da": "3a2ila kbira!",
+      "expect_keywords": [
+       "oui",
+       "merci",
+       "j'aime",
+       "grande"
+      ],
+      "sample_en": "Oui, j'aime ma famille !"
+     }
+    ]
+   }
+  },
+  "writing": {
+   "title_da": "L3a2ila dyali",
+   "prompt_da": "Ktbi 5 jomal 3la l3a2ila dyalek: chkoun homa, smiyathom, ch7al 3ndek men khou w okht.",
+   "helper_en": [
+    "J'ai … frères et … sœurs.",
+    "Mon père s'appelle …",
+    "Ma mère est …",
+    "Mes parents habitent à …"
+   ],
+   "min_words": 22,
+   "keywords": [
+    "mon",
+    "ma",
+    "j'ai"
+   ],
+   "model_en": "J'ai une grande famille. Mon père s'appelle Ahmed et ma mère s'appelle Fatima. J'ai un frère et deux sœurs. Mes parents habitent à Casablanca. Ma grand-mère habite avec nous."
+  }
+ }
+]

@@ -1,0 +1,194 @@
+[
+{
+ "id": "l09", "order": 9, "level": "A1.2", "emoji": "🍲",
+ "title_en": "Manger et boire",
+ "title_da": "Lmakla w lmachroubat",
+ "goals_da": ["Ghadi t9oli chno katbghi w chno ma katbghich f lmakla", "Ghadi tsta3mli `du`, `de la`, `des` (chwiya men…)", "Ghadi t9edri ttlbi f l9ahwa wla f restaurant b l7tiram"],
+ "sections": [
+  {"type": "explain", "title_da": "J'aime, j'adore, je déteste", "body_da": "Bach t9oli chno katbghi:\n- `j'adore` = katmout 3la (❤️❤️)\n- `j'aime` = kanbghi (❤️)\n- `je n'aime pas` = makanbghich\n- `je déteste` = kankrah\n\nM3a had l'af3al kansta3mlo dima `le` / `la` / `les`: `J'aime le thé.` `Je déteste les oignons.` (7it kanhdro 3la l7aja b sfa 3amma).\n\nSo2al: `Tu aimes le couscous ?` Jawab: `Oui, j'adore !`", "examples": [{"en": "J'adore le couscous.", "da": "Kanmout 3la lkesksou.", "pron": "ja-dor le kous-kous"}, {"en": "Tu aimes le poisson ?", "da": "Katbghi lhout?", "pron": "tu èm le pwa-son"}, {"en": "Je n'aime pas le café.", "da": "Makanbghich lka7wa.", "pron": "je nèm pa le ka-fé"}, {"en": "Je déteste les oignons.", "da": "Kankrah lbsla.", "pron": "je dé-tèst lé zo-gnon"}]},
+  {"type": "explain", "title_da": "Du, de la, des: chwiya men…", "body_da": "Melli kat9ouli \"kanakol lkhobz\" (ya3ni chi chwiya, machi lkhobz kamel f l3alam), lfransawiya katsta3mel:\n\n- `du` + modakkar: `du pain` (lkhobz), `du thé`\n- `de la` + mo2annath: `de la viande` (lle7m), `de la soupe`\n- `de l'` 9bel 7erf sawti: `de l'eau` (lma)\n- `des` + jam3: `des tomates`\n\nM3a nnafy kolchi kaywelli `de`: `Je ne mange pas de viande.` (makanakolch lle7m).", "examples": [{"en": "Je mange du pain.", "da": "Kanakol lkhobz.", "pron": "je manj du pan"}, {"en": "Elle boit de l'eau.", "da": "Katchrob lma.", "pron": "èl bwa de lo"}, {"en": "On achète de la viande et des légumes.", "da": "Kancheriw lle7m w l5odra.", "pron": "on na-chèt de la vyand é dé lé-gum"}, {"en": "Je ne bois pas de café.", "da": "Makanchrobch lka7wa.", "pron": "je ne bwa pa de ka-fé"}]},
+  {"type": "explain", "title_da": "F l9ahwa: je voudrais…", "body_da": "Bach ttlbi b l7tiram, ma t9oulich `je veux` (bghit, chwiya 9wiya). 9oli:\n\n- `Je voudrais un thé, s'il vous plaît.` = Bghit wa7ed atay, 3afak.\n- `Pour moi, un jus d'orange.` = Ana, 3asir limoun.\n- `L'addition, s'il vous plaît.` = L7sab, 3afak.\n\nLserveur kay9oul: `Vous désirez ?` (chno bghiti?) wla `Et avec ceci ?` (chi 7aja khra?).", "examples": [{"en": "Je voudrais un café, s'il vous plaît.", "da": "Bghit wa7ed lka7wa, 3afak.", "pron": "je vou-drè an ka-fé, sil vou plè"}, {"en": "Vous désirez ?", "da": "Chno bghiti?", "pron": "vou dé-zi-ré"}, {"en": "Pour moi, un jus d'orange.", "da": "Ana, 3asir limoun.", "pron": "pour mwa, an ju do-ranj"}, {"en": "L'addition, s'il vous plaît.", "da": "L7sab, 3afak.", "pron": "la-di-syon, sil vou plè"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "le pain", "da": "lkhobz", "emoji": "🍞", "pron": "le pan", "example_en": "Le pain est chaud.", "example_da": "Lkhobz skhoun."},
+   {"en": "la viande", "da": "lle7m", "emoji": "🥩", "pron": "la vyand", "example_en": "Je n'aime pas la viande.", "example_da": "Makanbghich lle7m."},
+   {"en": "le poulet", "da": "djaj", "emoji": "🍗", "pron": "le pou-lè", "example_en": "Un tajine au poulet.", "example_da": "Tajine b djaj."},
+   {"en": "le poisson", "da": "lhout", "emoji": "🐟", "pron": "le pwa-son", "example_en": "Le poisson est frais.", "example_da": "Lhout tri."},
+   {"en": "les légumes", "da": "l5odra", "emoji": "🥕", "pron": "lé lé-gum", "example_en": "Je mange beaucoup de légumes.", "example_da": "Kanakol bzzaf d l5odra."},
+   {"en": "les fruits", "da": "lfakiya", "emoji": "🍎", "pron": "lé frwi", "example_en": "Les enfants aiment les fruits.", "example_da": "Drari kaybghiw lfakiya."},
+   {"en": "l'eau", "da": "lma", "emoji": "💧", "pron": "lo", "example_en": "Une bouteille d'eau.", "example_da": "Ga3a dyal lma."},
+   {"en": "le thé à la menthe", "da": "atay b nna3na3", "emoji": "🍵", "pron": "le té a la mant", "example_en": "Le thé à la menthe est délicieux.", "example_da": "Atay b nna3na3 bnin."},
+   {"en": "le café", "da": "lka7wa / l9ahwa", "emoji": "☕", "pron": "le ka-fé", "example_en": "Un café au lait.", "example_da": "Ka7wa b l7lib (nos nos)."},
+   {"en": "le lait", "da": "l7lib", "emoji": "🥛", "pron": "le lè", "example_en": "Du lait froid.", "example_da": "7lib bared."},
+   {"en": "le sucre", "da": "sskkar", "emoji": "🍬", "pron": "le sukr", "example_en": "Sans sucre, s'il vous plaît.", "example_da": "Bla sskkar, 3afak."},
+   {"en": "le jus d'orange", "da": "3asir limoun", "emoji": "🍊", "pron": "le ju do-ranj", "example_en": "Un jus d'orange frais.", "example_da": "3asir limoun tri."},
+   {"en": "délicieux", "da": "bnin", "emoji": "😋", "pron": "dé-li-syeu", "example_en": "C'est délicieux !", "example_da": "Bnin bzzaf!"},
+   {"en": "j'ai faim", "da": "fiya jjou3", "emoji": "🤤", "pron": "jé fan", "example_en": "J'ai faim, on mange ?", "example_da": "Fiya jjou3, nakklo?"},
+   {"en": "j'ai soif", "da": "fiya l3tech", "emoji": "🥵", "pron": "jé swaf", "example_en": "J'ai soif, je voudrais de l'eau.", "example_da": "Fiya l3tech, bghit lma."},
+   {"en": "l'addition", "da": "l7sab", "emoji": "🧾", "pron": "la-di-syon", "example_en": "L'addition, s'il vous plaît.", "example_da": "L7sab, 3afak."}
+  ]},
+  {"type": "dialogue", "title_da": "F l9ahwa", "context_da": "Nouha w Claire f wa7d l9ahwa f Rbat. Lserveur ja.", "lines": [
+   {"speaker": "Le serveur", "en": "Bonjour, mesdames. Vous désirez ?", "da": "Salam a lallat. Chno bghitou?"},
+   {"speaker": "Nouha", "en": "Je voudrais un thé à la menthe, s'il vous plaît.", "da": "Bghit atay b nna3na3, 3afak."},
+   {"speaker": "Claire", "en": "Pour moi, un café au lait.", "da": "Ana, ka7wa b l7lib."},
+   {"speaker": "Le serveur", "en": "Et avec ceci ?", "da": "W chi 7aja khra?"},
+   {"speaker": "Nouha", "en": "Vous avez des msemen ?", "da": "3ndkom lmsemmen?"},
+   {"speaker": "Le serveur", "en": "Oui, avec du miel ou du fromage.", "da": "Iyeh, b l3sel wla b lfromaj."},
+   {"speaker": "Nouha", "en": "Avec du miel, s'il vous plaît. J'adore ça !", "da": "B l3sel, 3afak. Kanmout 3lih!"},
+   {"speaker": "Claire", "en": "Et l'addition, s'il vous plaît.", "da": "W l7sab, 3afak."}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "3a9li: m3a `aimer`, `adorer`, `détester` → `le` / `la` / `les`. M3a `manger`, `boire`, `acheter`, `je voudrais` → `du` / `de la` / `des` (chwiya). `J'aime le pain` walakin `Je mange du pain`."}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "Khtari: Je bois ___ eau.", "options": ["de l'", "du", "le", "des"], "answer": 0, "explain_da": "`eau` katbda b 7erf sawti → `de l'`."},
+  {"type": "mcq", "question_da": "Kifach ttlbi b l7tiram?", "options": ["Je voudrais un thé, s'il vous plaît.", "Donne thé !", "Je veux thé.", "Un thé, toi !"], "answer": 0, "explain_da": "`Je voudrais` = b l7tiram."},
+  {"type": "listen_mcq", "say_en": "J'adore le poisson.", "question_da": "Sem3i: chno katbghi bzzaf?", "options": ["Lhout", "Lle7m", "Djaj", "L5odra"], "answer": 0, "explain_da": "`le poisson` = lhout."},
+  {"type": "listen_mcq", "say_en": "L'addition, s'il vous plaît.", "question_da": "Sem3i: chno bghat?", "options": ["L7sab", "Lma", "Lmenu", "Atay"], "answer": 0, "explain_da": "`l'addition` = l7sab."},
+  {"type": "match", "instruction_da": "Wessli lmakla m3a lma3na", "pairs": [{"en": "le pain", "da": "lkhobz", "emoji": "🍞"}, {"en": "la viande", "da": "lle7m", "emoji": "🥩"}, {"en": "le poulet", "da": "djaj", "emoji": "🍗"}, {"en": "le lait", "da": "l7lib", "emoji": "🥛"}, {"en": "le sucre", "da": "sskkar", "emoji": "🍬"}]},
+  {"type": "fill", "sentence_en": "On mange ___ couscous le vendredi.", "options": ["du", "de la", "des"], "answer": "du", "hint_da": "couscous modakkar…", "explain_da": "Modakkar → `du`."},
+  {"type": "fill", "sentence_en": "Je ne mange pas ___ viande.", "options": ["de", "de la", "la"], "answer": "de", "hint_da": "M3a nnafy…", "explain_da": "M3a nnafy → `de`."},
+  {"type": "truefalse", "statement_en": "« J'ai faim » veut dire « fiya jjou3 ».", "statement_da": "`J'ai faim` = fiya jjou3.", "answer": true, "explain_da": "Iyeh! F lfransawiya kan9oulo \"3ndi jjou3\" (`avoir faim`)."},
+  {"type": "order", "words": ["voudrais", "Je", "café.", "un"], "answer": "Je voudrais un café.", "da": "Bghit wa7ed lka7wa."},
+  {"type": "order", "words": ["aimes", "Tu", "couscous", "le", "?"], "answer": "Tu aimes le couscous ?", "da": "Katbghi lkesksou?"},
+  {"type": "translate", "da": "Fiya l3tech.", "answers": ["J'ai soif.", "J'ai soif"], "hint_en": "J'ai …", "explain_da": "`avoir soif` = 3tech."},
+  {"type": "translate", "da": "Kanmout 3la atay b nna3na3.", "answers": ["J'adore le thé à la menthe.", "J'adore le thé à la menthe"], "hint_en": "J'adore le …", "explain_da": "M3a `adorer` → `le`."},
+  {"type": "dictation", "say_en": "Je voudrais de l'eau, s'il vous plaît.", "da": "Bghit lma, 3afak.", "explain_da": "`de l'eau` — `eau` kat9ra \"o\"."},
+  {"type": "speak", "target_en": "Je voudrais un thé à la menthe, s'il vous plaît.", "da": "Bghit atay b nna3na3, 3afak.", "pron": "je vou-drè an té a la mant, sil vou plè"}
+ ],
+ "reading": {"title_en": "Le vendredi chez Nouha", "title_da": "Nhar jem3a 3nd Nouha", "emoji": "📖",
+  "text_en": "Chez nous, le vendredi, on mange toujours du couscous. Ma mère prépare le couscous avec de la viande et sept légumes. Moi, j'aide ma mère : je coupe les carottes et les courgettes. Mon père achète du pain et des fruits au marché. Après le repas, on boit du thé à la menthe avec beaucoup de sucre. Mon frère adore le couscous, mais ma sœur Kenza n'aime pas la viande. Elle mange seulement les légumes. C'est délicieux !",
+  "text_da": "3ndna, nhar jem3a, dima kanakklo lkesksou. Mmi katwejjed lkesksou b lle7m w seb3 khodari. Ana kan3awen mmi: kanguette3 lkhizou w lgar3a. Bba kaychri lkhobz w lfakiya men ssou9. Men ba3d lmakla, kanchrbo atay b nna3na3 b bzzaf d sskkar. Khouya kaymout 3la lkesksou, walakin khti Kenza matatbghich lle7m. Katakol ghir l5odra. Bnin bzzaf!",
+  "glossary": [{"en": "chez nous", "da": "3ndna / f ddar dyalna"}, {"en": "prépare", "da": "katwejjed"}, {"en": "j'aide", "da": "kan3awen"}, {"en": "je coupe", "da": "kanguette3"}, {"en": "les carottes", "da": "lkhizou"}, {"en": "le repas", "da": "lmakla"}, {"en": "seulement", "da": "ghir"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Chno kayakklo nhar jem3a?", "options": ["Lkesksou", "Tajine", "Lhout", "Lmsemmen"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Le père achète de la viande.", "statement_da": "Lab kaychri lle7m.", "answer": false, "explain_da": "La, kaychri lkhobz w lfakiya."},
+   {"type": "truefalse", "statement_en": "Kenza n'aime pas la viande.", "statement_da": "Kenza matatbghich lle7m.", "answer": true},
+   {"type": "mcq", "question_da": "Chno kaychrbo men ba3d lmakla?", "options": ["Atay b nna3na3", "Lka7wa", "3asir", "Lma"], "answer": 0}
+  ]},
+ "listening": {"title_da": "F restaurant", "emoji": "🎧", "pre_da": "Omar f restaurant. Sem3i chno tleb.", "lines": [
+   {"speaker": "La serveuse", "en": "Bonsoir, monsieur. Vous avez choisi ?", "da": "Msa lkhir a sidi. Khtariti?"},
+   {"speaker": "Omar", "en": "Oui. Je voudrais un tajine au poulet.", "da": "Iyeh. Bghit tajine b djaj."},
+   {"speaker": "La serveuse", "en": "Et comme boisson ?", "da": "W chno tchrob?"},
+   {"speaker": "Omar", "en": "Une bouteille d'eau, s'il vous plaît.", "da": "Ga3a d lma, 3afak."},
+   {"speaker": "La serveuse", "en": "Vous voulez un dessert ?", "da": "Bghiti chi 7aja 7lowa?"},
+   {"speaker": "Omar", "en": "Non merci, je n'ai plus faim !", "da": "La choukran, chb3t!"}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "Chno tleb Omar?", "options": ["Tajine b djaj", "Lkesksou", "Lhout", "Pizza"], "answer": 0},
+   {"type": "listen_mcq", "say_en": "Une bouteille d'eau.", "question_da": "Sem3i: chno ghadi ychrob?", "options": ["Lma", "Atay", "3asir", "Lka7wa"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Omar prend un dessert.", "statement_da": "Omar khda 7aja 7lowa.", "answer": false, "explain_da": "La, 9al `je n'ai plus faim`."},
+   {"type": "truefalse", "statement_en": "C'est le soir.", "statement_da": "Hadchi f l3chiya.", "answer": true, "explain_da": "Iyeh, lserveuse 9alet `Bonsoir`."}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "J'adore le couscous.", "da": "Kanmout 3la lkesksou.", "pron": "ja-dor le kous-kous"},
+   {"target_en": "Je voudrais de l'eau, s'il vous plaît.", "da": "Bghit lma, 3afak.", "pron": "je vou-drè de lo, sil vou plè"},
+   {"target_en": "Je ne mange pas de viande.", "da": "Makanakolch lle7m.", "pron": "je ne manj pa de vyand"},
+   {"target_en": "J'ai faim et j'ai soif !", "da": "Fiya jjou3 w l3tech!", "pron": "jé fan é jé swaf"},
+   {"target_en": "C'est délicieux !", "da": "Bnin bzzaf!", "pron": "sè dé-li-syeu"}
+  ],
+  "roleplay": {"title_da": "Ttlbi f l9ahwa", "context_da": "Nti f l9ahwa. Lserveur ja 3ndek. Tlbi chi 7aja tchrbi w chi 7aja takli.", "turns": [
+   {"bot_en": "Bonjour, madame. Vous désirez ?", "bot_da": "Salam a lalla. Chno bghiti?", "expect_keywords": ["je voudrais", "un thé", "un café", "s'il vous plaît", "un jus"], "sample_en": "Je voudrais un thé à la menthe, s'il vous plaît."},
+   {"bot_en": "Avec du sucre ?", "bot_da": "B sskkar?", "expect_keywords": ["oui", "non", "sans sucre", "un peu"], "sample_en": "Oui, un peu, s'il vous plaît."},
+   {"bot_en": "Et avec ceci ?", "bot_da": "W chi 7aja khra?", "expect_keywords": ["msemen", "croissant", "je voudrais", "c'est tout", "non merci"], "sample_en": "Un croissant, s'il vous plaît."},
+   {"bot_en": "Voilà ! Bon appétit !", "bot_da": "Tfeddli! Bssa7a!", "expect_keywords": ["merci", "l'addition"], "sample_en": "Merci ! Et l'addition, s'il vous plaît."}
+  ]}
+ },
+ "writing": {"title_da": "Lmakla li katbghi", "prompt_da": "Ktbi chno katbghi takli w tchrbi, w chno ma katbghich. Chno katakli f sbah?", "helper_en": ["J'adore …", "J'aime …", "Je n'aime pas …", "Le matin, je mange du …", "Je bois de la / du …"], "min_words": 25, "keywords": ["j'aime", "je mange", "je bois"], "model_en": "J'adore le couscous et le tajine au poulet. J'aime aussi les fruits, surtout les oranges. Je n'aime pas le poisson. Le matin, je mange du pain avec de l'huile d'olive et je bois du thé à la menthe."}
+},
+{
+ "id": "l10", "order": 10, "level": "A1.2", "emoji": "🏠",
+ "title_en": "Ma maison : il y a",
+ "title_da": "Ddar dyali: \"il y a\" (kayn)",
+ "goals_da": ["Ghadi tsta3mli `il y a` (kayn / kaynin)", "Ghadi t3erfi smiyat lbyout w l'atat", "Ghadi t9oli fin kayna chi 7aja: `sur`, `sous`, `dans`…"],
+ "sections": [
+  {"type": "explain", "title_da": "Il y a = kayn / kayna / kaynin", "body_da": "`Il y a` howa \"kayn\" dyal darija, w ma katbeddelch: wa7ed wla bzzaf, nefs l7aja!\n\n- `Il y a une cuisine.` = Kayna kouzina.\n- `Il y a trois chambres.` = Kaynin tlata d lbyout.\n\nNnafy: `Il n'y a pas de…` = Makaynch: `Il n'y a pas de jardin.` (makaynch jarda).\nSo2al: `Est-ce qu'il y a un ascenseur ?` = Wach kayn ssansour?", "examples": [{"en": "Il y a deux chambres.", "da": "Kaynin jouj byout.", "pron": "il ya deu cham-br"}, {"en": "Il y a une grande cuisine.", "da": "Kayna kouzina kbira.", "pron": "il ya un grand kwi-zin"}, {"en": "Il n'y a pas de garage.", "da": "Makaynch garaj.", "pron": "il nya pa de ga-raj"}, {"en": "Est-ce qu'il y a un balcon ?", "da": "Wach kayn balcon?", "pron": "ès-kil ya an bal-kon"}]},
+  {"type": "explain", "title_da": "Fin? Sur, sous, dans…", "body_da": "- `dans` = f / dakhel\n- `sur` = fo9\n- `sous` = ta7t\n- `devant` = 9eddam\n- `derrière` = mor\n- `à côté de` = 7da\n- `entre` = bin\n- `en face de` = 9bala\n\n3a9li: `à côté de` + `le` = `à côté du`: `à côté du lit` (7da nnamousiya).\nSo2al: `Où est… ?` = Fin…?", "examples": [{"en": "Le chat est sous la table.", "da": "Lmech ta7t ttabla.", "pron": "le cha è sou la tabl"}, {"en": "Les clés sont dans le sac.", "da": "Ssarout f sac.", "pron": "lé klé son dan le sak"}, {"en": "La lampe est à côté du lit.", "da": "Llamba 7da nnamousiya.", "pron": "la lanp è ta ko-té du li"}, {"en": "Le canapé est entre la fenêtre et la porte.", "da": "Lkanape bin ccherjem w lbab.", "pron": "le ka-na-pé è tantr la fe-nètr é la port"}]},
+  {"type": "explain", "title_da": "Ddar dyali: tswir", "body_da": "Bach twesfi ddar:\n- `J'habite dans un appartement.` = Saakna f appartement.\n- `C'est au troisième étage.` = F tta9 ttalet.\n- `Il y a un salon, deux chambres, une cuisine et une salle de bains.`\n\n`Une salle de bains` = l7mmam (lbit dyal ddouch). `Les toilettes` = lmir7ad / lbit lma.\n\nW sifat: `grand`, `petit`, `clair` (fih dow), `calme` (hani), `moderne`.", "examples": [{"en": "J'habite dans un appartement.", "da": "Saakna f appartement.", "pron": "ja-bit dan zan na-par-te-man"}, {"en": "C'est au deuxième étage.", "da": "F tta9 ttani.", "pron": "sè to deu-zyèm é-taj"}, {"en": "Le salon est grand et clair.", "da": "Ssala kbira w fiha dow.", "pron": "le sa-lon è gran é klèr"}, {"en": "La salle de bains est petite.", "da": "L7mmam sghir.", "pron": "la sal de ban è pe-tit"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "la maison", "da": "ddar", "emoji": "🏠", "pron": "la mè-zon", "example_en": "Ma maison est grande.", "example_da": "Ddar dyali kbira."},
+   {"en": "l'appartement", "da": "l'appartement / chi9a", "emoji": "🏢", "pron": "la-par-te-man", "example_en": "Un appartement moderne.", "example_da": "Chi9a jdida."},
+   {"en": "la chambre", "da": "lbit (dyal nn3as)", "emoji": "🛏️", "pron": "la chanbr", "example_en": "Il y a trois chambres.", "example_da": "Kaynin tlata d lbyout."},
+   {"en": "le salon", "da": "ssala / ssalon", "emoji": "🛋️", "pron": "le sa-lon", "example_en": "On regarde la télé au salon.", "example_da": "Kantferrjo f ttilfaza f ssala."},
+   {"en": "la cuisine", "da": "lkouzina", "emoji": "🍳", "pron": "la kwi-zin", "example_en": "Ma mère est dans la cuisine.", "example_da": "Mmi f lkouzina."},
+   {"en": "la salle de bains", "da": "l7mmam", "emoji": "🛁", "pron": "la sal de ban", "example_en": "La salle de bains est propre.", "example_da": "L7mmam n9i."},
+   {"en": "la table", "da": "ttabla", "emoji": "🪑", "pron": "la tabl", "example_en": "Le pain est sur la table.", "example_da": "Lkhobz fo9 ttabla."},
+   {"en": "le lit", "da": "nnamousiya", "emoji": "🛌", "pron": "le li", "example_en": "Le chat dort sur le lit.", "example_da": "Lmech na3es fo9 nnamousiya."},
+   {"en": "la fenêtre", "da": "ccherjem", "emoji": "🪟", "pron": "la fe-nètr", "example_en": "Ouvre la fenêtre, s'il te plaît.", "example_da": "7elli ccherjem, 3afak."},
+   {"en": "la porte", "da": "lbab", "emoji": "🚪", "pron": "la port", "example_en": "Ferme la porte.", "example_da": "Sedd lbab."},
+   {"en": "dans", "da": "f / dakhel", "emoji": "📦", "pron": "dan", "example_en": "Le lait est dans le frigo.", "example_da": "L7lib f ttellaja."},
+   {"en": "sur", "da": "fo9", "emoji": "⬆️", "pron": "sur", "example_en": "Le livre est sur la table.", "example_da": "Lktab fo9 ttabla."},
+   {"en": "sous", "da": "ta7t", "emoji": "⬇️", "pron": "sou", "example_en": "Le chat est sous le lit.", "example_da": "Lmech ta7t nnamousiya."},
+   {"en": "à côté de", "da": "7da", "emoji": "↔️", "pron": "a ko-té de", "example_en": "La pharmacie est à côté de la banque.", "example_da": "Sseydaliya 7da lbanka."},
+   {"en": "devant", "da": "9eddam", "emoji": "➡️", "pron": "de-van", "example_en": "La voiture est devant la maison.", "example_da": "Ttomobil 9eddam ddar."},
+   {"en": "derrière", "da": "mor", "emoji": "⬅️", "pron": "dè-ryèr", "example_en": "Le jardin est derrière la maison.", "example_da": "Ljarda mor ddar."}
+  ]},
+  {"type": "dialogue", "title_da": "Appartement lil kra", "context_da": "Nouha katchouf wa7ed l'appartement lil kra m3a lmoul dyalo, Monsieur Tazi.", "lines": [
+   {"speaker": "M. Tazi", "en": "Bonjour ! Voici l'appartement. Il est au deuxième étage.", "da": "Salam! Ha howa l'appartement. F tta9 ttani."},
+   {"speaker": "Nouha", "en": "Il y a combien de chambres ?", "da": "Ch7al kaynin men bit?"},
+   {"speaker": "M. Tazi", "en": "Il y a deux chambres et un grand salon.", "da": "Kaynin jouj byout w ssala kbira."},
+   {"speaker": "Nouha", "en": "Et la cuisine, elle est où ?", "da": "W lkouzina, fin hiya?"},
+   {"speaker": "M. Tazi", "en": "Elle est à côté du salon. Elle est moderne.", "da": "7da ssala. Jdida."},
+   {"speaker": "Nouha", "en": "Est-ce qu'il y a un ascenseur ?", "da": "Wach kayn ssansour?"},
+   {"speaker": "M. Tazi", "en": "Non, il n'y a pas d'ascenseur, désolé.", "da": "La, makaynch ssansour, sme7li."},
+   {"speaker": "Nouha", "en": "Ce n'est pas grave. C'est combien par mois ?", "da": "Machi mochkil. Ch7al f chhar?"}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "`Il y a` 3ndha ma3na khor m3a lwa9t: `il y a deux jours` = hadi jouj iyam. Ghadi nchoufouha men ba3d. Daba 7fdi: `il y a` = kayn, w `il n'y a pas de` = makaynch."}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "\"Makaynch ssansour\" b lfransawiya?", "options": ["Il n'y a pas d'ascenseur.", "Il y a pas un ascenseur.", "Il n'est pas ascenseur.", "Il ne a pas ascenseur."], "answer": 0, "explain_da": "`il n'y a pas de` (d' 9bel 7erf sawti)."},
+  {"type": "mcq", "question_da": "Lmech ta7t ttabla. Lmech…", "options": ["sous la table", "sur la table", "dans la table", "devant la table"], "answer": 0, "explain_da": "`sous` = ta7t."},
+  {"type": "listen_mcq", "say_en": "Il y a trois chambres.", "question_da": "Sem3i: ch7al men bit?", "options": ["3", "2", "4", "1"], "answer": 0, "explain_da": "`trois chambres` = tlata d lbyout."},
+  {"type": "listen_mcq", "say_en": "Les clés sont sur la table.", "question_da": "Sem3i: fin ssarout?", "options": ["Fo9 ttabla", "Ta7t ttabla", "F sac", "7da lbab"], "answer": 0, "explain_da": "`sur` = fo9."},
+  {"type": "match", "instruction_da": "Wessli lkelma m3a lma3na", "pairs": [{"en": "la cuisine", "da": "lkouzina", "emoji": "🍳"}, {"en": "la chambre", "da": "lbit dyal nn3as", "emoji": "🛏️"}, {"en": "la fenêtre", "da": "ccherjem", "emoji": "🪟"}, {"en": "la porte", "da": "lbab", "emoji": "🚪"}, {"en": "le lit", "da": "nnamousiya", "emoji": "🛌"}]},
+  {"type": "fill", "sentence_en": "Il ___ a un jardin derrière la maison.", "options": ["y", "est", "a"], "answer": "y", "hint_da": "Il y a…", "explain_da": "`il y a` = kayn."},
+  {"type": "fill", "sentence_en": "La lampe est à côté ___ lit.", "options": ["du", "de la", "de le"], "answer": "du", "hint_da": "de + le = …", "explain_da": "`de` + `le` = `du`."},
+  {"type": "truefalse", "statement_en": "On dit « il y a » pour un seul objet et aussi pour plusieurs.", "statement_da": "`il y a` m3a wa7ed w m3a bzzaf.", "answer": true, "explain_da": "Iyeh, `il y a` ma katbeddelch."},
+  {"type": "order", "words": ["a", "y", "Il", "chambres.", "deux"], "answer": "Il y a deux chambres.", "da": "Kaynin jouj byout."},
+  {"type": "order", "words": ["est", "Le", "la", "chat", "table.", "sous"], "answer": "Le chat est sous la table.", "da": "Lmech ta7t ttabla."},
+  {"type": "translate", "da": "Kayna kouzina kbira.", "answers": ["Il y a une grande cuisine.", "Il y a une cuisine grande."], "hint_en": "Il y a une …", "explain_da": "`grande` ghaliban 9bel smiya."},
+  {"type": "translate", "da": "Fin lbab?", "answers": ["Où est la porte ?", "La porte est où ?"], "hint_en": "Où est …", "explain_da": "`Où est… ?` = fin…?"},
+  {"type": "dictation", "say_en": "Il n'y a pas de jardin.", "da": "Makaynch jarda.", "explain_da": "`il n'y a pas de` + smiya."},
+  {"type": "speak", "target_en": "Dans mon appartement, il y a deux chambres.", "da": "F l'appartement dyali kaynin jouj byout.", "pron": "dan mon na-par-te-man, il ya deu chanbr"}
+ ],
+ "reading": {"title_en": "L'appartement de Nouha", "title_da": "L'appartement dyal Nouha", "emoji": "📖",
+  "text_en": "J'habite dans un appartement à Casablanca, au troisième étage. Il n'y a pas d'ascenseur, alors je monte à pied ! Dans l'appartement, il y a un salon, deux chambres, une cuisine et une salle de bains. Le salon est grand et clair. Il y a un canapé, une table et une télé. Ma chambre est petite. Le lit est à côté de la fenêtre et mon bureau est devant le lit. Il n'y a pas de jardin, mais il y a un petit balcon avec des fleurs.",
+  "text_da": "Saakna f wa7ed l'appartement f Kaza, f tta9 ttalet. Makaynch ssansour, donc kantla3 3la rejlia! F l'appartement, kayna ssala, jouj byout, kouzina w 7mmam. Ssala kbira w fiha dow. Kayn kanape, tabla w tilfaza. Lbit dyali sghir. Nnamousiya 7da ccherjem w lbiro dyali 9eddam nnamousiya. Makaynch jarda, walakin kayn balcon sghir fih lwerd.",
+  "glossary": [{"en": "au troisième étage", "da": "f tta9 ttalet"}, {"en": "alors", "da": "donc / dakchi 3lach"}, {"en": "je monte à pied", "da": "kantla3 3la rejlia"}, {"en": "clair", "da": "fih dow"}, {"en": "un canapé", "da": "kanape / fotay"}, {"en": "mon bureau", "da": "lbiro dyali (ttabla d lkhedma)"}, {"en": "des fleurs", "da": "lwerd"}],
+  "questions": [
+   {"type": "mcq", "question_da": "F achmen ta9 saakna Nouha?", "options": ["Ttalet", "Ttani", "Lewwel", "Rrabe3"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Il y a un ascenseur.", "statement_da": "Kayn ssansour.", "answer": false, "explain_da": "La, `il n'y a pas d'ascenseur`."},
+   {"type": "mcq", "question_da": "Fin nnamousiya?", "options": ["7da ccherjem", "9eddam lbab", "F ssala", "Ta7t lbiro"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Il y a des fleurs sur le balcon.", "statement_da": "Kayn lwerd f lbalcon.", "answer": true}
+  ]},
+ "listening": {"title_da": "Fin ssarout?", "emoji": "🎧", "pre_da": "Omar ma l9ach ssarout dyalo. Sem3i fin kanou.", "lines": [
+   {"speaker": "Omar", "en": "Nouha, tu as vu mes clés ?", "da": "Nouha, chefti ssarout dyali?"},
+   {"speaker": "Nouha", "en": "Elles sont sur la table de la cuisine ?", "da": "Fo9 ttabla dyal lkouzina?"},
+   {"speaker": "Omar", "en": "Non, il n'y a pas de clés sur la table.", "da": "La, makaynch ssarout fo9 ttabla."},
+   {"speaker": "Nouha", "en": "Regarde dans ton sac.", "da": "Chouf f sac dyalek."},
+   {"speaker": "Omar", "en": "Non plus… Ah ! Elles sont sous le canapé !", "da": "Ta hna la… Ah! Ta7t lkanape!"},
+   {"speaker": "Nouha", "en": "Super ! Allez, on y va !", "da": "Mzyan! Yallah nmchiw!"}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "Chno daye3 l Omar?", "options": ["Ssarout", "Ttilifoun", "Sac", "Lktab"], "answer": 0},
+   {"type": "listen_mcq", "say_en": "Elles sont sous le canapé.", "question_da": "Sem3i: fin l9ahom?", "options": ["Ta7t lkanape", "Fo9 ttabla", "F sac", "F lkouzina"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Les clés sont dans le sac.", "statement_da": "Ssarout f sac.", "answer": false},
+   {"type": "truefalse", "statement_en": "Omar trouve ses clés.", "statement_da": "Omar l9a ssarout dyalo.", "answer": true}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "Il y a deux chambres.", "da": "Kaynin jouj byout.", "pron": "il ya deu chanbr"},
+   {"target_en": "Il n'y a pas de jardin.", "da": "Makaynch jarda.", "pron": "il nya pa de jar-dan"},
+   {"target_en": "Où est la salle de bains ?", "da": "Fin l7mmam?", "pron": "ou è la sal de ban"},
+   {"target_en": "Le chat est sous le lit.", "da": "Lmech ta7t nnamousiya.", "pron": "le cha è sou le li"},
+   {"target_en": "J'habite au troisième étage.", "da": "Saakna f tta9 ttalet.", "pron": "ja-bit o trwa-zyèm é-taj"}
+  ],
+  "roleplay": {"title_da": "Wesfi ddar dyalek", "context_da": "Sa7btek jdida katsewlek 3la ddar dyalek. Jawbi b `il y a`.", "turns": [
+   {"bot_en": "Tu habites dans une maison ou un appartement ?", "bot_da": "Saakna f dar wla f appartement?", "expect_keywords": ["maison", "appartement", "j'habite"], "sample_en": "J'habite dans un appartement."},
+   {"bot_en": "Il y a combien de chambres ?", "bot_da": "Ch7al men bit kayn?", "expect_keywords": ["il y a", "chambres", "chambre", "deux", "trois"], "sample_en": "Il y a deux chambres."},
+   {"bot_en": "Est-ce qu'il y a un jardin ?", "bot_da": "Wach kayna jarda?", "expect_keywords": ["oui", "non", "il n'y a pas", "il y a"], "sample_en": "Non, il n'y a pas de jardin, mais il y a un balcon."},
+   {"bot_en": "Et ta pièce préférée, c'est quoi ?", "bot_da": "W chno lbit li katbghi kter?", "expect_keywords": ["salon", "chambre", "cuisine", "c'est", "j'aime"], "sample_en": "C'est le salon. Il est grand et clair."}
+  ]}
+ },
+ "writing": {"title_da": "Ddar dyali", "prompt_da": "Wesfi ddar wla l'appartement dyalek: chno kayn fih, w fin kaynin chi 7wayj.", "helper_en": ["J'habite dans …", "Il y a …", "Il n'y a pas de …", "Le salon est …", "… est à côté de …"], "min_words": 30, "keywords": ["il y a", "chambre", "cuisine"], "model_en": "J'habite dans un appartement au deuxième étage. Il y a un salon, deux chambres, une cuisine et une salle de bains. Le salon est grand. La cuisine est à côté du salon. Il n'y a pas de jardin, mais il y a un petit balcon."}
+}
+]

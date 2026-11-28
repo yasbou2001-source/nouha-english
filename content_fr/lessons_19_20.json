@@ -1,0 +1,193 @@
+[
+{
+ "id": "l19", "order": 19, "level": "A2.2", "emoji": "🔮",
+ "title_en": "Les projets : le futur proche",
+ "title_da": "Lmachari3: lmosta9bal",
+ "goals_da": ["Ghadi tsta3mli `je vais` + lfi3l bach t7ki 3la lmachari3 (`je vais voyager`)", "Ghadi t3erfi kelmat lmosta9bal: `demain`, `la semaine prochaine`", "Ghadi tfhmi chwiya l futur simple: `je ferai`, `il fera beau`"],
+ "sections": [
+  {"type": "explain", "title_da": "Lmosta9bal l9rib: je vais + lfi3l", "body_da": "Hadi a sahl tari9a bach t7ki 3la lmosta9bal — bhal \"ghadi\" f darija!\n\n`aller` (f l7adir) + lfi3l b lasl dyalo:\n- `je vais manger` = ghadi nakol\n- `tu vas travailler` = ghadi tkhdmi\n- `il / elle va partir` = ghadi ymchi / tmchi\n- `nous allons voyager` = ghadi nsafro\n- `vous allez voir` = ghadi tchoufou\n- `ils vont venir` = ghadi yjiw\n\nNnafy: `Je ne vais pas travailler demain.` = Ma ghadich nkhdem ghedda.", "examples": [{"en": "Demain, je vais aller chez ma mère.", "da": "Ghedda ghadi nmchi l 3nd mmi.", "pron": "de-man, je vè a-lé ché ma mèr"}, {"en": "Nous allons voyager en été.", "da": "Ghadi nsafro f ssif.", "pron": "nou za-lon vwa-ya-jé an né-té"}, {"en": "Il va pleuvoir.", "da": "Ghadi tchta.", "pron": "il va pleu-vwar"}, {"en": "Je ne vais pas sortir ce soir.", "da": "Ma ghadich nkhrej had l3chiya.", "pron": "je ne vè pa sor-tir se swar"}]},
+  {"type": "explain", "title_da": "Kelmat lmosta9bal", "body_da": "- `demain` = ghedda\n- `après-demain` = b3d ghedda\n- `ce soir` = had l3chiya\n- `ce week-end` = had lwikand\n- `la semaine prochaine` = ssimana jaya\n- `le mois prochain` = chhar jay\n- `l'année prochaine` = l3am jay\n- `dans deux jours` = men daba jouj iyam (f jouj iyam)\n- `bientôt` = 9rib\n\nSo2al mohimm: `Qu'est-ce que tu vas faire ce week-end ?` = Chno ghadi tdiri had lwikand?", "examples": [{"en": "Qu'est-ce que tu vas faire ce week-end ?", "da": "Chno ghadi tdiri had lwikand?", "pron": "kès-ke tu va fèr se wi-kènd"}, {"en": "La semaine prochaine, je vais commencer un nouveau travail.", "da": "Ssimana jaya ghadi nbda khedma jdida.", "pron": "la se-mèn pro-chèn, je vè ko-man-sé an nou-vo tra-vay"}, {"en": "Dans deux jours, c'est l'Aïd.", "da": "F jouj iyam l3id.", "pron": "dan deu jour, sè la-id"}, {"en": "L'année prochaine, je vais aller en France.", "da": "L3am jay ghadi nmchi l Fransa.", "pron": "la-né pro-chèn, je vè a-lé an frans"}]},
+  {"type": "explain", "title_da": "Futur simple (chwiya)", "body_da": "Kayn 7ta futur khor, ktar rasmi, kansem3ouh f nnachra dyal ljow w f l'idara: lfi3l + `-ai`, `-as`, `-a`, `-ons`, `-ez`, `-ont`.\n\n- `Il fera beau demain.` = Ljow ghadi ykoun zwin ghedda.\n- `Je vous appellerai.` = Ghadi nttasel bik.\n- `Le train arrivera à dix heures.` = Ttran ghadi ywsel f l3achra.\n\nMa khassekch t7fdih kamel daba — ghir fhmih melli tsem3ih. Bach thdri, `je vais` + lfi3l kafi!", "examples": [{"en": "Il fera beau demain.", "da": "Ghedda ljow ghadi ykoun zwin.", "pron": "il fe-ra bo de-man"}, {"en": "Je vous appellerai demain.", "da": "Ghadi nttasel bik ghedda.", "pron": "je vou za-pè-le-rè de-man"}, {"en": "Nous verrons.", "da": "Ghadi nchoufou.", "pron": "nou vè-ron"}, {"en": "Tu seras contente.", "da": "Ghadi tkouni fer7ana.", "pron": "tu se-ra kon-tant"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "demain", "da": "ghedda", "emoji": "➡️", "pron": "de-man", "example_en": "Demain, je vais travailler.", "example_da": "Ghedda ghadi nkhdem."},
+   {"en": "après-demain", "da": "b3d ghedda", "emoji": "⏩", "pron": "a-prè de-man", "example_en": "Après-demain, c'est samedi.", "example_da": "B3d ghedda ssebt."},
+   {"en": "la semaine prochaine", "da": "ssimana jaya", "emoji": "📅", "pron": "la se-mèn pro-chèn", "example_en": "La semaine prochaine, je vais à Agadir.", "example_da": "Ssimana jaya ghadi nmchi l Agadir."},
+   {"en": "l'année prochaine", "da": "l3am jay", "emoji": "🗓️", "pron": "la-né pro-chèn", "example_en": "L'année prochaine, je vais parler français !", "example_da": "L3am jay ghadi nhder lfransawiya!"},
+   {"en": "bientôt", "da": "9rib", "emoji": "⏳", "pron": "byan-to", "example_en": "Les vacances arrivent bientôt.", "example_da": "L3otla jaya 9rib."},
+   {"en": "un projet", "da": "machrou3", "emoji": "🎯", "pron": "an pro-jè", "example_en": "Quels sont tes projets ?", "example_da": "Chno lmachari3 dyalek?"},
+   {"en": "voyager", "da": "safer", "emoji": "✈️", "pron": "vwa-ya-jé", "example_en": "Je vais voyager en Espagne.", "example_da": "Ghadi nsafer l Sbanya."},
+   {"en": "les vacances", "da": "l3otla", "emoji": "🏝️", "pron": "lé va-kans", "example_en": "Bonnes vacances !", "example_da": "3otla sa3ida!"},
+   {"en": "fêter", "da": "7tafel", "emoji": "🎉", "pron": "fè-té", "example_en": "On va fêter l'anniversaire de Kenza.", "example_da": "Ghadi n7tafelo b 3id milad Kenza."},
+   {"en": "inviter", "da": "3red 3la", "emoji": "💌", "pron": "an-vi-té", "example_en": "Je vais inviter mes amies.", "example_da": "Ghadi n3red 3la s7abati."},
+   {"en": "déménager", "da": "rre7el (beddel ddar)", "emoji": "📦", "pron": "dé-mé-na-jé", "example_en": "Ils vont déménager à Rabat.", "example_da": "Ghadi yre7lo l Rbat."},
+   {"en": "se marier", "da": "tzewwej", "emoji": "💍", "pron": "se ma-ryé", "example_en": "Ma cousine va se marier en juin.", "example_da": "Bent 3emmi ghadi ttzewwej f younyou."},
+   {"en": "réserver", "da": "dir réservation / 7jez", "emoji": "🎫", "pron": "ré-zèr-vé", "example_en": "Je vais réserver un hôtel.", "example_da": "Ghadi n7jez lotil."},
+   {"en": "peut-être", "da": "ymken", "emoji": "🤔", "pron": "peu-tètr", "example_en": "Peut-être demain.", "example_da": "Ymken ghedda."},
+   {"en": "j'espère", "da": "nchallah / kantmenna", "emoji": "🤞", "pron": "jès-pèr", "example_en": "J'espère qu'il va faire beau.", "example_da": "Nchallah ljow ykoun zwin."}
+  ]},
+  {"type": "dialogue", "title_da": "Lmachari3 dyal ssif", "context_da": "Nouha w Claire kayhdro 3la l3otla dyal ssif.", "lines": [
+   {"speaker": "Claire", "en": "Qu'est-ce que tu vas faire cet été ?", "da": "Chno ghadi tdiri had ssif?"},
+   {"speaker": "Nouha", "en": "Je vais aller à Chefchaouen avec ma famille.", "da": "Ghadi nmchi l Chefchaouen m3a l3a2ila dyali."},
+   {"speaker": "Claire", "en": "Super ! Vous allez rester combien de temps ?", "da": "Zwin! Ch7al ghadi tb9aw?"},
+   {"speaker": "Nouha", "en": "Une semaine. Nous allons louer une petite maison.", "da": "Simana. Ghadi nkriw wa7d ddar sghira."},
+   {"speaker": "Claire", "en": "Et après ?", "da": "W men ba3d?"},
+   {"speaker": "Nouha", "en": "En août, ma cousine va se marier. On va faire une grande fête !", "da": "F ghocht, bent 3emmi ghadi ttzewwej. Ghadi ndiro 7efla kbira!"},
+   {"speaker": "Claire", "en": "Moi, je vais rester à Paris. Je vais travailler tout l'été.", "da": "Ana ghadi nb9a f Paris. Ghadi nkhdem ssif kamel."},
+   {"speaker": "Nouha", "en": "Viens au mariage ! Tu vas adorer !", "da": "Aji l l3ers! Ghadi y3jbek bzzaf!"}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "`je vais` 3ndha jouj ma3ani: \"kanmchi\" (`Je vais au marché`) w \"ghadi\" (`Je vais manger`). Ila men ba3dha fi3l → mosta9bal. Ila men ba3dha blassa → kanmchi. Bhal darija: \"ghadi l ssou9\" w \"ghadi nakol\"!"}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "\"Ghadi nsafer\" b lfransawiya?", "options": ["Je vais voyager.", "Je voyage.", "J'ai voyagé.", "Je vais voyagé."], "answer": 0, "explain_da": "`je vais` + lfi3l b `-er`."},
+  {"type": "mcq", "question_da": "\"Ssimana jaya\" b lfransawiya?", "options": ["la semaine prochaine", "la semaine dernière", "cette semaine", "dans la semaine"], "answer": 0, "explain_da": "`prochaine` = jaya. `dernière` = li fatet."},
+  {"type": "listen_mcq", "say_en": "Nous allons déménager l'année prochaine.", "question_da": "Sem3i: chno ghadi ydiro?", "options": ["Ghadi yre7lo", "Ghadi ytzewjo", "Ghadi ysafro", "Ghadi ykhdmo"], "answer": 0, "explain_da": "`déménager` = rre7el."},
+  {"type": "listen_mcq", "say_en": "Il va pleuvoir ce soir.", "question_da": "Sem3i: kifach ljow?", "options": ["Ghadi tchta", "Ghadi ykoun ss7", "Ghadi ykoun zwin", "Ghadi ykoun rri7"], "answer": 0, "explain_da": "`il va pleuvoir` = ghadi tchta."},
+  {"type": "match", "instruction_da": "Wessli lkelma m3a lma3na", "pairs": [{"en": "demain", "da": "ghedda"}, {"en": "bientôt", "da": "9rib"}, {"en": "peut-être", "da": "ymken"}, {"en": "les vacances", "da": "l3otla"}, {"en": "un projet", "da": "machrou3"}]},
+  {"type": "fill", "sentence_en": "Ils ___ venir samedi.", "options": ["vont", "va", "allons"], "answer": "vont", "hint_da": "Houma ghadi…", "explain_da": "`ils vont` + lfi3l."},
+  {"type": "fill", "sentence_en": "Je ne vais ___ travailler demain.", "options": ["pas", "ne", "jamais pas"], "answer": "pas", "hint_da": "Ma…ch", "explain_da": "`ne vais pas` + lfi3l."},
+  {"type": "truefalse", "statement_en": "« Il fera beau » est au futur.", "statement_da": "`Il fera beau` f lmosta9bal.", "answer": true, "explain_da": "Iyeh, futur simple: ghadi ykoun ljow zwin."},
+  {"type": "order", "words": ["vais", "Je", "France.", "voyager", "en"], "answer": "Je vais voyager en France.", "da": "Ghadi nsafer l Fransa."},
+  {"type": "order", "words": ["tu", "Qu'est-ce", "vas", "que", "faire", "?"], "answer": "Qu'est-ce que tu vas faire ?", "da": "Chno ghadi tdiri?"},
+  {"type": "translate", "da": "Ghedda ghadi nmchi l 3nd mmi.", "answers": ["Demain, je vais aller chez ma mère.", "Demain, je vais chez ma mère.", "Je vais aller chez ma mère demain."], "hint_en": "Demain, je vais …", "explain_da": "`chez` m3a nnas."},
+  {"type": "translate", "da": "Ma ghadich nkhrej had l3chiya.", "answers": ["Je ne vais pas sortir ce soir.", "Ce soir, je ne vais pas sortir."], "hint_en": "Je ne vais pas …", "explain_da": "`ce soir` = had l3chiya."},
+  {"type": "dictation", "say_en": "La semaine prochaine, nous allons fêter l'Aïd.", "da": "Ssimana jaya ghadi n7tafelo b l3id.", "explain_da": "`fêter` b `ê`."},
+  {"type": "speak", "target_en": "Ce week-end, je vais aller à la plage avec ma famille.", "da": "Had lwikand ghadi nmchi l lb7er m3a l3a2ila dyali.", "pron": "se wi-kènd, je vè a-lé a la plaj a-vèk ma fa-miy"}
+ ],
+ "reading": {"title_en": "Les projets de Nouha", "title_da": "Lmachari3 dyal Nouha", "emoji": "📖",
+  "text_en": "Cette année, Nouha a beaucoup de projets. D'abord, elle va continuer à apprendre le français tous les jours. Le mois prochain, elle va passer un petit examen à l'Institut français. Ensuite, en été, elle va partir en vacances à Chefchaouen avec sa famille. Elle va prendre beaucoup de photos des rues bleues. En septembre, elle va peut-être changer de travail : une entreprise française cherche une assistante qui parle arabe et français. Enfin, l'année prochaine, elle espère aller à Paris pour voir Claire. Elle va économiser un peu d'argent chaque mois.",
+  "text_da": "Had l3am, Nouha 3ndha bzzaf d lmachari3. Lewwel, ghadi tkemmel tt3ellem lfransawiya kol nhar. Chhar jay, ghadi tdouz imti7an sghir f l'Institut français. Men ba3d, f ssif, ghadi tmchi f l3otla l Chefchaouen m3a l3a2ila dyalha. Ghadi takhod bzzaf d tsawer dyal zzna9i zer9in. F chtanbir, ymken tbeddel lkhedma: wa7d charika fransawiya kat9elleb 3la mosa3ida kathder l3arbiya w lfransawiya. F lekher, l3am jay, katmenna tmchi l Paris bach tchouf Claire. Ghadi twejjed chwiya d lflous kol chhar.",
+  "glossary": [{"en": "continuer à", "da": "kemmel"}, {"en": "passer un examen", "da": "douz imti7an"}, {"en": "changer de travail", "da": "beddel lkhedma"}, {"en": "une entreprise", "da": "charika"}, {"en": "une assistante", "da": "mosa3ida"}, {"en": "économiser", "da": "wejjed / khebba lflous"}, {"en": "chaque mois", "da": "kol chhar"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Fin ghadi tmchi Nouha f ssif?", "options": ["Chefchaouen", "Paris", "Agadir", "Fas"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Nouha va passer un examen le mois prochain.", "statement_da": "Nouha ghadi tdouz imti7an chhar jay.", "answer": true},
+   {"type": "mcq", "question_da": "3lach ghadi twejjed lflous?", "options": ["Bach tmchi l Paris", "Bach tchri tomobil", "Bach tre7el", "Bach tzewwej"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Nouha va changer de travail, c'est sûr.", "statement_da": "Nouha akid ghadi tbeddel lkhedma.", "answer": false, "explain_da": "La, `peut-être` = ymken."}
+  ]},
+ "listening": {"title_da": "Nnachra dyal ljow", "emoji": "🎧", "pre_da": "Sem3i nnachra dyal ljow l lwikand. Ghadi tsem3i lfutur simple. Rakkzi 3la ssebt w l7ed.", "lines": [
+   {"speaker": "Le présentateur", "en": "Voici la météo du week-end.", "da": "Ha ljow dyal lwikand."},
+   {"speaker": "Le présentateur", "en": "Samedi, il fera beau sur tout le pays.", "da": "Nhar ssebt, ljow ghadi ykoun zwin f lblad kamla."},
+   {"speaker": "Le présentateur", "en": "Il fera trente degrés à Marrakech et vingt-quatre à Casablanca.", "da": "Ghadi ykoun 30 daraja f Marrakech w 24 f Kaza."},
+   {"speaker": "Le présentateur", "en": "Dimanche, il y aura des nuages dans le nord.", "da": "Nhar l7ed, ghadi ykoun ss7ab f chamal."},
+   {"speaker": "Le présentateur", "en": "Il pleuvra à Tanger et à Tétouan dans l'après-midi.", "da": "Ghadi tchta f Tanja w Tetwan f l3chiya."},
+   {"speaker": "Le présentateur", "en": "Bon week-end à tous !", "da": "Wikand sa3id l ljami3!"}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "Kifach ghadi ykoun ljow nhar ssebt?", "options": ["Zwin", "Ghadi tchta", "Lberd", "Ss7ab"], "answer": 0},
+   {"type": "listen_mcq", "say_en": "Vingt-quatre degrés.", "question_da": "Sem3i: ch7al f Kaza?", "options": ["24", "30", "14", "20"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Dimanche, il pleuvra à Tanger.", "statement_da": "Nhar l7ed ghadi tchta f Tanja.", "answer": true},
+   {"type": "truefalse", "statement_en": "Il fera trente degrés à Casablanca.", "statement_da": "Ghadi ykoun 30 daraja f Kaza.", "answer": false, "explain_da": "La, 30 f Marrakech, 24 f Kaza."}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "Je vais voyager cet été.", "da": "Ghadi nsafer had ssif.", "pron": "je vè vwa-ya-jé sè té-té"},
+   {"target_en": "Qu'est-ce que tu vas faire demain ?", "da": "Chno ghadi tdiri ghedda?", "pron": "kès-ke tu va fèr de-man"},
+   {"target_en": "Nous allons fêter l'anniversaire de Kenza.", "da": "Ghadi n7tafelo b 3id milad Kenza.", "pron": "nou za-lon fè-té la-ni-vèr-sèr de kèn-za"},
+   {"target_en": "Il va faire beau ce week-end.", "da": "Ljow ghadi ykoun zwin had lwikand.", "pron": "il va fèr bo se wi-kènd"},
+   {"target_en": "Peut-être l'année prochaine.", "da": "Ymken l3am jay.", "pron": "peu-tètr la-né pro-chèn"}
+  ],
+  "roleplay": {"title_da": "Lmachari3 dyalek", "context_da": "Sa7btek katsewlek 3la lmachari3 dyalek. Jawbi b `je vais` + lfi3l.", "turns": [
+   {"bot_en": "Qu'est-ce que tu vas faire ce week-end ?", "bot_da": "Chno ghadi tdiri had lwikand?", "expect_keywords": ["je vais", "on va", "nous allons"], "sample_en": "Je vais aller chez ma grand-mère."},
+   {"bot_en": "Et pendant les vacances ?", "bot_da": "W f l3otla?", "expect_keywords": ["je vais", "voyager", "partir", "rester", "nous allons"], "sample_en": "Je vais voyager à Agadir avec ma famille."},
+   {"bot_en": "Tu vas continuer le français ?", "bot_da": "Ghadi tkemmli lfransawiya?", "expect_keywords": ["oui", "bien sûr", "je vais continuer", "continuer"], "sample_en": "Oui, bien sûr ! Je vais étudier tous les jours."},
+   {"bot_en": "Et l'année prochaine ?", "bot_da": "W l3am jay?", "expect_keywords": ["je vais", "j'espère", "peut-être", "l'année prochaine"], "sample_en": "J'espère aller en France l'année prochaine."}
+  ]}
+ },
+ "writing": {"title_da": "Lmachari3 dyali", "prompt_da": "Ktbi 3la tlata d lmachari3 dyalek: had lwikand, f l3otla, w l3am jay.", "helper_en": ["Ce week-end, je vais …", "Pendant les vacances, nous allons …", "L'année prochaine, j'espère …", "Peut-être que …"], "min_words": 35, "keywords": ["je vais", "prochaine", "vacances"], "model_en": "Ce week-end, je vais aller au hammam avec ma mère et je vais cuisiner un tajine. Pendant les vacances, nous allons partir à Chefchaouen. Nous allons louer une petite maison. L'année prochaine, je vais parler mieux français et j'espère aller à Paris."}
+},
+{
+ "id": "l20", "order": 20, "level": "A2.2", "emoji": "⚖️",
+ "title_en": "Comparer",
+ "title_da": "Lmo9arana",
+ "goals_da": ["Ghadi t9arni b `plus… que`, `moins… que`, `aussi… que`", "Ghadi tsta3mli `meilleur` w `le plus`", "Ghadi t9arni bin lmodon, ttaman w lmakla"],
+ "sections": [
+  {"type": "explain", "title_da": "Plus… que / moins… que / aussi… que", "body_da": "Bach t9arni jouj 7wayj:\n\n- `plus` + ssifa + `que` = kter men (`+`)\n- `moins` + ssifa + `que` = 9ell men (`-`)\n- `aussi` + ssifa + `que` = bhal (`=`)\n\n`Casablanca est plus grande que Rabat.` = Kaza kbar men Rbat.\n`Rabat est moins grande que Casablanca.` = Rbat sghar men Kaza.\n`Fès est aussi belle que Marrakech.` = Fas zwina bhal Marrakech.\n\nSsifa katb9a katbeddel m3a smiya: `grande` (Casablanca mo2annath).", "examples": [{"en": "Casablanca est plus grande que Rabat.", "da": "Kaza kbar men Rbat.", "pron": "ka-za-blan-ka è plu grand ke ra-ba"}, {"en": "Le bus est moins cher que le taxi.", "da": "Ttobis rkhes men ttaxi.", "pron": "le bus è mwan chèr ke le tak-si"}, {"en": "Ma sœur est aussi grande que moi.", "da": "Khti twila bhali.", "pron": "ma seur è to-si grand ke mwa"}, {"en": "Le train est plus rapide que le bus.", "da": "Ttran ser3 men ttobis.", "pron": "le tran è plu ra-pid ke le bus"}]},
+  {"type": "explain", "title_da": "Meilleur, mieux", "body_da": "`bon` (mzyan) ma kaywellich \"plus bon\"! Kaywelli `meilleur`:\n\n- `Le thé marocain est meilleur que le thé anglais.` = Atay lmghribi a7sen men atay lingliz.\n- mo2annath: `meilleure`: `Cette pâtisserie est meilleure.`\n\nW m3a l'af3al (`bien`): `mieux`:\n- `Elle parle mieux français que moi.` = Kathder lfransawiya a7sen menni.\n- `Je me sens mieux.` = Ana a7sen (f ss7a).", "examples": [{"en": "Ton couscous est meilleur que le mien.", "da": "Lkesksou dyalek a7sen men dyali.", "pron": "ton kous-kous è mè-yeur ke le myan"}, {"en": "Elle chante mieux que moi.", "da": "Katghenni a7sen menni.", "pron": "èl chant myeu ke mwa"}, {"en": "Je me sens mieux aujourd'hui.", "da": "Lyouma ana a7sen.", "pron": "je me san myeu o-jour-dwi"}, {"en": "C'est la meilleure solution.", "da": "Hadi a7sen 7all.", "pron": "sè la mè-yeur so-lu-syon"}]},
+  {"type": "explain", "title_da": "Le plus… (aktar wa7ed)", "body_da": "Bach t9oli \"aktar wa7ed\" (superlatif):\n\n`le / la / les` + `plus` / `moins` + ssifa:\n- `Casablanca est la plus grande ville du Maroc.` = Kaza hiya akbar mdina f lMeghrib.\n- `C'est le restaurant le moins cher.` = Hada a rkhes restaurant.\n- `C'est le meilleur film de l'année.` = A7sen film f l3am.\n\nChofi: `de` = f (`du Maroc`, `de la famille`).", "examples": [{"en": "Le Toubkal est la plus haute montagne du Maroc.", "da": "Toubkal howa a3la jbel f lMeghrib.", "pron": "le toub-kal è la plu ot mon-tagn du ma-rok"}, {"en": "Mon frère est le plus jeune de la famille.", "da": "Khouya howa sghir f l3a2ila.", "pron": "mon frèr è le plu jeun de la fa-miy"}, {"en": "C'est le meilleur café de la ville.", "da": "Hadi a7sen 9ahwa f lmdina.", "pron": "sè le mè-yeur ka-fé de la vil"}, {"en": "C'est la robe la moins chère.", "da": "Hadi a rkhes keswa.", "pron": "sè la rob la mwan chèr"}]},
+  {"type": "vocab", "title_da": "Lkelmat dyal dars", "items": [
+   {"en": "plus… que", "da": "kter men", "emoji": "➕", "pron": "plu… ke", "example_en": "Il est plus âgé que moi.", "example_da": "Kber menni."},
+   {"en": "moins… que", "da": "9ell men", "emoji": "➖", "pron": "mwan… ke", "example_en": "C'est moins cher que ça.", "example_da": "Rkhes men hadak."},
+   {"en": "aussi… que", "da": "bhal", "emoji": "🟰", "pron": "o-si… ke", "example_en": "Elle est aussi gentille que sa mère.", "example_da": "Drifa bhal mmha."},
+   {"en": "meilleur", "da": "a7sen (f l7wayj)", "emoji": "🏆", "pron": "mè-yeur", "example_en": "C'est le meilleur tajine !", "example_da": "Hada a7sen tajine!"},
+   {"en": "mieux", "da": "a7sen (f l'af3al)", "emoji": "📈", "pron": "myeu", "example_en": "Je parle mieux maintenant.", "example_da": "Daba kanhder a7sen."},
+   {"en": "rapide", "da": "ser3 / mzerreb", "emoji": "🚄", "pron": "ra-pid", "example_en": "Le TGV est rapide.", "example_da": "TGV ser3."},
+   {"en": "lent", "da": "bati2 / 3egzan", "emoji": "🐢", "pron": "lan", "example_en": "Ce bus est lent.", "example_da": "Had ttobis bati2."},
+   {"en": "cher", "da": "ghali", "emoji": "💸", "pron": "chèr", "example_en": "La vie est chère à Paris.", "example_da": "L3icha ghalya f Paris."},
+   {"en": "âgé", "da": "kbir f sen", "emoji": "👴", "pron": "a-jé", "example_en": "Mon grand-père est âgé.", "example_da": "Jeddi kbir f sen."},
+   {"en": "jeune", "da": "sghir f sen / chab", "emoji": "🧒", "pron": "jeun", "example_en": "Elle est jeune.", "example_da": "Hiya sghira f sen."},
+   {"en": "haut", "da": "3ali", "emoji": "🏔️", "pron": "o", "example_en": "Une haute montagne.", "example_da": "Jbel 3ali."},
+   {"en": "calme", "da": "hadi / hani", "emoji": "😌", "pron": "kalm", "example_en": "Ce quartier est plus calme.", "example_da": "Had l7ouma hadya kter."},
+   {"en": "bruyant", "da": "fih ssda3", "emoji": "📢", "pron": "brwi-yan", "example_en": "La ville est bruyante.", "example_da": "Lmdina fiha ssda3."},
+   {"en": "propre", "da": "n9i", "emoji": "✨", "pron": "propr", "example_en": "La rue est propre.", "example_da": "Zzan9a n9iya."},
+   {"en": "facile", "da": "sahel", "emoji": "👌", "pron": "fa-sil", "example_en": "Le français est plus facile maintenant !", "example_da": "Lfransawiya sahla kter daba!"},
+   {"en": "difficile", "da": "s3ib", "emoji": "🧗‍♀️", "pron": "di-fi-sil", "example_en": "C'est difficile mais possible.", "example_da": "S3iba walakin mumkina."}
+  ]},
+  {"type": "dialogue", "title_da": "Kaza wla Rbat?", "context_da": "Nouha w Claire kayhdro: fin mzyan tsken Claire f lMeghrib?", "lines": [
+   {"speaker": "Claire", "en": "Je vais peut-être travailler au Maroc. Casablanca ou Rabat ?", "da": "Ymken nkhdem f lMeghrib. Kaza wla Rbat?"},
+   {"speaker": "Nouha", "en": "Casablanca est plus grande et plus vivante.", "da": "Kaza kbar w 3amra b l7raka kter."},
+   {"speaker": "Claire", "en": "Et Rabat ?", "da": "W Rbat?"},
+   {"speaker": "Nouha", "en": "Rabat est plus calme et plus propre. C'est moins stressant.", "da": "Rbat hadya kter w n9iya kter. Fiha stress 9ell."},
+   {"speaker": "Claire", "en": "Et la vie est chère ?", "da": "W l3icha ghalya?"},
+   {"speaker": "Nouha", "en": "Les loyers sont aussi chers à Rabat qu'à Casablanca.", "da": "Lkra ghali f Rbat bhal Kaza."},
+   {"speaker": "Claire", "en": "Hmm… Et où est-ce qu'on mange le mieux ?", "da": "Hmm… W fin kanakklo a7sen?"},
+   {"speaker": "Nouha", "en": "Ça, c'est facile : chez ma mère ! C'est le meilleur couscous du Maroc !", "da": "Hadi sahla: 3nd mmi! A7sen kesksou f lMeghrib!"}
+  ]},
+  {"type": "tip", "title_da": "Nasi7a", "body_da": "Ma t9oulich \"plus bon\" — 9oli `meilleur`. W ma t9oulich \"plus bien\" — 9oli `mieux`. Hadi lghalta li kaydirha bzzaf d nnas! W 3a9li: ba3d `que` kansta3mlo `moi`, `toi`, `lui`, `elle`: `plus grand que moi`."}
+ ],
+ "exercises": [
+  {"type": "mcq", "question_da": "Khtari: Le train est ___ rapide que le bus.", "options": ["plus", "très", "le plus", "aussi que"], "answer": 0, "explain_da": "`plus… que` = kter men."},
+  {"type": "mcq", "question_da": "Achmen jomla s7i7a?", "options": ["Ton tajine est meilleur.", "Ton tajine est plus bon.", "Ton tajine est mieux bon.", "Ton tajine est plus meilleur."], "answer": 0, "explain_da": "`bon` → `meilleur`."},
+  {"type": "listen_mcq", "say_en": "Le bus est moins cher que le taxi.", "question_da": "Sem3i: achmen rkhes?", "options": ["Ttobis", "Ttaxi", "Bjouj bhal bhal", "Ttran"], "answer": 0, "explain_da": "`moins cher` = rkhes."},
+  {"type": "listen_mcq", "say_en": "C'est la plus belle ville du Maroc.", "question_da": "Sem3i: chno 9al?", "options": ["Azyan mdina f lMeghrib", "Mdina zwina chwiya", "Mdina machi zwina", "Mdina kbira"], "answer": 0, "explain_da": "`la plus belle` = azyan."},
+  {"type": "match", "instruction_da": "Wessli ssifa m3a 3aksha", "pairs": [{"en": "rapide", "da": "bati2"}, {"en": "cher", "da": "rkhis"}, {"en": "facile", "da": "s3ib"}, {"en": "calme", "da": "fih ssda3"}, {"en": "jeune", "da": "kbir f sen"}]},
+  {"type": "fill", "sentence_en": "Ma sœur est aussi grande ___ moi.", "options": ["que", "de", "comme"], "answer": "que", "hint_da": "aussi… …", "explain_da": "`aussi… que`."},
+  {"type": "fill", "sentence_en": "Elle parle ___ français que moi.", "options": ["mieux", "meilleur", "plus bon"], "answer": "mieux", "hint_da": "M3a lfi3l…", "explain_da": "M3a lfi3l (`parler`) → `mieux`."},
+  {"type": "truefalse", "statement_en": "On dit « le plus haut montagne ».", "statement_da": "Kan9oulo `le plus haut montagne`.", "answer": false, "explain_da": "La: `la plus haute montagne` (mo2annath)."},
+  {"type": "order", "words": ["que", "Fès", "plus", "Rabat.", "est", "vieille"], "answer": "Fès est plus vieille que Rabat.", "da": "Fas 9dima kter men Rbat."},
+  {"type": "order", "words": ["le", "C'est", "café.", "meilleur"], "answer": "C'est le meilleur café.", "da": "Hadi a7sen 9ahwa."},
+  {"type": "translate", "da": "Ttran ser3 men ttobis.", "answers": ["Le train est plus rapide que le bus.", "Le train est plus rapide que le bus"], "hint_en": "Le train est plus …", "explain_da": "`plus rapide que`."},
+  {"type": "translate", "da": "Lyouma ana a7sen.", "answers": ["Je me sens mieux aujourd'hui.", "Aujourd'hui, je me sens mieux.", "Aujourd'hui, je vais mieux.", "Je vais mieux aujourd'hui."], "hint_en": "Je me sens …", "explain_da": "F ss7a: `mieux`."},
+  {"type": "dictation", "say_en": "Casablanca est plus grande que Rabat.", "da": "Kaza kbar men Rbat.", "explain_da": "`grande` m3a `e` (mdina mo2annath)."},
+  {"type": "speak", "target_en": "Le thé marocain est meilleur que le café !", "da": "Atay lmghribi a7sen men lka7wa!", "pron": "le té ma-ro-kan è mè-yeur ke le ka-fé"}
+ ],
+ "reading": {"title_en": "Deux sœurs", "title_da": "Jouj khwatat", "emoji": "📖",
+  "text_en": "Nouha et sa sœur Salma sont très différentes. Salma est plus âgée : elle a trente-quatre ans. Nouha est plus jeune, mais elle est plus grande que Salma. Salma est plus calme et plus patiente. Nouha est plus sportive : elle marche tous les jours. En cuisine, Salma est la meilleure de la famille. Son tajine est meilleur que le tajine de sa mère ! Mais Nouha parle mieux les langues : elle parle français et un peu anglais. Les deux sœurs sont aussi drôles l'une que l'autre, et elles s'aiment beaucoup.",
+  "text_da": "Nouha w khtha Salma mkhtalfin bzzaf. Salma kbar f sen: 3ndha rb3a w tlatin 3am. Nouha sghar, walakin twal men Salma. Salma hadya kter w 3ndha sber kter. Nouha riyadiya kter: kattmecha kol nhar. F lkouzina, Salma hiya a7sen wa7da f l3a2ila. Ttajine dyalha a7sen men ttajine dyal mmha! Walakin Nouha kathder llughat a7sen: kathder lfransawiya w chwiya dyal lingliziya. Jouj khwatat dra7el bhal bhal, w kaybghiw ba3dhom bzzaf.",
+  "glossary": [{"en": "différentes", "da": "mkhtalfin"}, {"en": "patiente", "da": "3ndha sber"}, {"en": "sportive", "da": "riyadiya"}, {"en": "en cuisine", "da": "f lkouzina / f ttyab"}, {"en": "les langues", "da": "llughat"}, {"en": "drôles", "da": "dra7el / kayde77ko"}, {"en": "elles s'aiment", "da": "kaybghiw ba3dhom"}],
+  "questions": [
+   {"type": "mcq", "question_da": "Chkoun kbar f sen?", "options": ["Salma", "Nouha", "Bjouj bhal bhal", "Mmhom"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Salma est plus grande que Nouha.", "statement_da": "Salma twal men Nouha.", "answer": false, "explain_da": "La, Nouha twal."},
+   {"type": "mcq", "question_da": "Chkoun katteyyeb a7sen?", "options": ["Salma", "Nouha", "Lom", "Kenza"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Nouha parle mieux les langues.", "statement_da": "Nouha kathder llughat a7sen.", "answer": true}
+  ]},
+ "listening": {"title_da": "Ttran wla ttobis?", "emoji": "🎧", "pre_da": "Omar w Leïla bghaw ymchiw l Marrakech. Kay9arnou bin ttran w ttobis.", "lines": [
+   {"speaker": "Leïla", "en": "On prend le train ou le bus pour Marrakech ?", "da": "Nakhdo ttran wla ttobis l Marrakech?"},
+   {"speaker": "Omar", "en": "Le train est plus rapide : trois heures seulement.", "da": "Ttran ser3: tlata d swaye3 ghir."},
+   {"speaker": "Leïla", "en": "Oui, mais il est plus cher, non ?", "da": "Iyeh, walakin ghla, yak?"},
+   {"speaker": "Omar", "en": "Un peu. Le billet de train coûte cent cinquante dirhams, le bus cent dirhams.", "da": "Chwiya. Lbiyye dyal ttran 150 derham, ttobis 100 derham."},
+   {"speaker": "Leïla", "en": "Et c'est plus confortable ?", "da": "W mriy7 kter?"},
+   {"speaker": "Omar", "en": "Oui, beaucoup plus ! On prend le train.", "da": "Iyeh, bzzaf kter! Nakhdo ttran."}
+  ],
+  "questions": [
+   {"type": "mcq", "question_da": "Ch7al kayakhod ttran?", "options": ["3 swaye3", "5 swaye3", "2 swaye3", "4 swaye3"], "answer": 0},
+   {"type": "listen_mcq", "say_en": "Le bus cent dirhams.", "question_da": "Sem3i: ch7al ttobis?", "options": ["100 derham", "150 derham", "50 derham", "110 derham"], "answer": 0},
+   {"type": "truefalse", "statement_en": "Le bus est plus cher que le train.", "statement_da": "Ttobis ghla men ttran.", "answer": false, "explain_da": "La, ttran ghla."},
+   {"type": "truefalse", "statement_en": "Ils choisissent le train.", "statement_da": "Khtaro ttran.", "answer": true}
+  ]},
+ "speaking": {
+  "pronunciation": [
+   {"target_en": "Casablanca est plus grande que Rabat.", "da": "Kaza kbar men Rbat.", "pron": "ka-za-blan-ka è plu grand ke ra-ba"},
+   {"target_en": "C'est moins cher.", "da": "Rkhes.", "pron": "sè mwan chèr"},
+   {"target_en": "C'est le meilleur couscous !", "da": "Hada a7sen kesksou!", "pron": "sè le mè-yeur kous-kous"},
+   {"target_en": "Je parle mieux français maintenant.", "da": "Daba kanhder lfransawiya a7sen.", "pron": "je parl myeu fran-sè man-te-nan"},
+   {"target_en": "Elle est aussi grande que moi.", "da": "Twila bhali.", "pron": "èl è to-si grand ke mwa"}
+  ],
+  "roleplay": {"title_da": "9arni", "context_da": "Sa7btek fransawiya katsewlek t9arni chi 7wayj f lMeghrib.", "turns": [
+   {"bot_en": "Marrakech ou Fès : quelle ville est la plus belle ?", "bot_da": "Marrakech wla Fas: achmen mdina azyan?", "expect_keywords": ["plus belle", "la plus", "je préfère", "aussi belle"], "sample_en": "Pour moi, Fès est plus belle que Marrakech."},
+   {"bot_en": "Le taxi ou le bus, c'est quoi le moins cher ?", "bot_da": "Ttaxi wla ttobis, chno rkhes?", "expect_keywords": ["bus", "moins cher", "le bus"], "sample_en": "Le bus est moins cher que le taxi."},
+   {"bot_en": "Quel est le meilleur plat marocain ?", "bot_da": "Chno a7sen makla mghribiya?", "expect_keywords": ["le meilleur", "couscous", "tajine", "pastilla", "c'est"], "sample_en": "Le meilleur plat, c'est la pastilla !"},
+   {"bot_en": "Et en français, tu parles mieux maintenant ?", "bot_da": "W f lfransawiya, kathdri a7sen daba?", "expect_keywords": ["oui", "mieux", "je parle"], "sample_en": "Oui, je parle mieux qu'avant !"}
+  ]}
+ },
+ "writing": {"title_da": "9arni jouj modon", "prompt_da": "9arni bin jouj modon f lMeghrib (wla jouj nas f l3a2ila). Sta3mli `plus… que`, `moins… que`, `aussi… que` w `le meilleur`.", "helper_en": ["… est plus … que …", "… est moins … que …", "… est aussi … que …", "C'est la ville la plus …", "Je préfère … parce que …"], "min_words": 35, "keywords": ["plus", "que", "moins"], "model_en": "Casablanca est plus grande et plus bruyante que Rabat. Rabat est plus calme et plus propre. À Casablanca, les restaurants sont aussi chers qu'à Rabat. Pour moi, Rabat est la ville la plus agréable du Maroc. Je préfère Rabat parce que c'est moins stressant."}
+}
+]

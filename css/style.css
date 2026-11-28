@@ -36,6 +36,8 @@ p{margin:.4em 0}
 .nav a.active{background:var(--teal-soft);color:var(--teal-ink)}
 .top-right{display:flex;align-items:center;gap:.5rem;margin-left:auto;white-space:nowrap}
 .pill{display:inline-block;padding:.1rem .55rem;border-radius:999px;background:var(--teal-soft);color:var(--teal-ink);font-weight:700;font-size:.8rem;font-family:var(--font-en)}
+.course-switch{border:0;cursor:pointer;font-size:.85rem;padding:.2rem .6rem}
+.course-switch:hover{filter:brightness(.95)}
 .pill.saffron{background:var(--saffron-soft);color:var(--saffron-ink)}
 .pill.green{background:var(--green-soft);color:var(--green)}
 
