@@ -28,7 +28,7 @@ if (READY) {
   COURSE.brand = `${PROFILE.name} · ${COURSE.name}`;
   document.documentElement.lang = COURSE.id;
   document.documentElement.style.setProperty('--me', PROFILE.color);
-  document.write(`<script src="${COURSE.content}"><\/script>`);
+  document.write(`<script src="${COURSE.content}?v=${document.currentScript.src.split('v=')[1] || ''}"><\/script>`);
 }
 function flagIcon(id) { const s = document.createElement('span'); s.className = 'flag'; s.innerHTML = FLAGS[id]; return s; }
 function openApp(profile, course) {
